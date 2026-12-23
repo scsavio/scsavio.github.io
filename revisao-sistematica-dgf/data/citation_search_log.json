@@ -1,0 +1,101 @@
+{
+ "identified": 14,
+ "sought": 14,
+ "not_retrieved": [
+  {
+   "study": "Modi 2012",
+   "detail": "Saudi J Kidney Dis Transpl 2012;23(1):135-7 (PMID 22237237); carta sem resumo",
+   "source_review": "Imran 2024; Jahangir 2021; Wan 2025",
+   "rid": "C006",
+   "assessed_by_secondary_description": true
+  },
+  {
+   "study": "Anderson 1970",
+   "detail": "Surgery 1970;67(2):249-54 (PMID 4903929); sem resumo",
+   "source_review": "Sandal 2018",
+   "rid": "C007",
+   "assessed_by_secondary_description": true
+  },
+  {
+   "study": "Diderich 1978",
+   "detail": "Kidney Int 1978;13:336 (citacao de pagina unica, possivelmente resumo de congresso); nao localizado no PubMed, Europe PMC ou OpenAlex",
+   "source_review": "Sandal 2018",
+   "rid": "C008",
+   "assessed_by_secondary_description": true
+  },
+  {
+   "study": "Barry 1980",
+   "detail": "Dialysis and Transplantation 1980;9:553; sem resumo",
+   "source_review": "Sandal 2018",
+   "rid": "C009",
+   "assessed_by_secondary_description": true
+  },
+  {
+   "study": "Kaplan 1986",
+   "detail": "Transplant Proc 1986;18:504-5; nao localizado",
+   "source_review": "Sandal 2018",
+   "rid": "C010",
+   "assessed_by_secondary_description": true
+  },
+  {
+   "study": "Baquero 1987",
+   "detail": "Dialysis and Transplantation 1987;16:327-31; nao localizado",
+   "source_review": "Sandal 2018",
+   "rid": "C011",
+   "assessed_by_secondary_description": true
+  },
+  {
+   "study": "Jorgensen 1992",
+   "detail": "Transplant Proc 1992;24(1):358-9 (PMID 1539317); sem resumo",
+   "source_review": "Sandal 2018",
+   "rid": "C012",
+   "assessed_by_secondary_description": true
+  },
+  {
+   "study": "Bhandari 2004",
+   "detail": "Journal of Applied Research 2004;4:173-9; nao localizado",
+   "source_review": "Sandal 2018",
+   "rid": "C013",
+   "assessed_by_secondary_description": true
+  },
+  {
+   "study": "Lahsaee 2012",
+   "detail": "Anaesthesia, Pain and Intensive Care 2012;16:147-51; nao localizado",
+   "source_review": "Sandal 2018",
+   "rid": "C014",
+   "assessed_by_secondary_description": true
+  }
+ ],
+ "assessed_with_own_text": 5,
+ "assessed_by_secondary_description": 9,
+ "assessed": 14,
+ "included": [
+  "C001",
+  "C002",
+  "C004",
+  "C005",
+  "C006",
+  "C008",
+  "C009",
+  "C011",
+  "C012",
+  "C013",
+  "C014"
+ ],
+ "unclear": [],
+ "excluded": [
+  {
+   "rid": "C003",
+   "reason": "X7_donor"
+  },
+  {
+   "rid": "C007",
+   "reason": "X5_publication_type"
+  },
+  {
+   "rid": "C010",
+   "reason": "X7_donor"
+  }
+ ],
+ "method": "listas de estudos incluidos das revisoes sistematicas incluidas, comparadas aos 1.572 registros da busca"
+}

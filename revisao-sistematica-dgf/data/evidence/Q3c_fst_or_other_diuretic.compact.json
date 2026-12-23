@@ -1,0 +1,361 @@
+{
+ "question": "Q3c_fst_or_other_diuretic",
+ "title": "Teste de estresse com furosemida e outros diuréticos",
+ "n_studies": 4,
+ "studies": [
+  {
+   "key": "Girerd2026Eplerenone",
+   "rid": "R0035",
+   "label": "Girerd 2026",
+   "country": "France",
+   "design": "ECR",
+   "text_basis": "fulltext",
+   "n": 132,
+   "population": "adult",
+   "donor_type": "All deceased expanded criteria donors (ECD), single or dual kidney allograft. ECD defined as [trecho citado omitido]. No living donors. DCD not repor…",
+   "arms": [
+    {
+     "name": "Eplerenone",
+     "n": 69,
+     "role": "intervention",
+     "details": "Eplerenone 25 mg (capsule) every 12 hours for 4 days; first dose given within 2 hours prior to patient departure to the operating room, only if a serum potassium of 5 mEq/L or less within the previous 12 hours was available. No change in dose planned; hyperkalemia was not a trigger for treatment discontinuation. 77 ra…"
+    },
+    {
+     "name": "Placebo",
+     "n": 63,
+     "role": "comparator",
+     "details": "Matching placebo capsules, identical in appearance, packaging and administration schedule (every 12 hours for 4 days, first dose within 2 hours prior to departure to the operating room). 76 randomised to this arm, 13 excluded and replaced, 63 in the modified intention-to-treat analysis."
+    }
+   ],
+   "co_interventions": "Immunosuppression and use of dialysis after transplant at the discretion of the treating physicians. In case of clinically significant hyperkalemia, local protocols allowed (potassium-binding resins, correction of metab…",
+   "dgf_definition": "Delayed graft recovery at 7 d (need for ≥1 dialysis sessions during the 7 d after KT) [Table 3 row label, verbatim; the Methods give only 'graft recovery at 7 days, cate…",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "7 days after kidney transplant",
+     "by_arm": "Eplerenone: 21/69 (30) [No./total No. (%)]; Placebo: 19/63 (30) [No./total No. (%)]",
+     "effect": "RR: 1.01 (0.60 to 1.69)",
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (measured GFR by iohexol clearance)",
+     "timepoint": "3 months after randomization",
+     "by_arm": "Eplerenone: 43.6 (36.0 to 49.7) mL/min/1.73m2, median (IQR); Placebo: 40.0 (28.4 to 52.2) mL/min/1.73m2, median (IQR)",
+     "effect": "Hodges-Lehmann median difference 1.9 (95% CI, −4.0 to 7.6) mL/min/1.73m2; after adjustment for the 2 stratification factors: 4.0…",
+     "p": "P = .52",
+     "adjusted": "unadjusted (main analysis); a second analysis adjusted for the stratification factors (ce…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "slow graft function",
+     "timepoint": "7 days after kidney transplant (creatinine ≥30 mg/L at 7 d after KT w…",
+     "by_arm": "Eplerenone: 15/68 (22) [No./total No. (%)]; Placebo: 9/62 (15) [No./total No. (%)]",
+     "effect": "RR: 1.52 (0.72 to 3.22)",
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "primary non-function",
+     "timepoint": "3 months (study definition: need for dialysis at 3 months)",
+     "by_arm": "Eplerenone: 1 undergoing dialysis at 3 mo (of 69 included in the mITT analysis); Placebo: 1 undergoing dialysis at 3 mo (of 63 included in the mITT analysis)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (composite of death or return to dialysis, time-to-event)",
+     "timepoint": "through 3 years after randomization",
+     "by_arm": "Eplerenone: 15 Death or return to dialysis at the 3-y follow-up (Figure 1; 69 with status available); Placebo: 14 Death or return to dialysis at the 3-y follow-up (Figure 1; 61 with status available)",
+     "effect": "hazard ratio for eplerenone (vs placebo) 0.96 (95% CI, 0.46-1.99)",
+     "p": null,
+     "adjusted": "not stated (Cox proportional hazards regression; covariates not described)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (dialysis dependency or GFR <30 mL/min/1.73m2)",
+     "timepoint": "3 months",
+     "by_arm": "Eplerenone: 8/61 (13) [No./total No. (%)]; Placebo: 14/58 (24) [No./total No. (%)]",
+     "effect": "RR: 0.54 (0.25 to 1.20)",
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "hyperkalaemia",
+     "timepoint": "first week after kidney transplant (potassium level >6 mmol/L)",
+     "by_arm": "Eplerenone: 4/69 (6) [No./total No. (%)]; Placebo: 3/63 (5) [No./total No. (%)]",
+     "effect": "RR: 1.22 (0.28 to 5.23)",
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "mortality (reported as patient survival)",
+     "timepoint": "1 year",
+     "by_arm": "Eplerenone: patient survival 62/69 (90); Placebo: patient survival 57/63 (90)",
+     "effect": "RR: 0.99 (0.89 to 1.11)",
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "mortality (reported as patient survival)",
+     "timepoint": "3 years",
+     "by_arm": "Eplerenone: patient survival 56/69 (81) [No./total No. (%)]; Placebo: patient survival 49/61 (80) [No./total No. (%)]",
+     "effect": "RR: 1.01 (0.85 to 1.20)",
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "mortality",
+     "timepoint": "within 3 months of randomization",
+     "by_arm": "Eplerenone: 4 death within 3 mo (of 69 included in the mITT analysis); Placebo: 2 death within 3 mo (of 63 included in the mITT analysis)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "mortality (all-cause, time-to-event)",
+     "timepoint": "through 3 years after randomization",
+     "by_arm": "Eplerenone: 13 Death at the 3-y follow-up (Figure 1; 69 with vital and dialysis status available); Placebo: 12 Death at the 3-y follow-up (Figure 1; 61 with vital and dialysis status available)",
+     "effect": "hazard ratio for eplerenone (vs placebo) 0.96 (95% CI, 0.44-2.10)",
+     "p": null,
+     "adjusted": "not stated (Cox proportional hazards regression; covariates not described)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "graft survival",
+     "timepoint": "1 year",
+     "by_arm": "Eplerenone: 61/69 (88); Placebo: 57/63 (90)",
+     "effect": "RR: 0.98 (0.87 to 1.10)",
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 20,
+   "key_finding": "DGF (need for ≥1 dialysis session during the 7 d after transplant) occurred in 21/69 (30%) with perioperative eplerenone vs 19/63 (30%) with placebo (RR 1.01; 95% CI 0.60 to 1.69), and hyperkalaemia >6 mmol/L in the first week in 4/69 (6%) vs 3/63 (5%) (RR 1.22; 95% CI 0.28 to 5.23). Measured GFR at 3 months (primary outcome) was 43.6 (36.0-49.7) vs 40.0 (28.4-52.2) mL/min/1.73m2 (Hodges-Lehmann median difference 1.9 [95% CI −4.0 to 7.6]; P = .52).",
+   "rob": "RoB 2: Algumas preocupações",
+   "rob_direction": "Unpredictable",
+   "notes": "1) Participant flow: 155 patients included, 2 not randomised, 153 randomised (77 eplerenone, 76 placebo), 21 excluded and replaced (8 eplerenone: 6 did not receive transplant, 1 early transplant nephrectomy, 1 withdrawn at day 28; 13 placebo: 6 did not receiv…",
+   "fluid_and_haemodynamic_data": {
+    "other_monitoring": "Serum potassium checked before the first dose (treatment started only if 5 mEq/L or less within the previous 12 hours). No fluid or haemodynamic monitoring data reported."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Eplerenone (mineralocorticoid receptor antagonist) 25 mg every 12 hours for 4 days, first dose within 2 hours prior to patient departure to the operating room, vs matching placebo. Given as mineralocorticoid receptor blockade against ischemia/reperfusion inju…"
+   },
+   "preoperative_volume_data": {
+    "other": "Baseline estimated residual diuresis in dialysis <250 mL/d: 28/55 (51) eplerenone vs 24/47 (51) placebo"
+   }
+  },
+  {
+   "key": "Lahsaee2012Effects",
+   "rid": "C014",
+   "label": "Lahsaee M 2012",
+   "country": null,
+   "design": "ECR",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": null,
+   "population": null,
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "Group 1: furosemide + mannitol",
+     "n": 35,
+     "role": "comparator",
+     "details": "'Group 1: 2 mg/kg furosemide and 500 mg/kg mannitol (35)'; given to the recipient 'before arterial anastomosis' (secondary: Sandal 2018 Table 2). Route, rate and duration not reported. Neither text names a control group; coded as comparator because Groups 2 and 3 are described as '1 +' add-ons to this regimen."
+    },
+    {
+     "name": "Group 2: Group 1 regimen + dopamine",
+     "n": 35,
+     "role": "intervention",
+     "details": "'Group 2: 1 + dopamine at 3 μg/kg/min (35)' ('1 +' read as the Group 1 regimen of 2 mg/kg furosemide and 500 mg/kg mannitol, plus dopamine); timing 'before arterial anastomosis' (secondary: Sandal 2018 Table 2). Duration of the dopamine infusion not reported."
+    },
+    {
+     "name": "Group 3: Group 1 regimen + aminophylline",
+     "n": 35,
+     "role": "intervention",
+     "details": "'Group 3: 1 + 3 mg/kg aminophylline (35)' ('1 +' read as the Group 1 regimen plus aminophylline); timing 'before arterial anastomosis' (secondary: Sandal 2018 Table 2). Route and rate not reported."
+    },
+    {
+     "name": "Group 4: dextrose 5% + NaHCO3 + mannitol + IV fluids (by inference, the 'forced diuresis'…",
+     "n": 35,
+     "role": "intervention",
+     "details": "'Group 4: 300 ml of dextrose 5%, 100 ml NaHCO3,100 ml mannitol + IV fluids (35)'; timing 'before arterial anastomosis' (secondary: Sandal 2018 Table 2). NaHCO3 and mannitol concentrations, and the type, volume and rate of the additional 'IV fluids', are not reported; no furosemide is listed for this group. Sandal's in…"
+    }
+   ],
+   "co_interventions": "None reported beyond the tabulated regimen. Mannitol is part of all four regimens (500 mg/kg in Group 1 and, on the reading of '1 +' as the Group 1 regimen, in Groups 2-3; '100 ml mannitol' in Group 4) and Sandal 2018 l…",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "urine output",
+     "timepoint": null,
+     "by_arm": "Group 1 (furosemide 2 mg/kg + mannitol 500 m…: no value reported; not named among the groups with higher values; Group 2 (Group 1 regimen + dopamine 3 μg/kg/…: 'higher' (no numerical value reported); Group 3 (Group 1 regimen + aminophylline 3 m…: no value reported; not named among the groups with higher values; Group 4 (dextrose 5% / NaHCO3 / mannitol + I…: 'higher' (no numerical value reported)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (creatinine clearance, CrCl)",
+     "timepoint": null,
+     "by_arm": "Group 1 (furosemide 2 mg/kg + mannitol 500 m…: no value reported; not named among the groups with higher values; Group 2 (Group 1 regimen + dopamine 3 μg/kg/…: 'higher' (no numerical value reported); Group 3 (Group 1 regimen + aminophylline 3 m…: no value reported; not named among the groups with higher values; Group 4 (dextrose 5% / NaHCO3 / mannitol + I…: 'higher' (no numerical value reported)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (sodium excretion)",
+     "timepoint": null,
+     "by_arm": "Group 1 (furosemide 2 mg/kg + mannitol 500 m…: no value reported; not named among the groups with higher values; Group 2 (Group 1 regimen + dopamine 3 μg/kg/…: 'higher' (no numerical value reported); Group 3 (Group 1 regimen + aminophylline 3 m…: no value reported; not named among the groups with higher values; Group 4 (dextrose 5% / NaHCO3 / mannitol + I…: 'higher' (no numerical value reported)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 3,
+   "key_finding": "Per Sandal 2018 Table 2 (no abstract or full text available), in a four-arm randomised trial (35 recipients per group) of diuresis regimens given before arterial anastomosis, 'Sodium excretion, urine output, CrCl were higher in groups 2 and 4' (Group 1 regimen + dopamine 3 μg/kg/min; '300 ml of dextrose 5%, 100 ml NaHCO3,100 ml mannitol + IV fluids'), with no numbers, timepoints or statistics reported. DGF is not reported in the available texts.",
+   "rob": "RoB 2: Alto",
+   "rob_direction": "Unpredictable",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "SOURCES: no abstract (field empty) and no full text, so 'abstract_plus_secondary_review' here means title + one Sandal 2018 Table 2 row. From the TITLE: randomised, controlled, double-blind design; population ('patients receiving kidney transplantation'); 'di…",
+   "fluid_and_haemodynamic_data": {
+    "intraoperative_fluid_volume": "Group 4 only (secondary: Sandal 2018 Table 2): '300 ml of dextrose 5%, 100 ml NaHCO3,100 ml mannitol + IV fluids', given 'before arterial anastomosis'; type and volume of the 'IV fluids' not stated. Fluid volumes for Groups 1-3 and total intraoperative volume…",
+    "vasopressor_use": "Group 2: 'dopamine at 3 μg/kg/min' added to the Group 1 regimen as a diuresis method (duration not stated; secondary: Sandal 2018 Table 2). No other vasopressor data reported."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Secondary: Sandal 2018 Table 2: Group 1 '2 mg/kg furosemide and 500 mg/kg mannitol'; Group 2 '1 + dopamine at 3 μg/kg/min'; Group 3 '1 + 3 mg/kg aminophylline'; Group 4 '300 ml of dextrose 5%, 100 ml NaHCO3,100 ml mannitol + IV fluids' (no furosemide listed).…",
+    "urine_output_response": "'Sodium excretion, urine output, CrCl were higher in groups 2 and 4' (no values, timepoints or statistics); Sandal's interpretation: 'Increased urinary output and higher CrCl was noted in those receiving dopamine and forced diuresis' (secondary: Sandal 2018 T…"
+   }
+  },
+  {
+   "key": "Udomkarnjananun2019Furosemide",
+   "rid": "R0533",
+   "label": "Udomkarnjananun 2019",
+   "country": "Thailand",
+   "design": "acurácia prognóstica",
+   "text_basis": "abstract_only",
+   "n": 59,
+   "population": null,
+   "donor_type": "Deceased donor kidney transplantation (DDKT) only, as stated in abstract; breakdown DBD / DCD / expanded criteria not reported",
+   "arms": [
+    {
+     "name": "Furosemide stress test cohort (all enrolled DDKT recipients)",
+     "n": 59,
+     "role": "exposure level",
+     "details": "Index test (not a preventive intervention): single dose of intravenous furosemide, 1.5 mg/kg at 3 h after allograft reperfusion; urine volume recorded hourly after FST until 6 h. 'FST non-responsive' = 4-h urine volume less than 350 mL (reported as the best cut-off value for predicting DGF). Number of responsive / non…"
+    }
+   ],
+   "co_interventions": "not reported in abstract (fluids, mannitol, other diuretics, vasopressors, immunosuppression not described)",
+   "dgf_definition": "requiring dialysis within the first week after transplantation",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "within the first week after transplantation",
+     "by_arm": "Furosemide stress test cohort (all enrolled…: 24 of 59 enrolled developed DGF (percentage not printed)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (prognostic accuracy of FST for DGF: 4-h urine volume less than 350 mL = FST non-responsive)",
+     "timepoint": "index test: '4-h urine volume' after the FST (single IV furosemide do…",
+     "by_arm": "Furosemide stress test cohort (all enrolled…: 87.5% sensitivity, 82.9% specificity, and 82.5% accuracy (2x2 counts, predictive values a…",
+     "effect": "sensitivity 87.5%; specificity 82.9%; accuracy 82.5% (no confidence intervals reported in abstract). CAUTION (verifier arithmetic…",
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (association of 4-h urine volume after FST with DGF, multiple logistic regression)",
+     "timepoint": "4-h urine volume after FST; DGF within the first week after transplan…",
+     "by_arm": "Furosemide stress test cohort (all enrolled…: odds ratio of 0.993 (0.986-0.999, p = 0.035) for the 4-h urine volume to predict DGF",
+     "effect": "OR 0.993 (0.986-0.999); interval not labelled as 95% CI in the abstract; unit of urine volume for the OR not stated",
+     "p": "p = 0.035",
+     "adjusted": "multiple logistic regression; covariates not reported in abstract",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (comparative predictive accuracy for DGF: FST versus urine NGAL, resistive index of renal arteries, eff…",
+     "timepoint": "immediate / early post-transplant period (exact timing of NGAL, RI an…",
+     "by_arm": "Furosemide stress test cohort (all enrolled…: FST reported as more accurate than urine NGAL, RI of renal arteries, and ERPF; no numeric…",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 4,
+   "key_finding": "In 59 deceased-donor kidney transplant recipients (24 developed DGF), a 4-h urine volume less than 350 mL after IV furosemide 1.5 mg/kg given 3 h after reperfusion predicted DGF with 87.5% sensitivity, 82.9% specificity and 82.5% accuracy. In multiple logistic regression the 4-h urine volume had an odds ratio of 0.993 (0.986-0.999, p = 0.035) for DGF. (Verifier caution: the printed 82.5% accuracy is arithmetically incompatible with the printed sensitivity and specificity if they come from the same 2x2 table; see e…",
+   "rob": "QUADAS-2: Alto",
+   "rob_direction": "Overestimation of sensitivity / specificity (cut-off chosen as the best-performing value in the same cohort); possible further overestimation if post-furosemide urine ou…",
+   "notes": "ABSTRACT ONLY: no full text was available, so age, sex, donor characteristics, cold ischaemia time, immunosuppression, fluid management, co-interventions, 2x2 counts, AUC values, comparator biomarker results, funding and conflicts are not reported here and mu…",
+   "fluid_and_haemodynamic_data": {
+    "other_monitoring": "Postoperative dynamic tests: resistive index (RI) of renal arteries and effective renal plasma flow (ERPF); urine neutrophil gelatinase-associated lipocalin (NGAL). No values reported in abstract."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide stress test: single dose of intravenous furosemide, 1.5 mg/kg at 3 h after allograft reperfusion (all recipients)",
+    "urine_output_response": "Urine volume recorded hourly after FST until 6 h. Best cut-off for predicting DGF: 4-h urine volume less than 350 mL (FST non-responsive). Actual urine volumes by DGF status not reported in abstract."
+   }
+  },
+  {
+   "key": "McMahon2018The",
+   "rid": "R0615",
+   "label": "McMahon 2018",
+   "country": null,
+   "design": "acurácia prognóstica",
+   "text_basis": "abstract_only",
+   "n": null,
+   "population": null,
+   "donor_type": "Deceased donor kidney transplant only, as stated in abstract ('patients undergoing deceased donor kidney transplant'); breakdown DBD / DCD / expanded…",
+   "arms": [
+    {
+     "name": "Furosemide stress test cohort (deceased donor kidney transplant recipients)",
+     "n": null,
+     "role": "exposure level",
+     "details": "Index test (not a preventive intervention): a single 100 mg dose of intraoperative intravenous furosemide after the anastomosis of the renal vessels (FST). Recipient urinary output measured at 2 and 6 h post furosemide administration. Optimal cut-off reported for predicting DGF: urinary output <600 mls at 6 h. Numbers…"
+    }
+   ],
+   "co_interventions": "not reported in abstract (fluids, mannitol, other diuretics, vasopressors, immunosuppression not described)",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "index test: urinary output at 6 h post furosemide administration (cut…",
+     "by_arm": "Furosemide stress test cohort (deceased dono…: ROC analysis: area-under-the curve of 0.85 at an optimal urinary output cut-off of <600 m…",
+     "effect": "AUC 0.85; sensitivity 83%; specificity 74% at urinary output cut-off <600 mls at 6 h (no confidence intervals reported in abstrac…",
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (need for RRT predicted by the FST, adjusted multiple logistic regression)",
+     "timepoint": "'at 2 and 6 h post kidney transplantation (KT)' as printed; time wind…",
+     "by_arm": "Furosemide stress test cohort (deceased dono…: FST reported to have 'predicted the need for RRT at 2 and 6 h post kidney transplantation…",
+     "effect": null,
+     "p": null,
+     "adjusted": "adjusted multiple logistic regression; covariates not reported in abstract",
+     "direction": "association_reported_without_test_result (the abstract states that on an adjusted multiple logistic regression the FST 'predicted the need for RRT'; no odds ratio, confidence interval or p value is printed; prognostic association with no intervention-versus-comparator contrast, so it cannot be classified as favours_intervention or favours_comparator)"
+    }
+   ],
+   "n_outcomes_total": 2,
+   "key_finding": "In deceased donor kidney transplant recipients (sample size not reported in abstract), a urinary output <600 mls at 6 h after a single 100 mg intraoperative intravenous furosemide dose given after vascular anastomosis predicted DGF with an AUC of 0.85, sensitivity 83% and specificity 74%. On adjusted multiple logistic regression the FST also predicted the need for RRT (no effect estimates given in abstract).",
+   "rob": "QUADAS-2: Alto",
+   "rob_direction": "Overestimation of AUC / sensitivity / specificity (cut-off selected as the optimal value in the same cohort); possible further overestimation if post-furosemide urine ou…",
+   "notes": "ABSTRACT ONLY: no full text was available, so sample size, DGF incidence, DGF definition, country, centre(s), study period, prospective vs retrospective design, age, sex, donor characteristics, cold ischaemia time, immunosuppression, fluid management, co-inte…",
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide stress test: a single 100 mg dose of intravenous furosemide given intraoperatively after the anastomosis of the renal vessels",
+    "urine_output_response": "Recipient urinary output measured at 2 and 6 h post furosemide administration. Optimal cut-off for predicting DGF: urinary output <600 mls at 6 h (AUC 0.85; sensitivity 83%; specificity 74%). Actual urine volumes by DGF status not reported in abstract."
+   }
+  }
+ ]
+}

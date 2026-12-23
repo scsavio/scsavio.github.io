@@ -1,0 +1,1133 @@
+{
+ "question": "Q1_preop_volume_dialysis",
+ "title": "Volemia pré-operatória e diálise/ultrafiltração pré-transplante",
+ "n_studies": 11,
+ "studies": [
+  {
+   "key": "Kikic2009Effect",
+   "rid": "R0974",
+   "label": "Kikić 2009",
+   "country": "Austria",
+   "design": "ECR",
+   "text_basis": "fulltext",
+   "n": 220,
+   "population": "adult",
+   "donor_type": "Deceased donor in all (100%); living donor 0%; 'nonheart-beating donor transplantation' was an exclusion criterion (DBD/DCD terms not used). ECD dono…",
+   "arms": [
+    {
+     "name": "Trial 1 (potassium ≤5.0 mEq/L): pretransplant haemodialysis",
+     "n": 56,
+     "role": "intervention",
+     "details": "One session of haemodialysis immediately before deceased-donor transplant surgery: full-synthetic low-flux polysulfone membrane (F8 or Fx8, Fresenius; membrane surface area 1.8 m2), bicarbonate-buffered dialysate, blood flow 200 to 400 mL/min, dialysate flow 500 mL/min, 'dialyzed for 3.0 hr without ultrafiltration'. A…"
+    },
+    {
+     "name": "Trial 1 (potassium ≤5.0 mEq/L): no dialysis",
+     "n": 54,
+     "role": "comparator",
+     "details": "No haemodialysis session before transplant surgery ('no such treatment'). By the exclusion criterion the last maintenance haemodialysis was at least 16 hr before randomization; exact interval since last dialysis not reported."
+    },
+    {
+     "name": "Trial 2 (potassium >5.0 mEq/L): pretransplant haemodialysis with regional citrate anticoa…",
+     "n": 44,
+     "role": "intervention",
+     "details": "Pretransplant haemodialysis as in Trial 1 (low-flux polysulfone F8 or Fx8, 1.8 m2; blood flow 200 to 400 mL/min; dialysate flow 500 mL/min; 3.0 hr without ultrafiltration) with trisodium citrate at a rate of 25 to 50 mmol/hr via the arterial line; calcium supplemented by continuous infusion of half molar calcium chlor…"
+    },
+    {
+     "name": "Trial 2 (potassium >5.0 mEq/L): pretransplant haemodialysis with heparin anticoagulation",
+     "n": 66,
+     "role": "comparator",
+     "details": "Pretransplant haemodialysis as in Trial 1 (low-flux polysulfone F8 or Fx8, 1.8 m2; bicarbonate-buffered dialysate; blood flow 200 to 400 mL/min; dialysate flow 500 mL/min; 3.0 hr without ultrafiltration) with heparin: initial bolus of 1000 U followed by continuous infusion of 1000 U/hr."
+    }
+   ],
+   "co_interventions": "'During and shortly after transplantation optimal hydration was pursued' (no fluid type, volume or haemodynamic target reported). Organs allocated by Eurotransplant, usually HTK-preserved. Immunosuppression started oral…",
+   "dgf_definition": "'DGF (according to the most common definition [21] need for dialysis within the first posttransplant week)' (Methods, Secondary Outcome Measures); restated in Discussion…",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "first posttransplant week - TRIAL 1 (dialysis vs no dialysis)",
+     "by_arm": "Trial 1: Dialysis (N=56): 15 (27) [N (%)]; Trial 1: No dialysis (N=54): 12 (22) [N (%)]; Trial 1: All recipients (N=110): 27 (25) [N (%)]",
+     "effect": null,
+     "p": "0.66",
+     "adjusted": "unadjusted (Fisher's exact test); no adjusted DGF estimate reported. Discussion, not DGF-…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "first posttransplant week - TRIAL 2 (citrate vs heparin anticoagulati…",
+     "by_arm": "Trial 2: Citrate (N=44): 9 (21) [N (%)]; Trial 2: Heparin (N=66): 20 (30) [N (%)]; Trial 2: All recipients (N=110): 29 (26) [N (%)]",
+     "effect": null,
+     "p": "0.28",
+     "adjusted": "unadjusted (Fisher's exact test)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "posttransplant day 5, re-expressed MDRD equation (patients on posttra…",
+     "by_arm": "Trial 1: Dialysis (N=56): 12 (5–36) mL/min/1.73 m2, median (IQR); Trial 1: No dialysis (N=54): 13 (5–37) mL/min/1.73 m2, median (IQR); Trial 1: All recipients (N=110): 12 (5–36) mL/min/1.73 m2, median (IQR)",
+     "effect": null,
+     "p": "0.98 (unadjusted); multivariate analysis P=0.51",
+     "adjusted": "Main comparison unadjusted (Kruskal-Wallis). Multivariate model: female donor, recipient…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "posttransplant day 5, re-expressed MDRD equation - TRIAL 2",
+     "by_arm": "Trial 2: Citrate (N=44): 17 (8–31) mL/min/1.73 m2, median (IQR); Trial 2: Heparin (N=66): 14 (6–38) mL/min/1.73 m2, median (IQR); Trial 2: All recipients (N=110): 16 (7–34) mL/min/1.73 m2, median (IQR)",
+     "effect": null,
+     "p": "0.57 (unadjusted); multivariate model P=0.87",
+     "adjusted": "Main comparison unadjusted (Kruskal-Wallis). Multivariate model: recipient age, retranspl…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "slow graft function",
+     "timepoint": "postoperative day 5 (serum creatinine >3 mg/dL on postoperative day 5…",
+     "by_arm": "Trial 1: Dialysis (N=56): 15 (27) [N (%)]; Trial 1: No dialysis (N=54): 16 (30) [N (%)]; Trial 1: All recipients (N=110): 31 (28) [N (%)]",
+     "effect": null,
+     "p": "0.83",
+     "adjusted": "unadjusted (Fisher's exact test)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "slow graft function",
+     "timepoint": "postoperative day 5 - TRIAL 2",
+     "by_arm": "Trial 2: Citrate (N=44): 14 (32) [N (%)]; Trial 2: Heparin (N=66): 15 (23) [N (%)]; Trial 2: All recipients (N=110): 29 (26) [N (%)]",
+     "effect": null,
+     "p": "0.38",
+     "adjusted": "unadjusted (Fisher's exact test)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "primary non-function",
+     "timepoint": "not defined in the text - TRIAL 1",
+     "by_arm": "Trial 1: Dialysis (N=56): 2 (4) [N (%)]; Trial 1: No dialysis (N=54): 3 (6) [N (%)]; Trial 1: All recipients (N=110): 5 (5) [N (%)]",
+     "effect": null,
+     "p": "0.68",
+     "adjusted": "unadjusted (Fisher's exact test)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "primary non-function",
+     "timepoint": "not defined in the text - TRIAL 2",
+     "by_arm": "Trial 2: Citrate (N=44): 2 (5) [N (%)]; Trial 2: Heparin (N=66): 2 (4) [N (%)]; Trial 2: All recipients (N=110): 4 (4) [N (%)]",
+     "effect": null,
+     "p": ">0.99",
+     "adjusted": "unadjusted (Fisher's exact test)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "mortality",
+     "timepoint": "immediately posttransplantation (incidental mention only; mortality w…",
+     "by_arm": "Trial 1: Dialysis (N=56): One patient died immediately posttransplantation because of a bleeding complication; Trial 1: No dialysis (N=54): not reported",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "graft survival",
+     "timepoint": "1-yr actuarial death-censored graft survival - TRIAL 1",
+     "by_arm": "Trial 1: Dialysis (N=56): 89 (%); Trial 1: No dialysis (N=54): 91 (%); Trial 1: All recipients (N=110): 90 (%)",
+     "effect": null,
+     "p": "0.51",
+     "adjusted": "unadjusted (product limit estimation; 'Wilcoxon log-rank test')",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "graft survival",
+     "timepoint": "1-yr actuarial death-censored graft survival - TRIAL 2",
+     "by_arm": "Trial 2: Citrate (N=44): 90 (%); Trial 2: Heparin (N=66): 88 (%); Trial 2: All recipients (N=110): 89 (%)",
+     "effect": null,
+     "p": "0.44",
+     "adjusted": "unadjusted (product limit estimation; 'Wilcoxon log-rank test')",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "posttransplant day 5 (patients on dialysis classified as 8.0 mg/dL) -…",
+     "by_arm": "Trial 1: Dialysis (N=56): 4.7 (1.9–8) mg/dL, median (IQR); Trial 1: No dialysis (N=54): 4.1 (1.8–8) mg/dL, median (IQR); Trial 1: All recipients (N=110): 4.4 (1.9–8) mg/dL, median (IQR)",
+     "effect": null,
+     "p": "0.84",
+     "adjusted": "unadjusted (Kruskal-Wallis)",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 25,
+   "key_finding": "In 110 normokalaemic (potassium ≤5.0 mEq/L) deceased-donor recipients, one 3.0-hr pretransplant haemodialysis session without ultrafiltration versus no dialysis showed no significant difference in DGF (15 (27%) of 56 vs 12 (22%) of 54, P=0.66) or day-5 MDRD eGFR (median 12 [IQR 5–36] vs 13 [5–37] mL/min/1.73 m2, P=0.98); the authors state the trials were not powered for DGF (about 680 patients per trial would have been needed to detect a 10% difference). In the sister trial (potassium >5.0 mEq/L, n=110), citrate v…",
+   "rob": "RoB 2: Algumas preocupações",
+   "rob_direction": "Unpredictable",
+   "notes": "1) The paper reports TWO sister RCTs. Only Trial 1 (potassium ≤5.0 mEq/L: dialysis n=56 vs no dialysis n=54) addresses Q1; Trial 2 (potassium >5.0 mEq/L: heparin n=66 vs citrate n=44, all dialysed) is outside the review questions and its outcomes are recorded…",
+   "fluid_and_haemodynamic_data": {
+    "postoperative_fluid_protocol": "Only statement: 'During and shortly after transplantation optimal hydration was pursued.' No fluid type, volume, rate or target given. 'Patients with major fluid overload were subjected to ultrafiltration' (posttransplant)."
+   },
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "Trial 1 intervention: one haemodialysis session immediately before transplant surgery, 3.0 hr, WITHOUT ultrafiltration (Discussion: 'we precluded application of ultrafiltration before surgery'; net fluid balance or volume status after the session not reported…",
+    "other": "Trial membership was set by pretransplant serum potassium ('a concentration >5.0 mEq/L was regarded as a requirement for preoperative dialysis'). No relation between kg above dry weight and DGF was analysed. Post-dialysis weight and ultrafiltration volumes: n…"
+   }
+  },
+  {
+   "key": "VanLoo1998Pretransplantation",
+   "rid": "R1355",
+   "label": "Van Loo 1998",
+   "country": null,
+   "design": "ECR",
+   "text_basis": "abstract_only",
+   "n": 57,
+   "population": null,
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "BICM with UF (HD <24 h before transplantation)",
+     "n": null,
+     "role": "intervention",
+     "details": "Haemodialysis in the 24 h preceding kidney transplantation with a complement-activating cuprophane dialyzer (bioincompatible membrane, BICM) and with ultrafiltration (UF). UF volume, UF rate, session length, post-dialysis weight versus dry weight and the interval between end of dialysis and surgery are not reported in…"
+    },
+    {
+     "name": "BCM with UF (HD <24 h before transplantation)",
+     "n": null,
+     "role": "intervention",
+     "details": "Haemodialysis in the 24 h preceding kidney transplantation with a polysulfone dialyzer (biocompatible membrane, BCM) and with ultrafiltration. UF volume, UF rate and weight versus dry weight not reported in the abstract. Stratum size not reported. Results described only as 'intermediate'."
+    },
+    {
+     "name": "BICM without UF (HD <24 h before transplantation)",
+     "n": null,
+     "role": "comparator",
+     "details": "Haemodialysis in the 24 h preceding kidney transplantation with a cuprophane dialyzer (BICM) and without ultrafiltration. Stratum size not reported. Results described only as 'intermediate'."
+    },
+    {
+     "name": "BCM without UF (HD <24 h before transplantation)",
+     "n": null,
+     "role": "comparator",
+     "details": "Haemodialysis in the 24 h preceding kidney transplantation with a polysulfone dialyzer (BCM) and without ultrafiltration. Stratum size not reported."
+    },
+    {
+     "name": "HD >24 h before transplantation",
+     "n": 13,
+     "role": "exposure level",
+     "details": "Haemodialysis more than 24 h before transplantation. The abstract compares patients 'who underwent dialysis with UF more than 24 h before transplantation' with those dialysed with UF less than 24 h before; it does not say whether all 13 patients received UF, which membrane was used, the exact interval, or the UF volum…"
+    }
+   ],
+   "co_interventions": "not reported in the abstract",
+   "dgf_definition": "The term 'delayed graft function' is not used in the abstract. Closest outcome, verbatim: \"acute renal failure (ARF; defined as urinary volume < 500 ml/d and/or necessit…",
+   "outcomes": [
+    {
+     "outcome": "DGF (study term: acute renal failure, ARF = urinary volume < 500 ml/d and/or necessity for posttransplantatio…",
+     "timepoint": "after transplantation; time window not stated in the abstract",
+     "by_arm": "BICM with UF (HD <24 h before transplantatio…: incidence reported as 'higher'; no counts or percentages in the abstract; BCM without UF (HD <24 h before transplantat…: reference group; no counts or percentages in the abstract; BICM without UF and BCM with UF: not reported for this outcome in the abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "slow graft function (closest review category; study term: early graft dysfunction, defined as T1/2Scr > 3.5 d…",
+     "timepoint": "after transplantation; derived from the time for serum creatinine to…",
+     "by_arm": "BICM with UF (HD <24 h before transplantatio…: incidence reported as 'higher'; no counts or percentages in the abstract; BCM without UF (HD <24 h before transplantat…: reference group; no counts or percentages in the abstract; BICM without UF and BCM with UF: not reported for this outcome in the abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "other: evolution of renal function parameters - dialysis with UF <24 h versus >24 h before transplantation",
+     "timepoint": "after transplantation; parameters and time points not specified for t…",
+     "by_arm": "Dialysis with UF less than 24 h before trans…: less favourable evolution; no values in the abstract; Dialysis with UF more than 24 h before trans…: 'more beneficial evolution of renal function parameters'; no values in the abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine - UF versus no UF",
+     "timepoint": "days 0, 2, 5, 10, and 30 ('by variance analysis' is printed only afte…",
+     "by_arm": "UF (membranes pooled): Scr 'higher'; no values in the abstract; No UF (membranes pooled): reference group; no values in the abstract",
+     "effect": null,
+     "p": "P = 0.0009",
+     "adjusted": null,
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine - membrane comparison, BCM versus BICM (direction recorded AS PRINTED; it appears inconsiste…",
+     "timepoint": "days 0, 2, 5, 10, and 30 (compared by variance analysis)",
+     "by_arm": "BCM (polysulfone; UF strata pooled): Scr 'higher' as printed; no values in the abstract; BICM (cuprophane; UF strata pooled): Scr lower as printed; no values in the abstract",
+     "effect": null,
+     "p": "P < 0.0001 by variance analysis",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "other: T1/2Scr (time for serum creatinine to decrease 50%) - UF versus no UF",
+     "timepoint": "after transplantation",
+     "by_arm": "UF (membranes pooled): 7.1 +/- 7.7 d; No UF (membranes pooled): 2.7 +/- 2.0 d",
+     "effect": null,
+     "p": "P < 0.01",
+     "adjusted": null,
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "other: T1/2Scr (time for serum creatinine to decrease 50%) - membrane comparison, BICM versus BCM",
+     "timepoint": "after transplantation",
+     "by_arm": "BICM (cuprophane; UF strata pooled): 7.4 +/- 7.9 d; BCM (polysulfone; UF strata pooled): 3.1 +/- 2.9 d",
+     "effect": null,
+     "p": "P < 0.05",
+     "adjusted": null,
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "other: T1/2Scr (time for serum creatinine to decrease 50%) - BICM with UF versus BCM without UF",
+     "timepoint": "after transplantation",
+     "by_arm": "BICM with UF (HD <24 h before transplantatio…: 9.3 +/- 9.1 d; BCM without UF (HD <24 h before transplantat…: 1.7 +/- 0.8 d; BICM without UF and BCM with UF: 'intermediate results'; no values in the abstract",
+     "effect": null,
+     "p": "P < 0.01",
+     "adjusted": null,
+     "direction": "favours_comparator"
+    }
+   ],
+   "n_outcomes_total": 8,
+   "key_finding": "In recipients haemodialysed within 24 h before transplantation (44 patients, stratified by membrane and UF), the time for serum creatinine to fall 50% was 7.1 +/- 7.7 d with UF versus 2.7 +/- 2.0 d without UF (P < 0.01), and 9.3 +/- 9.1 d with BICM plus UF versus 1.7 +/- 0.8 d with BCM without UF (P < 0.01). The incidence of ARF (urinary volume < 500 ml/d and/or posttransplantation hemodialysis) and of early graft dysfunction was reported as higher with BICM plus UF than with BCM without UF, with no numbers given…",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Probably favours comparator (no UF / BCM), away from the null: patients who need ultrafiltration immediately before transplantation are plausibly more fluid-overloaded a…",
+   "notes": "1) ABSTRACT ONLY: no full text was available; nothing here describes what the full paper may contain. 2) DESIGN: the abstract does not state whether the study was retrospective or prospective, nor how membrane and UF were assigned; 'retrospective cohort' is c…",
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "Timing: 44 patients had haemodialysis in the 24 h preceding kidney transplantation and 13 patients more than 24 h before transplantation. The 44 patients dialysed <24 h before transplantation were stratified by dialyzer (cuprophane, BICM versus polysulfone, B…",
+    "other": "No measure of preoperative volume status (weight, CVP, bioimpedance, blood pressure) is reported in the abstract."
+   }
+  },
+  {
+   "key": "Dawidson1987Intravascular",
+   "rid": "R1493",
+   "label": "Dawidson I 1987",
+   "country": null,
+   "design": "ECR",
+   "text_basis": "abstract_only",
+   "n": 17,
+   "population": null,
+   "donor_type": "Living related donors, as reported: '17 kidney transplant recipients and their living related donors'. No deceased / DCD / DBD / expanded-criteria do…",
+   "arms": [
+    {
+     "name": "Albumin",
+     "n": null,
+     "role": "intervention",
+     "details": "Recipients 'randomized to receive albumin or dextran-40 infusions and given 0.5 g/kg during surgery'. Albumin concentration, volume in mL, infusion rate and exact intraoperative timing are not reported in the abstract. No haemodynamic target reported."
+    },
+    {
+     "name": "Dextran-40",
+     "n": null,
+     "role": "comparator",
+     "details": "Recipients 'randomized to receive albumin or dextran-40 infusions and given 0.5 g/kg during surgery'. Dextran-40 concentration for recipients is not stated (the abstract states '10% dextran-40' only for the donors). Volume in mL, infusion rate and exact intraoperative timing not reported. No haemodynamic target report…"
+    }
+   ],
+   "co_interventions": "'Electrolyte and 5% glucose infusions averaged 5580 ml/24 h, to match the urinary output' (reported for recipients as a whole, not by arm). Mannitol, furosemide, dopamine, CVP target: not reported in the abstract.",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "not reported",
+     "by_arm": "Albumin: not reported (no numeric value in the abstract); Dextran-40: not reported (no numeric value in the abstract)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "not reported for this comparison",
+     "by_arm": "Albumin: not reported (no numeric value in the abstract); Dextran-40: not reported (no numeric value in the abstract)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "urine output (association with preoperative extracellular water volume; non-randomised analysis across recipi…",
+     "timepoint": "first 24 h after transplantation",
+     "by_arm": "All recipients (not by randomised arm): preoperative volume of extracellular water 'correlated linearly' to 'the urine flow the f…",
+     "effect": "Linear correlation reported; coefficient not given in the abstract",
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (delayed urinary onset - closest reported proxy for DGF; not defined in the abstract and NOT reported b…",
+     "timepoint": "not reported",
+     "by_arm": "Albumin: not reported; Dextran-40: not reported; Recipients with immediate urinary onset (not…: 'blood volume (BV) and PV of more than 70 and 45 ml/kg, respectively'; Recipients with delayed urinary onset (not a…: 'lower BV and PV values' (no numbers printed in the abstract); All recipients (not by randomised arm): inci…: 'five patients' with delayed vs 'Twelve patients' with immediate urinary onset among the…",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (plasma volume expansion)",
+     "timepoint": "not reported",
+     "by_arm": "Albumin: not reported (no numeric value in the abstract); Dextran-40: not reported (no numeric value in the abstract)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 5,
+   "key_finding": "In 17 living-related kidney transplant recipients randomised to albumin or dextran-40 (0.5 g/kg during surgery), 'No difference was found in urine volume, serum creatinine, or PV expansion' (no numbers given in the abstract). Twelve patients with immediate urinary onset had BV and PV of more than 70 and 45 ml/kg, respectively, versus lower BV and PV values in five patients with delayed urinary onset.",
+   "rob": "RoB 2: Algumas preocupações",
+   "rob_direction": "Unpredictable",
+   "notes": "1) No full text (source = null); the abstract is truncated at 250 words, so the closing results and the conclusion are missing; authors_conclusion and limitations are therefore empty. 2) The abstract never uses the term DGF and gives no definition; 'delayed u…",
+   "fluid_and_haemodynamic_data": {
+    "intraoperative_fluid_volume": "Recipients: colloid (albumin or dextran-40) 'given 0.5 g/kg during surgery'; intraoperative crystalloid volume not reported separately. Recipients overall: 'Electrolyte and 5% glucose infusions averaged 5580 ml/24 h, to match the urinary output'. Donors (not…",
+    "postoperative_fluid_protocol": "'Electrolyte and 5% glucose infusions averaged 5580 ml/24 h, to match the urinary output' (recipients). The abstract does not say whether the 24 h is intraoperative plus postoperative or postoperative only, and gives no replacement rule beyond 'to match the u…",
+    "other_monitoring": "Body fluid compartments and intravascular volumes: extracellular water, total body water, plasma volume (PV), blood volume (BV). 'Total intravascular albumin (TIA) and total intravascular dextran (TID) were calculated from the plasma concentrations and plasma…"
+   },
+   "preoperative_volume_data": {
+    "other": "[trecho citado omitido] No values, coefficient or threshold printed in the abstract. Timing of the BV / PV measurements that separated immediate from delayed urinary onset (preoperative vs postoperative) is not stated in the abstract."
+   }
+  },
+  {
+   "key": "Fernandes2026Timing",
+   "rid": "R0101",
+   "label": "Fernandes 2026",
+   "country": "not reported in the supplied text (cent…",
+   "design": "coorte retrospectiva",
+   "text_basis": "fulltext",
+   "n": 289,
+   "population": "adult",
+   "donor_type": "100% deceased donor (inclusion criterion; living-donor recipients not included). Table 1: Donation after brain death (DBD) 209 (69%); Donation after…",
+   "arms": [
+    {
+     "name": "Whole cohort - HD–KT interval as a continuous exposure (no discrete groups)",
+     "n": 289,
+     "role": "exposure level",
+     "details": "Exposure = interval between the start of the last HD session and anesthetic induction. Median 27 hours (interquartile range, 11.5-43.5). Modelled as a continuous variable using restricted cubic splines; no categories, cut-offs or comparison groups were defined a priori. Data-derived points reported for surgical revisi…"
+    }
+   ],
+   "co_interventions": "Anticoagulation during last HD session (Table 1): low-molecular-weight heparin 198 (69%); unfractionated heparin 71 (25%); none 19 (6.6%). Perioperative fluids, mannitol, furosemide, albumin, vasopressors, CVP targets:…",
+   "dgf_definition": "delayed graft function, defined as dialysis requirement within 7 days (except for isolated hyperkalemia)",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days of transplantation",
+     "by_arm": "Whole cohort (N = 289): 61 (21%); Across HD–KT interval (continuous, restricte…: \"similar J-shape risk curve\"; regression spline \"not significant\"; no numerical values re…",
+     "effect": null,
+     "p": null,
+     "adjusted": "not reported for the DGF spline. Methods state multivariable logistic regression with adj…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (surgical revision within 30 days)",
+     "timepoint": "within 30 days of transplantation",
+     "by_arm": "Whole cohort (N = 289): 42 (15%); median time to revision 8 (interquartile range, 2-17) days. Indications (Table…; Across HD–KT interval (continuous, restricte…: significant J-shaped relationship; lowest risk at 34.5 hours; relative risk >1.5 before 1…",
+     "effect": "relative risk >1.5 before 17.5 hours and relative risk >1.5 beyond 56.5 hours; the reference level for these relative risks is NO…",
+     "p": null,
+     "adjusted": "Adjustment set of the main spline not listed. Methods describe multivariable logistic reg…",
+     "direction": "significant_nonlinear_association (J-shaped: higher risk at both short and long intervals; cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "primary non-function",
+     "timepoint": "not reported",
+     "by_arm": "Whole cohort (N = 289): No primary nonfunction occurred",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 3,
+   "key_finding": "Among 289 deceased-donor KT recipients on in-center HD (median HD–KT interval 27 hours, IQR 11.5-43.5), DGF occurred in 61 (21%) and its J-shaped spline association with the HD–KT interval was not significant (no estimate, CI or p value reported). The interval had a significant J-shaped association with 30-day surgical revision (42, 15%): lowest risk at 34.5 hours, relative risk >1.5 before 17.5 hours and beyond 56.5 hours.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable. Confounding by indication and by cold ischaemia time (longer cold ischaemia allows a dialysis session shortly before surgery) could inflate DGF at short i…",
+   "notes": "1) Publication is a research letter with no structured abstract; the 'abstract' field of the input is the opening paragraph of the letter. 2) No numerical result for the DGF association: only \"similar J-shape risk curve\" and \"not significant\"; Figure 1B is no…",
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "Timing: interval between the start of the last HD session and anesthetic induction, median 27 hours (interquartile range, 11.5-43.5). Ultrafiltration rate and deviation from dry weight at the end of the last session were collected from the electronic medical…",
+    "other": "Anticoagulation during last HD session: low-molecular-weight heparin 198 (69%); unfractionated heparin 71 (25%); none 19 (6.6%). Authors' conclusion addresses the practice of an additional pre-transplant dialysis session (not supported routinely without a cle…"
+   }
+  },
+  {
+   "key": "Smudla2019Systolic",
+   "rid": "R0561",
+   "label": "Smudla 2019",
+   "country": null,
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_only",
+   "n": 122,
+   "population": "adult",
+   "donor_type": "deceased donor (all 122: 'adult deceased donor kidney transplant patients'); DBD / DCD / expanded-criteria split not reported, no percentages printed…",
+   "arms": [
+    {
+     "name": "DGF group",
+     "n": 26,
+     "role": "outcome-defined group (not an exposure level; the abstract compares fluid balance, haemodynamic and recipient variables between the DGF and immediate graft function groups)",
+     "details": "Outcome-defined group, not an allocated regimen ('Patients were grouped as DGF and immediate graft function'). Review-relevant exposures reported for this group: fluid balance during the first postoperative day 3310 [SD, 1230] mL; intradialytic weight gain 2.65 [SD, 1.03] kg; residual diuresis 8.7 [SD, 5.2] mL/kg; SBP…"
+    },
+    {
+     "name": "Immediate graft function group",
+     "n": null,
+     "role": "outcome-defined group (not an exposure level; the abstract compares fluid balance, haemodynamic and recipient variables between the DGF and immediate graft function groups)",
+     "details": "Outcome-defined comparison group; n not printed in abstract (122 patients in total, n = 26 with DGF; by subtraction 122 - 26 = 96, an extractor calculation that holds only if all 122 were classified - not printed, so n is left null). Review-relevant exposures reported for this group: fluid balance during the first pos…"
+    }
+   ],
+   "co_interventions": null,
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "not reported in abstract",
+     "by_arm": "Whole cohort (122 adult deceased donor kidne…: 21.3% (n = 26)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "DGF (by exposure: fluid balance during the first postoperative day; exposure values reported per outcome grou…",
+     "timepoint": "first postoperative day",
+     "by_arm": "DGF group (n = 26): 3310 [SD, 1230] mL; Immediate graft function group (n not printe…: 2354 [1812] mL",
+     "effect": null,
+     "p": "P = .01",
+     "adjusted": "unadjusted (comparison of the exposure between outcome-defined groups; no adjustment desc…",
+     "direction": "significant_association (fluid balance higher in DGF group; exposure compared between outcome-defined groups, unadjusted; cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "DGF (by exposure: SBP change compared with baseline value at reperfusion; exposure values reported per outcom…",
+     "timepoint": "intraoperative, at reperfusion",
+     "by_arm": "DGF group (n = 26): -3.16% [SD, 23.37%]; Immediate graft function group (n not printe…: -12.84% [SD, 23.37%]",
+     "effect": null,
+     "p": "P = .047",
+     "adjusted": "unadjusted (comparison of the exposure between outcome-defined groups; no adjustment desc…",
+     "direction": "significant_association (SBP change higher, i.e. smaller fall from baseline, in DGF group; exposure compared between outcome-defined groups, unadjusted; cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "DGF (by exposure: SBP change compared with baseline value at the ending of surgery; exposure values reported…",
+     "timepoint": "intraoperative, at the ending of surgery",
+     "by_arm": "DGF group (n = 26): -5.83% [SD, 26.21%]; Immediate graft function group (n not printe…: -3.26% [SD, 21.81%]",
+     "effect": null,
+     "p": "P = .07",
+     "adjusted": "unadjusted (comparison of the exposure between outcome-defined groups; no adjustment desc…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF (by exposure: SBP change compared with baseline value at the ending of anesthesia; exposure values report…",
+     "timepoint": "at the ending of anesthesia",
+     "by_arm": "DGF group (n = 26): 11.81% [SD, 29.77%]; Immediate graft function group (n not printe…: -1.26% [SD, 21.87%]",
+     "effect": null,
+     "p": "P = .01",
+     "adjusted": "unadjusted (comparison of the exposure between outcome-defined groups; no adjustment desc…",
+     "direction": "significant_association (SBP change higher in DGF group; exposure compared between outcome-defined groups, unadjusted; cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "DGF (by exposure: intradialytic weight gain, term as printed; exposure values reported per outcome group)",
+     "timepoint": "not stated in abstract (listed among 'perioperative factors'); presum…",
+     "by_arm": "DGF group (n = 26): 2.65 [SD, 1.03] kg; Immediate graft function group (n not printe…: 2.16 [SD, 0.79] kg",
+     "effect": null,
+     "p": "P = .07",
+     "adjusted": "unadjusted (comparison of the exposure between outcome-defined groups; no adjustment desc…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF (by recipient characteristic: residual diuresis of recipient; values reported per outcome group)",
+     "timepoint": "not stated in abstract (listed among 'perioperative factors'); presum…",
+     "by_arm": "DGF group (n = 26): 8.7 [SD, 5.2] mL/kg; Immediate graft function group (n not printe…: 14.4 [SD, 10.3] mL/kg",
+     "effect": null,
+     "p": "P = .005",
+     "adjusted": "unadjusted (comparison between outcome-defined groups; no adjustment described in abstrac…",
+     "direction": "significant_association (residual diuresis lower in DGF group; compared between outcome-defined groups, unadjusted; cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "other (shape of the curve of change in systolic blood pressure, by graft-function group - qualitative)",
+     "timepoint": "intraoperative (reperfusion, ending of surgery, ending of anesthesia)",
+     "by_arm": "DGF group (n = 26): tick mark pattern; Immediate graft function group (n not printe…: semicircular shape",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted (descriptive)",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (postoperative renal arterial resistive index)",
+     "timepoint": "postoperative (day not reported)",
+     "by_arm": "DGF group (n = 26): 0.75 [SD, 0.10]; Immediate graft function group (n not printe…: 0.69 [SD, 0.08]",
+     "effect": null,
+     "p": "P = .007",
+     "adjusted": "unadjusted (comparison between outcome-defined groups; no adjustment described in abstrac…",
+     "direction": "significant_association (resistive index higher in DGF group; compared between outcome-defined groups, not between exposure levels; cannot be classified as favours_intervention or favours_comparator)"
+    }
+   ],
+   "n_outcomes_total": 9,
+   "key_finding": "In 122 adult deceased donor kidney recipients (DGF 21.3%, n = 26), the DGF group had a higher fluid balance during the first postoperative day (3310 [SD, 1230] mL vs 2354 [1812] mL; P = .01), lower residual diuresis (8.7 [SD, 5.2] vs 14.4 [SD, 10.3] mL/kg; P = .005) and a 'tick mark' SBP curve, with SBP change vs baseline higher at reperfusion (-3.16% vs -12.84%; P = .047) and at the ending of anesthesia (11.81% vs -1.26%; P = .01). All are comparisons between outcome-defined groups with no adjustment described in…",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Away from the null / upward: the association between a higher first-postoperative-day fluid balance and DGF is likely overestimated, because grafts with delayed function…",
+   "notes": "1) ABSTRACT ONLY: every item not present in the abstract is null; nothing was taken from outside knowledge. Country, centre(s), enrolment period, sex, mean age, immunosuppression, DGF definition, fluid type, intraoperative fluid volume, CVP/MAP, vasopressors…",
+   "fluid_and_haemodynamic_data": {
+    "fluid_balance": "Fluid balance during the first postoperative day: DGF 3310 [SD, 1230] mL vs immediate graft function 2354 [1812] mL; P = .01 (how the balance was calculated is not reported)",
+    "other_monitoring": "Noninvasive haemodynamics: SBP change compared with baseline value, DGF vs immediate graft function: at reperfusion -3.16% [SD, 23.37%] vs -12.84% [SD, 23.37%]; P = .047; at the ending of surgery -5.83% [SD, 26.21%] vs -3.26% [SD, 21.81%]; P = .07; at the end…"
+   },
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "Intradialytic weight gain (term as printed): DGF 2.65 [SD, 1.03] kg vs immediate graft function 2.16 [SD, 0.79] kg; P = .07. Timing of the last dialysis session before transplantation, ultrafiltration volume and weight vs dry weight: not reported in abstract",
+    "other": "Residual diuresis of recipient: DGF 8.7 [SD, 5.2] mL/kg vs immediate graft function 14.4 [SD, 10.3] mL/kg; P = .005 (unit as printed, no time base given)"
+   }
+  },
+  {
+   "key": "VanBiesen2000Peritoneal",
+   "rid": "R1305",
+   "label": "Van Biesen 2000",
+   "country": "Belgium (inferred from 'University Hosp…",
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_only",
+   "n": 119,
+   "population": null,
+   "donor_type": "Cadaveric (deceased) donor in all patients per inclusion ('first cadaveric kidney transplantation'); DBD / DCD / expanded-criteria split not reported…",
+   "arms": [
+    {
+     "name": "PD (peritoneal dialysis as pretransplantation dialysis modality)",
+     "n": 40,
+     "role": "exposure level",
+     "details": "Patients on peritoneal dialysis before a first cadaveric kidney transplantation. Observational exposure group, not an assigned intervention. Index group of the study: for the 'direction' field of the outcomes, 'favours_intervention' means favours PD. No fluid regimen, volume, rate, timing or haemodynamic target is des…"
+    },
+    {
+     "name": "HD (hemodialysis as pretransplantation dialysis modality)",
+     "n": 79,
+     "role": "exposure level",
+     "details": "Patients on hemodialysis before a first cadaveric kidney transplantation. Observational reference group: for the 'direction' field, 'favours_comparator' means favours HD. No fluid regimen, volume, rate, timing or haemodynamic target is described in the abstract."
+    },
+    {
+     "name": "Fluid load (continuous exposure, per liter; whole cohort)",
+     "n": null,
+     "role": "exposure level",
+     "details": "'Fluid load' analysed as a continuous variable expressed per liter. The abstract does NOT define it (which fluids, intra- or postoperative timing, how it was measured) and gives no mean / median volume and no values by group. For the 'direction' field, a higher fluid load is treated as the index level."
+    },
+    {
+     "name": "Body weight gain, BWG (continuous exposure, per kg; whole cohort)",
+     "n": null,
+     "role": "exposure level",
+     "details": "'Body weight gain (BWG)' analysed as a continuous variable expressed per kg. The abstract does NOT define it (reference weight and timing are not stated, so it cannot be told from the abstract whether it is weight above dry weight before transplantation or weight gained around / after surgery) and gives no values. For…"
+    },
+    {
+     "name": "Central venous pressure, CVP (continuous exposure; whole cohort)",
+     "n": null,
+     "role": "exposure level",
+     "details": "Central venous pressure analysed as a continuous variable. The abstract gives no values, units, timing of measurement or CVP target. For the 'direction' field, a higher CVP is treated as the index level."
+    }
+   ],
+   "co_interventions": "not reported in the abstract",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "not reported in the abstract",
+     "by_arm": "HD (hemodialysis as pretransplantation dialy…: 27 patients (group size n=79 as stated in Methods; percentage not printed); PD (peritoneal dialysis as pretransplantatio…: 6 patients (group size n=40 as stated in Methods; percentage not printed); All patients (PD + HD): 33 patients",
+     "effect": null,
+     "p": "P=0.03",
+     "adjusted": "unadjusted (crude comparison of counts; statistical test not named in the abstract)",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "first 24 hr",
+     "by_arm": "All patients (PD + HD): No urine output values printed, and urine output is not compared between PD and HD or acr…",
+     "effect": null,
+     "p": "P<0.001 (univariate correlation with T1/2(SCr));…",
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (acute renal failure, ARF, after renal transplantation - reported separately from DGF; not defined in t…",
+     "timepoint": "not reported in the abstract",
+     "by_arm": "HD (hemodialysis as pretransplantation dialy…: 14 patients (group size n=79 as stated in Methods; percentage not printed); PD (peritoneal dialysis as pretransplantatio…: 0 patients (group size n=40 as stated in Methods; percentage not printed); All patients (PD + HD): 14 patients",
+     "effect": null,
+     "p": "P=0.01",
+     "adjusted": "unadjusted (crude comparison of counts; statistical test not named in the abstract)",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "other (T1/2(SCr): number of days needed to reach a serum creatinine 50% below that before transplantation) -…",
+     "timepoint": "days after transplantation until serum creatinine is 50% below the pr…",
+     "by_arm": "PD (peritoneal dialysis as pretransplantatio…: T1/2(SCr) value not reported by group; multivariate model: PD as pretransplantation dialy…; HD (hemodialysis as pretransplantation dialy…: T1/2(SCr) value not reported by group (reference group)",
+     "effect": "Cox regression: PD as pretransplantation modality 'favorably modified the relative risk [for a prolonged T1/2(SCr)] by a factor o…",
+     "p": "P=0.01 (Cox regression); P=0.01 for PD within the…",
+     "adjusted": "Cox regression: the other variables reported are CIT, BWG and fluid load (the abstract do…",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "other (T1/2(SCr): number of days needed to reach a serum creatinine 50% below that before transplantation) -…",
+     "timepoint": "days after transplantation until serum creatinine is 50% below the pr…",
+     "by_arm": "Fluid load (continuous exposure, per liter;…: Univariate: T1/2(SCr) inversely correlated with fluid load (P<0.001; correlation coeffici…",
+     "effect": "Cox regression: 'Fluid load decreased the relative risk [for a prolonged T1/2(SCr)] with 5%/liter' (no confidence interval printe…",
+     "p": "P<0.001 (Cox regression); P=0.01 (multivariate mo…",
+     "adjusted": "Cox regression: the other variables reported are CIT, BWG and PD as pretransplantation mo…",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "other (T1/2(SCr): number of days needed to reach a serum creatinine 50% below that before transplantation) -…",
+     "timepoint": "days after transplantation until serum creatinine is 50% below the pr…",
+     "by_arm": "Body weight gain, BWG (continuous exposure,…: Univariate: T1/2(SCr) correlated with BWG (P<0.01; correlation coefficient not printed).…",
+     "effect": "Cox regression: 'the relative risk for a prolonged T1/2(SCr) increased ... with 1%/kg BWG' (no confidence interval printed)",
+     "p": "P=0.02 (Cox regression); P=0.05 (multivariate mod…",
+     "adjusted": "Cox regression: the other variables reported are CIT, fluid load and PD as pretransplanta…",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "other (T1/2(SCr): number of days needed to reach a serum creatinine 50% below that before transplantation) -…",
+     "timepoint": "days after transplantation until serum creatinine is 50% below the pr…",
+     "by_arm": "Central venous pressure, CVP (continuous exp…: Univariate: T1/2(SCr) inversely correlated with central venous pressure (P<0.001; correla…",
+     "effect": null,
+     "p": "P<0.001",
+     "adjusted": "unadjusted (univariate correlation)",
+     "direction": "favours_intervention"
+    }
+   ],
+   "n_outcomes_total": 7,
+   "key_finding": "In first cadaveric kidney transplant recipients (PD n=40, HD n=79), DGF occurred in 27 HD vs 6 PD patients (P=0.03) and ARF in 14 HD vs 0 PD patients (P=0.01). In Cox regression the relative risk for a prolonged T1/2(SCr) decreased with 5%/liter of fluid load (P<0.001), increased with 1%/kg body weight gain (P=0.02) and with 4%/hr CIT (P=0.01), and PD modified it favorably by a factor of 1.6 (P=0.01).",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable from the abstract (no baseline comparison of the PD and HD groups is given). If PD patients had more residual diuresis or a shorter dialysis vintage, confo…",
+   "notes": "1) ABSTRACT ONLY: no full text was available, so everything not in the abstract is recorded as not reported / null; nothing was taken from outside knowledge. 2) Total N = 119 (n_enrolled and n_analysed) is NOT printed: it is my sum of the two group sizes that…",
+   "fluid_and_haemodynamic_data": {
+    "cvp": "Values, timing and targets not reported. T1/2(SCr) was inversely correlated with central venous pressure (P<0.001)",
+    "other_monitoring": "Urinary output in the first 24 hr was recorded (values not reported)"
+   },
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "Pretransplantation dialysis modality only: PD n=40, HD n=79. Timing of the last dialysis session, ultrafiltration volume and weight versus dry weight: not reported in the abstract",
+    "other": "Body weight gain (BWG, per kg) was analysed, but the abstract does not say whether it refers to the pre-transplant or the post-transplant period. Background of the abstract: 'It has been hypothesized that fluid status was the factor explaining this better out…"
+   }
+  },
+  {
+   "key": "Rajagopalan1986Prevention",
+   "rid": "R1504",
+   "label": "Rajagopalan 1986",
+   "country": "not reported",
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_only",
+   "n": 100,
+   "population": null,
+   "donor_type": "cadaveric (all: '100 consecutive cadaveric transplants of kidneys from satisfactory donors'); DBD / DCD / expanded-criteria breakdown not reported; n…",
+   "arms": [
+    {
+     "name": "Preoperative saline (volume expansion)",
+     "n": 66,
+     "role": "intervention",
+     "details": "1,000 ml of 0.9 N saline IV preoperatively (wording as printed in the abstract). Infusion rate, exact timing relative to surgery, haemodynamic target and criteria for giving saline are not reported in the abstract."
+    },
+    {
+     "name": "No preoperative saline",
+     "n": null,
+     "role": "comparator",
+     "details": "Did not receive the preoperative 1,000 ml saline. Group size is not printed in the abstract (the abstract says '66 of them' - i.e. 66 of 'all patients' in the series of 100 consecutive cadaveric transplants - received saline; the complement, 34, is derived by the extractor and not printed)."
+    }
+   ],
+   "co_interventions": "Abstract states only: 'The management was the same in all patients except that 66 of them received 1,000 ml of 0.9 N saline IV preoperatively.' No details on mannitol, furosemide, albumin, dopamine, CVP target or intrao…",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF (reported by the study as 'acute tubular necrosis (ATN)' after transplantation; no definition given in th…",
+     "timepoint": "not reported (abstract refers to 'immediate function after transplant…",
+     "by_arm": "Preoperative saline (volume expansion): 7.6%; No preoperative saline: 53%; Overall (all transplants): 23.2%",
+     "effect": null,
+     "p": "P less than .001",
+     "adjusted": "unadjusted (no adjustment described in the abstract)",
+     "direction": "favours_intervention"
+    }
+   ],
+   "n_outcomes_total": 1,
+   "key_finding": "In a review of 100 consecutive cadaveric kidney transplants, post-transplant ATN occurred in 7.6% of the 66 recipients given 1,000 ml of 0.9 N saline IV preoperatively versus 53% of those who were not (P less than .001). Overall ATN incidence was 23.2%.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable from the abstract, because how patients came to receive or not receive saline is not reported. If saline was introduced in a later period or withheld from…",
+   "notes": "1) Abstract only: no full text was supplied (source = null); no attempt was made to find the paper elsewhere. 2) The study does not use the term DGF. Its outcome is 'acute tubular necrosis (ATN)' after transplantation, described in relation to 'immediate func…",
+   "preoperative_volume_data": {
+    "other": "Preoperative volume expansion: 66 patients ('66 of them', i.e. of 'all patients' in the series of 100 consecutive cadaveric transplants) received 1,000 ml of 0.9 N saline IV preoperatively. Recipient volume status before the infusion (weight vs dry weight, CV…"
+   }
+  },
+  {
+   "key": "Bura2023The",
+   "rid": "R0309",
+   "label": "Bura 2023",
+   "country": "Lithuania",
+   "design": "coorte prospectiva",
+   "text_basis": "fulltext",
+   "n": 98,
+   "population": "adult",
+   "donor_type": "Deceased donors only ('all consecutive recipients of the deceased kidney transplantation program'; recipients of a living-donor kidney, n = 4, were e…",
+   "arms": [
+    {
+     "name": "No B-lines on pre-transplant lung ultrasound (LUS)",
+     "n": null,
+     "role": "exposure level",
+     "details": "Exposure, not an intervention. Complete eight-zone LUS (Mindray model Z5, curvilinear probe 35C50EA) performed by the same investigator before kTx; the sum of B-lines (BL) was counted. Methods: patients were divided into 'those with a sum of 1 or more BL and those with no BL before kTx'. Baseline n of this group is no…"
+    },
+    {
+     "name": "1 or more B-lines on pre-transplant LUS (labelled 'More than 1 BL' in Results, Table 2, T…",
+     "n": null,
+     "role": "exposure level",
+     "details": "Exposure, not an intervention. Same LUS method as above. Baseline n not stated; n = 45 is printed for the 1-year analysis. The cut-off is worded inconsistently in the paper ('a sum of 1 or more BL' in Methods 2.4 and '1 or more BL' in the Results 3.4 one-year comparison; 'More than 1 BL' / 'more than 1 BL' / 'more tha…"
+    },
+    {
+     "name": "Pre-transplant hyperhydration on BIA (ECW/TBW > 0.390)",
+     "n": null,
+     "role": "exposure level",
+     "details": "Exposure, not an intervention. Bioimpedance analysis with InBody S10 analyzer (Biospace, Seoul); ratio of extracellular water / total body water (ECW/TBW); manufacturer cut-off > 0.390 for overhydration. 'If HD was undertaken before transplantation, BIA was performed after the HD session.' Used as a dichotomy only for…"
+    },
+    {
+     "name": "No hyperhydration on pre-transplant BIA (ECW/TBW <= 0.39)",
+     "n": null,
+     "role": "exposure level",
+     "details": "Exposure, not an intervention. Same BIA method; group size not reported."
+    },
+    {
+     "name": "IGF group (immediate graft function)",
+     "n": 51,
+     "role": "outcome-defined group (not an exposure level; the paper tabulates all data by graft-function group)",
+     "details": "No HD in the first 7 days and serum creatinine (Scr) reduction ratio [(Scr at 0 h - Scr on day 7) / Scr at 0 h] greater than or equal to 0.7. Fluid actually received: amount of fluid per transplantation day 33.22 (11.75) mL/kg; fluid therapy per 24 h 46.86 (17.68) mL/kg/24 h on day 3, 54.68 (18.13) on day 7, 44.5 (12.…"
+    }
+   ],
+   "co_interventions": "All patients: induction with methylprednisolone, mycophenolate mofetil and Basilixumab or ATG in the case of high immunological risk. Postoperative fluid per local protocol: 'a basic volume load of 1 L of isotonic solut…",
+   "dgf_definition": "DGF was defined by at least one HD session within 7 days of transplant, excluding patients who underwent one HD session due to early postoperative hyperkalemia.",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days of transplant",
+     "by_arm": "Whole cohort (not reported by exposure level…: 15 patients with DGF (with 51 patients with IGF and 32 patients with SGF; 98 included)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (composite SGF + DGF versus IGF, by presence of pre-transplant B-lines - chi-square)",
+     "timepoint": "first 7 days after transplant",
+     "by_arm": "No B-lines on pre-transplant lung ultrasound…: 33 pt vs. 21 pt (as printed; the two figures are not labelled - the sentence relates pati…; 1 or more B-lines on pre-transplant LUS: not reported",
+     "effect": "Phi correlation of 0.224",
+     "p": "0.031",
+     "adjusted": "unadjusted",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "other (composite SGF + DGF versus IGF - unadjusted logistic regression)",
+     "timepoint": "first 7 days after transplant",
+     "by_arm": "Whole cohort: 51 recipients had IGF and 47 had SGF or DGF (events by B-line group not tabulated)",
+     "effect": "OR 2.514 (95% CI 1.079-5.858) for 'More than 1 BL' (Table 2, model 1)",
+     "p": "0.033",
+     "adjusted": "unadjusted",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "other (composite SGF + DGF versus IGF - adjusted logistic regression)",
+     "timepoint": "first 7 days after transplant",
+     "by_arm": "Whole cohort: 51 recipients had IGF and 47 had SGF or DGF (events by B-line group not tabulated)",
+     "effect": "OR 1.169 (95% CI 0.941-1.452) for 'More than 1 BL' (Table 2, model 2). Same model: cold ischemic time (minutes) OR 1.001 (0.999-1…",
+     "p": "0.159",
+     "adjusted": "cold ischemic time (minutes); donor age (years)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "slow graft function",
+     "timepoint": "day 7 (Scr reduction ratio from 0 h to day 7 less than 0.7 in those w…",
+     "by_arm": "Whole cohort (not reported by exposure level): 32 patients with SGF",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "primary non-function",
+     "timepoint": "from the time of transplantation",
+     "by_arm": "Recipients before exclusions (not reported b…: 4 patients with PNF (excluded from the study)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "fluid overload (lung congestion: sum of B-lines on LUS after transplantation, by graft-function group)",
+     "timepoint": "day 3 after transplantation",
+     "by_arm": "IGF group (n = 51): 4.48 (5.6); SGF + DGF group (n = 47): 5.16 (4.96)",
+     "effect": null,
+     "p": "0.54",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "fluid overload (lung congestion: sum of B-lines on LUS after transplantation, by graft-function group)",
+     "timepoint": "day 7 after transplantation",
+     "by_arm": "IGF group (n = 51): 3.2 (3.39); SGF + DGF group (n = 47): 4.83 (4.55)",
+     "effect": null,
+     "p": "0.064",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "fluid overload (lung congestion: sum of B-lines on LUS after transplantation, by graft-function group)",
+     "timepoint": "day of discharge",
+     "by_arm": "IGF group (n = 51): 1.34 (2.71); SGF + DGF group (n = 47): 1.20 (2.62)",
+     "effect": null,
+     "p": "0.823",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "fluid overload (ECW/TBW ratio on BIA after transplantation, by graft-function group)",
+     "timepoint": "day 3 after transplantation",
+     "by_arm": "IGF group (n = 51): 0.394 (0.385–0.404); SGF + DGF group (n = 47): 0.395 (0.387–0.404)",
+     "effect": null,
+     "p": "0.538",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "fluid overload (ECW/TBW ratio on BIA after transplantation, by graft-function group)",
+     "timepoint": "day 7 after transplantation",
+     "by_arm": "IGF group (n = 51): 0.396 (0.390–0.406); SGF + DGF group (n = 47): 0.396 (0.390–0.404)",
+     "effect": null,
+     "p": "0.503",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "fluid overload (ECW/TBW ratio on BIA after transplantation, by graft-function group)",
+     "timepoint": "day of discharge",
+     "by_arm": "IGF group (n = 51): 0.396 (0.390–0.406); SGF + DGF group (n = 47): 0.396 (0.393–0.407)",
+     "effect": null,
+     "p": "0.973",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 29,
+   "key_finding": "In 98 deceased-donor recipients (51 IGF, 32 SGF, 15 DGF), the pre-transplant sum of lung-ultrasound B-lines was higher in the merged SGF + DGF group (2.07 (3.25) vs 0.92 (1.67), p = 0.037) and 'more than 1 BL' was associated with SGF or DGF unadjusted (OR 2.514, 95% CI 1.079-5.858) but not after adjustment for cold ischemic time and donor age (OR 1.169, 0.941-1.452, p = 0.159). Pre-transplant BIA ECW/TBW ratio (0.381 vs 0.381, p = 0.646) and fluid given on the transplantation day (33.22 (11.75) vs 33.05 (14.61) mL…",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable. Residual confounding by unmeasured recipient cardiovascular comorbidity and donor quality would most plausibly overestimate the harm associated with B-lin…",
+   "notes": "1) DGF: defined and counted (15 patients) but not analysed separately; all group comparisons use the merged SGF + DGF group (n = 47 = 32 SGF + 15 DGF). The 'DGF' entry therefore has no exposure contrast. 2) Meaning of 'direction' here (no intervention exists)…",
+   "fluid_and_haemodynamic_data": {
+    "intraoperative_fluid_volume": "Table 1 'Amount of fluid per transplantation day (mL/kg)': IGF 33.22 (11.75) vs SGF + DGF 33.05 (14.61), p = 0.952 (the text calls this 'Intraoperative fluid administration'). Fluid type, absolute volume in mL and rate not reported.",
+    "postoperative_fluid_protocol": "[trecho citado omitido] (type of isotonic solution and time frame not specified). Fluid therapy per 24 h (mL/kg/24 h), IGF vs SGF + DGF: day 3 46.86 (17.68) vs 39.55 (17.42), p = 0.068; day 7 54.68 (18.13) vs 38.83 (34.58), p = 0.001; discharge 44.5 (12.63) v…",
+    "other_monitoring": "BIA (InBody S10; ECW/TBW ratio, manufacturer overhydration cut-off > 0.390) and complete eight-zone LUS (Mindray Z5; sum of B-lines) by the same investigator before kTx, on days 3 and 7 and on discharge. 'There was a positive Spearman correlation between BL a…"
+   },
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "[trecho citado omitido] Number of patients dialysed before kTx, ultrafiltration volume and weight versus dry weight: not reported. 'If HD was undertaken before transplantation, BIA was performed after the HD session.' (timing of LUS relative to HD not stated).",
+    "other": "Pre-transplant sum of B-lines: IGF 0.92 (1.67) vs SGF + DGF 2.07 (3.25), p = 0.037. Pre-transplant ECW/TBW ratio: 0.381 (0.375–0.389) vs 0.381 (0.374–0.390), p = 0.646. Residual diuresis (mL/24 h): 500 (0.0–1000.0) vs 600 (0.0–1500.0), p = 0.413. Serum sodium…"
+   }
+  },
+  {
+   "key": "Teblick2020Does",
+   "rid": "R0452",
+   "label": "Téblick 2020",
+   "country": null,
+   "design": "antes-depois",
+   "text_basis": "abstract_only",
+   "n": 72,
+   "population": null,
+   "donor_type": "100% DCD: 'patients who underwent a renal transplantation with a graft from a DCD donor' (abstract spells DCD as 'donation after cardiac death'; the…",
+   "arms": [
+    {
+     "name": "First study period - no fluid protocol (January 2003 until December 2012)",
+     "n": 46,
+     "role": "comparator",
+     "details": "[trecho citado omitido]. Fluid type, volume (mL or mL/kg), rate, timing, haemodynamic target and duration: not reported in abstract."
+    },
+    {
+     "name": "Second study period - perioperative saline loading fluid protocol (January 2015 until Mar…",
+     "n": 26,
+     "role": "intervention",
+     "details": "[trecho citado omitido]. The protocol itself is not described in the abstract: saline concentration, volume (mL or mL/kg), rate, timing relative to surgery, haemodynamic target and duration are not reported."
+    }
+   ],
+   "co_interventions": "not reported in abstract (mannitol, furosemide, albumin, vasopressors, CVP target, machine perfusion: none mentioned in the abstract)",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "post-transplant period (time window not defined in the abstract)",
+     "by_arm": "First study period - no fluid protocol (Janu…: 11 of 46 (24%); Second study period - perioperative saline l…: 1 of 26 (4%)",
+     "effect": null,
+     "p": "P < .05",
+     "adjusted": "unadjusted",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "post-transplant period (time window not defined in the abstract); mul…",
+     "by_arm": "First study period - no fluid protocol (Janu…: None; Second study period - perioperative saline l…: None",
+     "effect": null,
+     "p": "P = .07",
+     "adjusted": "cold ischemia time; Kidney Donor Risk Index",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 2,
+   "key_finding": "In recipients of DCD kidneys, DGF occurred in 11 of 46 (24%) patients managed without a fluid protocol (January 2003 to December 2012) and in 1 of 26 (4%) managed with a perioperative saline loading protocol (January 2015 to March 2019) (P < .05). After correction for cold ischemia time and Kidney Donor Risk Index the association did not reach statistical significance (P = .07).",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Probably favours intervention (overestimate of the benefit of the saline loading protocol): the protocol group is the later calendar period, so any concurrent improvemen…",
+   "notes": "1) ABSTRACT ONLY: no full text was available; DGF definition, protocol volumes and rates, haemodynamic targets, baseline characteristics, the adjusted odds ratio and its confidence interval, country, centre, funding and limitations are not in the abstract and…",
+   "fluid_and_haemodynamic_data": {
+    "postoperative_fluid_protocol": "Second period: saline loading continued 'after kidney transplantation' as part of the 'well-defined saline loading fluid protocol'; volume, rate and duration not reported in abstract. First period: haemodynamic management 'at the discretion of the care-giving…"
+   },
+   "preoperative_volume_data": {
+    "other": "Second period: saline loading 'before' kidney transplantation was part of the protocol (volume and timing not reported in abstract). First period: 'without a preoperative fluid administration protocol'."
+   }
+  },
+  {
+   "key": "Gueutin2011Hydration",
+   "rid": "R0913",
+   "label": "Gueutin 2011",
+   "country": null,
+   "design": "coorte prospectiva",
+   "text_basis": "abstract_only",
+   "n": 50,
+   "population": null,
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "Immediate graft function (IGF) group",
+     "n": null,
+     "role": "outcome-defined group (not an exposure level; the abstract compares pre-transplant hydration status between the IGF group and the DGF or SGF group)",
+     "details": "Outcome-defined group, not an allocated regimen and not an exposure level. No fluid, dialysis/ultrafiltration or diuretic regimen is described. The review-relevant exposure is hydration status assessed by bioimpedance spectroscopy before transplantation (the abstract reports a measurement 'Two hours before the transpl…"
+    },
+    {
+     "name": "Delayed graft function (DGF) or slow graft function (SGF) group",
+     "n": null,
+     "role": "outcome-defined group (not an exposure level; the abstract compares pre-transplant hydration status between the IGF group and the DGF or SGF group)",
+     "details": "Outcome-defined comparison group that pools patients with DGF and patients with SGF. Numbers of patients with DGF and with SGF, definitions of DGF and SGF and the numerical pre-transplant hydration value of this group are not reported in the abstract."
+    },
+    {
+     "name": "Pre-transplant hydration status by bioimpedance spectroscopy (exposure of interest for Q1…",
+     "n": 42,
+     "role": "exposure level",
+     "details": "Observed (not assigned) exposure: hydration status assessed by bioimpedance spectroscopy 'Two hours before the transplant procedure'; 10/42 (23.8%) patients were overhydrated. n = 42 is the denominator printed for the pre-transplant measurement (50 patients were enrolled). Device, criterion for 'overhydrated', the hyd…"
+    }
+   ],
+   "co_interventions": null,
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "not reported (no DGF definition or ascertainment window in abstract);…",
+     "by_arm": "Immediate graft function (IGF) group: 'better hydration status before transplantation' than the DGF or SGF group; numerical val…; Delayed graft function (DGF) or slow graft f…: pre-transplant hydration status not reported numerically; DGF is pooled with SGF and the…",
+     "effect": null,
+     "p": "p = 0.031",
+     "adjusted": "not reported (single comparison between outcome-defined groups with a p value; no adjustm…",
+     "direction": "significant_association (pre-transplant hydration status 'better' in IGF group than in the pooled DGF or SGF group; exposure compared between outcome-defined groups, adjustment not reported; 'better' is not defined, so the result cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "fluid overload",
+     "timepoint": "two hours before the transplant procedure (baseline; overhydration by…",
+     "by_arm": "Whole cohort (not reported by graft-function…: 10/42 (23.8%) overhydrated",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "fluid overload",
+     "timepoint": "two days after surgery (overhydration by bioimpedance spectroscopy)",
+     "by_arm": "Whole cohort (not reported by graft-function…: 32/40 (80.0%) overhydrated",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "fluid overload",
+     "timepoint": "three months after transplantation (overhydration by bioimpedance spe…",
+     "by_arm": "Whole cohort (not reported by graft-function…: 14/27 (51.9%) remained fluid-overloaded",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "slow graft function",
+     "timepoint": "not reported (no SGF definition or ascertainment window in abstract);…",
+     "by_arm": "Immediate graft function (IGF) group: same single comparison as the DGF entry: 'better hydration status before transplantation'…; Delayed graft function (DGF) or slow graft f…: SGF is pooled with DGF and not reported separately; number of patients with SGF not repor…",
+     "effect": null,
+     "p": "p = 0.031 (the same comparison as the DGF entry,…",
+     "adjusted": "not reported (single comparison between outcome-defined groups with a p value; no adjustm…",
+     "direction": "significant_association (pre-transplant hydration status 'better' in IGF group than in the pooled DGF or SGF group; exposure compared between outcome-defined groups, adjustment not reported; 'better' is not defined, so the result cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "other (hydration status by pre-transplant dialysis modality, PD vs HD)",
+     "timepoint": "not stated in abstract (the sentence does not give the time point of…",
+     "by_arm": "Peritoneal dialysis (PD) patients (subgroup…: -0.60 L; Hemodialysis (HD) patients (subgroup by dial…: 0.70 L",
+     "effect": null,
+     "p": "p < 0.05",
+     "adjusted": "not reported (no adjustment described in abstract)",
+     "direction": "not_applicable (significantly lower hydration status in PD than in HD patients; dialysis modality is a baseline characteristic, not a review intervention, so the result cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "other (creatinine clearance between 30 and 60 mL/min/1.73 m(2) among the patients who were overhydrated at th…",
+     "timepoint": "three months after transplantation",
+     "by_arm": "Patients overhydrated at three months (subse…: 12/14 had a creatinine clearance between 30 and 60 mL/min/1.73 m(2)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 7,
+   "key_finding": "Among 50 first kidney transplant recipients followed prospectively, 10/42 (23.8%) were overhydrated by bioimpedance spectroscopy two hours before transplantation, and the immediate graft function group had a better pre-transplant hydration status than the pooled DGF or SGF group (p = 0.031; no group values, DGF counts, effect estimate or adjustment given in the abstract). Overhydration was found in 32/40 (80.0%) two days after surgery and in 14/27 (51.9%) at three months.",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Unpredictable from the abstract. Possibly away from the null (overestimating the association between worse pre-transplant hydration status and DGF or SGF): in the same a…",
+   "notes": "1) ABSTRACT ONLY (source = null): every item not present in the abstract is null; nothing was taken from outside knowledge. First author, year and journal come from the citation field. Country, centres, enrolment period, age, sex, adult/paediatric status, don…",
+   "fluid_and_haemodynamic_data": {
+    "other_monitoring": "Hydration status assessed by bioimpedance spectroscopy two hours before the transplant procedure, two days after surgery and at three months (device, criterion for overhydration and measurement conditions not reported in abstract). Overhydrated: 10/42 (23.8%)…"
+   },
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "Timing of the last pre-transplant dialysis session, ultrafiltration volume and weight vs dry weight: not reported in abstract. Both PD and HD patients were included (numbers per modality not reported).",
+    "other": "Volume status measured by bioimpedance spectroscopy two hours before the transplant procedure: 10/42 (23.8%) patients were overhydrated (criterion for overhydration not reported in abstract). PD patients had a lower hydration status (-0.60 L) than HD patients…"
+   }
+  },
+  {
+   "key": "vanBiesen2006The",
+   "rid": "R1110",
+   "label": "van Biesen 2006",
+   "country": "Belgium (inferred from 'the university…",
+   "design": "antes-depois",
+   "text_basis": "abstract_only",
+   "n": null,
+   "population": null,
+   "donor_type": "Cadaveric (deceased) donor kidneys according to the title ('outcome after cadaveric kidney transplantation'); the abstract itself does not describe t…",
+   "arms": [
+    {
+     "name": "Hemodialysis patients under the policy in force since 1999 (low complement activating dia…",
+     "n": null,
+     "role": "intervention",
+     "details": "[trecho citado omitido]. Not reported in abstract: dialyzer type or membrane name, ultrafiltration volume, weight relative to dry weight, criteria for still dialysing within 24 h, and the proportion of patients in whom dialysis/ultrafiltration within 24 h was actually avoided."
+    },
+    {
+     "name": "Hemodialysis patients before the 1999 policy (historical comparator - IMPLIED, not descri…",
+     "n": null,
+     "role": "comparator",
+     "details": "Not described. The abstract says only that the approach introduced in 1999 'resulted in a reduction of delayed graft function in the hemodialysis patients'; the earlier group, its period, its dialyzer type and its practice regarding dialysis/ultrafiltration before transplantation are not reported."
+    },
+    {
+     "name": "Peritoneal dialysis (PD) patients (reference group)",
+     "n": null,
+     "role": "comparator",
+     "details": "Patients on peritoneal dialysis before transplantation. No PD regimen, period or numbers reported in the abstract. Used by the authors as the reference outcome level ('allowing to reach an outcome level comparable to that of the PD patients')."
+    }
+   ],
+   "co_interventions": "The low complement activating dialyzer and the avoidance of dialysis/ultrafiltration in the 24 h before transplantation were introduced together as one policy ('since 1999'); their effects cannot be separated from the a…",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "not reported in abstract",
+     "by_arm": "Hemodialysis patients under the policy in fo…: no numbers reported; the abstract states only 'a reduction of delayed graft function in t…; Hemodialysis patients before the 1999 policy…: None; Peritoneal dialysis (PD) patients (reference…: no numbers reported; the abstract states only that the reduction in DGF allowed the hemod…",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "mortality (reported as 'long-term patient survival'; PD patients versus hemodialysis patients - a dialysis-mo…",
+     "timepoint": "'long-term' (duration of follow-up not reported in abstract)",
+     "by_arm": "Hemodialysis patients under the policy in fo…: no numbers reported (the abstract does not say which hemodialysis patients - before or si…; Hemodialysis patients before the 1999 policy…: None; Peritoneal dialysis (PD) patients (reference…: no numbers reported; the abstract states only that long-term patient survival 'still is s…",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "favours_comparator"
+    }
+   ],
+   "n_outcomes_total": 2,
+   "key_finding": "After a policy introduced in 1999 at the university of Ghent (low complement activating dialyzer for all hemodialysis patients, and dialysis and especially ultrafiltration avoided as much as possible in the 24 h before transplantation), a re-analysis reported 'a reduction of delayed graft function in the hemodialysis patients', to 'an outcome level comparable to that of the PD patients'; the abstract gives no numbers, rates or p-values. Long-term patient survival 'still is slightly superior in the PD patients' (no…",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable from the abstract (possibly favours intervention). Confounding by calendar period could act in either direction: the policy group is the later period, and…",
+   "notes": "1) ABSTRACT ONLY: no full text was supplied (source = null). No outside knowledge about this study or its authors was used. 2) The abstract contains no numbers: no sample sizes, DGF rates, survival figures, p-values or effect estimates; all results are qualit…",
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "Since 1999, for hemodialysis patients: 'dialysis and especially ultrafiltration in the 24 h preceding the transplantation are avoided as much as possible'. Not reported in abstract: ultrafiltration volume, any volume threshold, weight versus dry weight, the p…",
+    "other": "Introduced at the same time (since 1999): all hemodialysis patients 'are dialyzed on a low complement activating dialyzer'. Rationale given by the authors (citing earlier papers, not results of this re-analysis): the positive impact of PD on outcome after tra…"
+   }
+  }
+ ]
+}

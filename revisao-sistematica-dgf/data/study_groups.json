@@ -1,0 +1,72 @@
+{
+ "descricao": "Relatos multiplos do mesmo estudo (PRISMA 2020: estudos vs relatos). O relato principal define o estudo; os demais sao relatos adicionais e nao entram em dobro nas sinteses.",
+ "groups": [
+  {
+   "study_id": "R0703",
+   "primary": "R0703",
+   "reports": [
+    "R0703",
+    "R0620"
+   ],
+   "label": "Potura 2015 / Pfortmueller 2017",
+   "note": "Mesmo ECR austriaco (n = 150; cristaloide balanceado com acetato vs NaCl 0,9%). Potura 2015 (Anesth Analg) e o relato principal; Pfortmueller 2017 (Wien Klin Wochenschr) e analise secundaria de estabilidade hemodinamica. Para cada desfecho usa-se o relato com o dado mais completo."
+  },
+  {
+   "study_id": "R0019",
+   "primary": "R0019",
+   "reports": [
+    "R0019",
+    "R0018"
+   ],
+   "label": "Kumar 2026",
+   "note": "R0018 e o preprint (Research Square) do artigo publicado em BMC Anesthesiology (R0019); mesmos autores, desenho e participantes."
+  },
+  {
+   "study_id": "R1079",
+   "primary": "R1079",
+   "reports": [
+    "R1079",
+    "R1027"
+   ],
+   "label": "Liang 2007/2008",
+   "note": "Mesmo ensaio torasemida vs furosemida (52 receptores, 26 por grupo) publicado em dois periodicos chineses (2007, R1079; 2008, R1027)."
+  }
+ ],
+ "possible_overlap": [
+  {
+   "reports": [
+    "R1305",
+    "R1355"
+   ],
+   "note": "van Biesen 2000 e Van Loo 1998: mesmo centro (Gent), periodos possivelmente sobrepostos; mantidos como estudos distintos (exposicoes e amostras diferentes)."
+  },
+  {
+   "reports": [
+    "R0472",
+    "R0541"
+   ],
+   "note": "Baar 2020 e Kaufmann 2019: mesmo grupo e periodico; coortes possivelmente sobrepostas; perguntas distintas."
+  },
+  {
+   "reports": [
+    "R0478",
+    "R0528"
+   ],
+   "note": "Pourfakhr 2020 e 2019: mesmo grupo; intervencoes distintas (salina meia-forca com bicarbonato vs Ringer lactato + salina); grupo controle possivelmente compartilhado."
+  },
+  {
+   "reports": [
+    "R0664",
+    "R0865"
+   ],
+   "note": "Etezadi 2017 e 2012: mesmo grupo; desenhos distintos (3 bracos vs 2 bracos)."
+  }
+ ],
+ "duplicate_records": [
+  {
+   "rid": "R1572",
+   "duplicate_of": "R1079",
+   "note": "Registro duplicado (mesmo titulo, autores e resumo de R1079, sem DOI nem ano) que escapou da deduplicacao; excluido na extracao como duplicata (X8)."
+  }
+ ]
+}

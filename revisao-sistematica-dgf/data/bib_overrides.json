@@ -1,0 +1,72 @@
+{
+ "R1027": {
+  "authors": [
+   "Liang, Simin",
+   "Wu, Xiaohou",
+   "Yin, Zhikang",
+   "Liu, Hang"
+  ],
+  "authors_original": [
+   "梁思敏",
+   "吴小候",
+   "尹志康",
+   "刘航"
+  ],
+  "method": "romanizacao pinyin automatica (pypinyin), sobrenome primeiro",
+  "check": "coincide com a grafia em ingles do mesmo ensaio (R1079: Liang Simin, Wu Xiaohou, Yin Zhikang, Liu Hang)"
+ },
+ "R1378": {
+  "authors": [
+   "Zheng, Keli",
+   "Qiu, Shaopeng",
+   "Chen, Lizhong",
+   "Mei, Hua"
+  ],
+  "authors_original": [
+   "郑克立",
+   "丘少鹏",
+   "陈立中",
+   "梅骅"
+  ],
+  "method": "romanizacao pinyin automatica (pypinyin), sobrenome primeiro",
+  "journal": "Zhonghua Qi Guan Yi Zhi Za Zhi (Chinese Journal of Organ Transplantation)",
+  "journal_original": "中华器官移植杂志"
+ },
+ "R0045": {
+  "authors": [
+   "Laici, Cristiana",
+   "Gamberini, Lorenzo",
+   "Vitale, Giovanni",
+   "Guizzardi, Chiara",
+   "Ravaioli, Matteo",
+   "La Manna, Gaetano",
+   "Comai, Giorgia",
+   "Skurzak, Stefano",
+   "Cerutti, Elisabetta",
+   "Di Blasi, Salvatore",
+   "Cerchiara, Paolo",
+   "Gobbi, Fabio",
+   "Cimatti, Mirella",
+   "Ramahi, Linda",
+   "Siniscalchi, Antonio"
+  ],
+  "authors_original": [
+   "Cristiana, Laici",
+   "Lorenzo, Gamberini",
+   "Giovanni, Vitale",
+   "Chiara, Guizzardi",
+   "Matteo, Ravaioli",
+   "Gaetano, La Manna",
+   "Giorgia, Comai",
+   "Stefano, Skurzak",
+   "Elisabetta, Cerutti",
+   "Salvatore, Di Blasi",
+   "Paolo, Cerchiara",
+   "Fabio, Gobbi",
+   "Mirella, Cimatti",
+   "Linda, Ramahi",
+   "Antonio, Siniscalchi"
+  ],
+  "method": "ordem nome/sobrenome invertida no registro de origem; corrigida pela secao de contribuicoes do texto integral (\"Laici Cristiana\", \"Gamberini Lorenzo\", \"Ravaioli Matteo\", \"La Manna Gaetano\")"
+ }
+}

@@ -106,6 +106,23 @@ def main() -> None:
             "reports_dgf": chosen.get("reports_dgf") if chosen.get("reports_dgf") is not None else b.get("reports_dgf"),
             "comparison": chosen.get("comparison"),
         })
+    # reavaliacao por terceiro revisor com a descricao do estudo em revisao sistematica incluida (registros sem texto
+    # integral cuja decisao anterior foi tomada so pelo resumo ou titulo): data/eligibility_secondary_review.json
+    sec_f = data / "eligibility_secondary_review.json"
+    if sec_f.exists():
+        sec = {s["rid"]: s for s in json.loads(sec_f.read_text())}
+        for o in out:
+            s = sec.get(o["rid"])
+            if not s:
+                continue
+            o["previous_final"] = {"decision": o["final_decision"], "reason": o["final_reason"], "decided_by": o["decided_by"]}
+            o["secondary_review"] = {k: s.get(k) for k in ("source_review", "point_of_disagreement", "rationale", "stage")}
+            o.update({"final_decision": s["decision"], "final_reason": s["reason"], "decided_by": s["decided_by"],
+                      "basis": s["basis"], "study_type": s.get("study_type") or o["study_type"],
+                      "questions": s.get("questions") if s["decision"] != "exclude" else [],
+                      "n_participants": s.get("n_participants") or o["n_participants"],
+                      "comparison": s.get("comparison") or o["comparison"],
+                      "reports_dgf": s.get("reports_dgf") if s.get("reports_dgf") is not None else o["reports_dgf"]})
     (data / "eligibility.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     (elig / "discordant.json").write_text(json.dumps(discordant))
     binary = [("inc" if a == "include" else "nao", "inc" if b == "include" else "nao") for a, b in pairs]

@@ -1,0 +1,555 @@
+[
+ {
+  "rid": "C004",
+  "stage": "readjudicacao_terceiro_revisor",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "NRSI_retrospective",
+  "questions": [
+   "Q3a_loop_diuretic"
+  ],
+  "basis": "abstract+secondary_review",
+  "n_participants": 225,
+  "comparison": "Recipient furosemide 500 mg IV 10 min before kidney opening vs none, stratified by TIT (<=12 h; 12-30 h)",
+  "reports_dgf": true,
+  "decided_by": "terceiro_revisor_fonte_secundaria",
+  "previous": {
+   "decision": "exclude",
+   "reason": "X2_intervention",
+   "decided_by": "consenso_A_B"
+  },
+  "point_of_disagreement": "Whether any eligible recipient diuretic exposure is evaluated: A and B (abstract only) said no (X2, preservation/ischaemic time); secondary text shows recipient intraoperative furosemide vs none, with DGF.",
+  "rationale": "Abstract: 225 cadaver-kidney recipients; immediate function, creatinine, graft survival (P, O). Secondary text (Sandal 2018): recipient furosemide 500 mg IV '10 min before opening the kidney' (I); DGF 21.4% vs 52.9% and 19.6% vs 57.7%, furosemide vs none, per TIT group (C, O); 'Cohort analysis' (S). 14/82+117/143=225 matches abstract.",
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "R0636",
+  "stage": "readjudicacao_terceiro_revisor",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "RCT",
+  "questions": [
+   "Q2a_fluid_type"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 30,
+  "comparison": "Intraoperative Plasmalyte (balanced electrolyte solution) vs 0.9% normal saline in living-donor kidney transplant recipients",
+  "reports_dgf": false,
+  "decided_by": "terceiro_revisor_fonte_secundaria",
+  "previous": {
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "decided_by": "consenso+sem_resumo_nem_texto"
+  },
+  "point_of_disagreement": "Both reviewers included on title alone but flagged design and sample size as unverified; prior consensus therefore recorded unclear. Issue: whether S (study design) is confirmed.",
+  "rationale": "Title: intraoperative 0.9% saline vs balanced electrolyte solution, ionic and acid-base status (acidosis/electrolyte outcomes), ESRD patients undergoing live renal transplantation (P, I, C, O). Secondary text (Chang 2024 table): RCT, n=30, living donor, Plasmalyte vs 0.9% saline, assessed with RoB 2 (S confirmed). DGF not meta-analysed.",
+  "source_review": "Chang 2024, tabela de caracteristicas dos estudos incluidos"
+ },
+ {
+  "rid": "R0679",
+  "stage": "readjudicacao_terceiro_revisor",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "NRSI_retrospective",
+  "questions": [
+   "Q3a_loop_diuretic",
+   "Q3b_mannitol",
+   "Q2b_volume_hemodynamic_targets"
+  ],
+  "basis": "abstract+secondary_review",
+  "n_participants": 156,
+  "comparison": "Intraoperative loop diuretic (furosemide) recipients (126/153) versus non-recipients; time to creatinine nadir; dopamine, mannitol considered confounders.",
+  "reports_dgf": false,
+  "decided_by": "terceiro_revisor_fonte_secundaria",
+  "previous": {
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "decided_by": "consenso"
+  },
+  "point_of_disagreement": "No substantive disagreement: both reviewers rated unclear because the abstract shows comparisons only for dopamine; unknown whether furosemide, mannitol or CVP/fluids were analysed against outcomes.",
+  "rationale": "Abstract: 156 paediatric recipients, retrospective chart review, furosemide in 82%, outcome time to creatinine nadir (P, S, O). Secondary text supplies I and C: 'Recipient: intraoperatively', '126/153 received LD', 'Time to nadir creatinine was not affected by LD' (confounders dopamine, mannitol), an LD-versus-no-LD association on early creatinine.",
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "R1550",
+  "stage": "readjudicacao_terceiro_revisor",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "NRSI_retrospective",
+  "questions": [
+   "Q2c_postop_hydration",
+   "Q3a_loop_diuretic"
+  ],
+  "basis": "abstract+secondary_review",
+  "n_participants": 200,
+  "comparison": "Recipient intra/postoperative fluid load plus frusemide drive versus no frusemide, within heparin-donor/crystalloid-flush preservation group",
+  "reports_dgf": true,
+  "decided_by": "terceiro_revisor_fonte_secundaria",
+  "previous": {
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "decided_by": "consenso"
+  },
+  "point_of_disagreement": "Both chose unclear, differing only on design (retrospective vs prospective); shared gap was whether recipient fluid/frusemide was compared separately. Secondary text: retrospective, yes.",
+  "rationale": "Abstract gives P/I: 200 cadaver-kidney recipients; postoperative fluid load/frusemide drive assessed. Secondary text (Sandal 2018 Table 2, attributed to this paper) gives C/O/S: fluid load plus furosemide vs no furosemide in heparin/crystalloid group, immediate function 39% vs 0%; retrospective analysis. Bewick 1974 is not a separate record.",
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "C006",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "RCT",
+  "questions": [
+   "Q2a_fluid_type",
+   "Q2e_acid_base_bicarbonate"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 74,
+  "comparison": "Intraoperative Ringer's lactate (n=37) vs 0.9% normal saline (n=37) in living-donor kidney transplant recipients",
+  "reports_dgf": false,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "RCT",
+   "questions": [
+    "Q2a_fluid_type",
+    "Q2e_acid_base_bicarbonate"
+   ],
+   "note": "Two included SRs (Jahangir 2021, Imran 2024) describe a double-blind RCT: 74 living-donor recipients, intraoperative RL vs NS; mannitol, furosemide, CVP 12-15 as common co-interventions. Outcomes: urine output, day-1 creatinine, pH, bicarbonate, potassium. DGF not reported (absent from Imran DGF meta-analysis). Journal article, RoB2 assessed; primary text unseen."
+  },
+  "B": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "RCT",
+   "questions": [
+    "Q2a_fluid_type"
+   ],
+   "note": "Per Jahangir 2021/Imran 2024: double-blind RCT, India, n=74 living-donor recipients; intraoperative RL vs NS (~5250 vs 5100 mL). Primary outcome acid-base; also urine output, day-1 creatinine, K. Co-interventions both arms: mannitol, furosemide, CVP 12-15. DGF not reported (Imran: NR, absent from DGF meta-analysis). RoB2 low. Primary text unseen."
+  },
+  "adjudication": null,
+  "rationale": "Two included SRs (Jahangir 2021, Imran 2024) describe a double-blind RCT: 74 living-donor recipients, intraoperative RL vs NS; mannitol, furosemide, CVP 12-15 as common co-interventions. Outcomes: urine output, day-1 creatinine, pH, bicarbonate, potassium. DGF not reported (absent from Imran DGF meta-analysis). Journal article, RoB2 assessed; primary text unseen.",
+  "metadata": {
+   "title": "Ringer's lactate versus normal saline during live related renal transplantation (title not available to the review team; described in the source reviews)",
+   "authors": [
+    "Modi et al."
+   ],
+   "year": 2012,
+   "journal": "Saudi Journal of Kidney Diseases and Transplantation",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Imran 2024; Jahangir 2021; Wan 2025"
+  },
+  "source_review": "Jahangir 2021, Tabela 1; Imran 2024, Tabelas 1-3 e avaliacao RoB 2"
+ },
+ {
+  "rid": "C007",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "exclude",
+  "reason": "X5_publication_type",
+  "study_type": "other",
+  "questions": [
+   "Q3a_loop_diuretic",
+   "Q3b_mannitol"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 5,
+  "comparison": "None: single-arm case series; all 5 oliguric recipients received mannitol plus ethacrynic acid",
+  "reports_dgf": false,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "exclude",
+   "reason": "X5_publication_type",
+   "study_type": "other",
+   "questions": [
+    "Q3a_loop_diuretic",
+    "Q3b_mannitol"
+   ],
+   "note": "Sandal 2018 Table 2: recipients oliguric in first 48 h post-KT received IV mannitol 25 g + ethacrynic acid 50 mg, then loop-diuretic infusion if responsive. Design 'case series', n=5, single-arm (urine output rose in 4/5). No comparator, association or accuracy analysis (ATN-vs-rejection use only narrative). DGF not reported."
+  },
+  "B": {
+   "decision": "exclude",
+   "reason": "X5_publication_type",
+   "study_type": "other",
+   "questions": [
+    "Q3a_loop_diuretic",
+    "Q3b_mannitol"
+   ],
+   "note": "Sandal 2018 Table 2: oliguric recipients <48 h post-KT given mannitol 25 g + ethacrynic acid 50 mg IV; 'case series', n=5; urine output rose in 4/5 (used to separate ATN from rejection). P, I, timing eligible; no comparison group, association or accuracy analysis: uncontrolled case series (X5)."
+  },
+  "adjudication": null,
+  "rationale": "Sandal 2018 Table 2: recipients oliguric in first 48 h post-KT received IV mannitol 25 g + ethacrynic acid 50 mg, then loop-diuretic infusion if responsive. Design 'case series', n=5, single-arm (urine output rose in 4/5). No comparator, association or accuracy analysis (ATN-vs-rejection use only narrative). DGF not reported.",
+  "metadata": {
+   "title": "C.F. Anderson, H.O. O'Kane, R.G. Shorter, W.J. Johnson, G.A. Hallenbeck, Use of diuretic agents during oliguria after renal transplantation, Surgery, 67 (1970) 249-254.",
+   "authors": [
+    "C.F. Anderson",
+    "H.O. O'Kane",
+    "R.G. Shorter",
+    "W.J. Johnson",
+    "G.A. Hallenbeck",
+    "Use of diuretic agents during oliguria after renal transplantation"
+   ],
+   "year": 1970,
+   "journal": "Surgery",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Sandal 2018"
+  },
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "C008",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "RCT",
+  "questions": [
+   "Q3a_loop_diuretic",
+   "Q3b_mannitol"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 64,
+  "comparison": "Recipient furosemide 80 mg vs control (randomized double-blind 19 vs 16; retrospective 14 vs 15); 25% mannitol listed as confounder",
+  "reports_dgf": true,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "RCT",
+   "questions": [
+    "Q3a_loop_diuretic",
+    "Q3b_mannitol"
+   ],
+   "note": "Sandal 2018 Table 2 (recipients): post-transplant ATN (accepted as DGF, any definition) 32% vs 31% in RCT, 7% vs 60% retrospective; 'LD did not prevent ATN'. Perioperative timing inferred from title. Missing: outcome definition, mannitol's role. Single-page citation (Kidney Int 13:336) may be meeting abstract: verify; X5 if abstract-only."
+  },
+  "B": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "RCT",
+   "questions": [
+    "Q3a_loop_diuretic",
+    "Q3b_mannitol"
+   ],
+   "note": "Title: double-blind randomized study, mannitol+furosemide, postoperative kidney function after renal transplantation. Sandal 2018: recipients; ATN (DGF-equivalent) LD 7% vs control 60% (retrospective), 32% vs 31% (RCT); mannitol role unclear. Timing implied peri-transplant. Caveat: single-page citation (Kidney Int 13:336) may be a meeting abstract; if abstract-only, X5."
+  },
+  "adjudication": null,
+  "rationale": "Sandal 2018 Table 2 (recipients): post-transplant ATN (accepted as DGF, any definition) 32% vs 31% in RCT, 7% vs 60% retrospective; 'LD did not prevent ATN'. Perioperative timing inferred from title. Missing: outcome definition, mannitol's role. Single-page citation (Kidney Int 13:336) may be meeting abstract: verify; X5 if abstract-only.",
+  "metadata": {
+   "title": "P.N.M. Diderich Ph, L.D.F. Lameijer, D.L. Westbroek, Effect of mannitol and furosemide on kidney function postoperatively after renal transplantation in a double blind randomized study, Kidney international, 13 (1978) 336.",
+   "authors": [
+    "P.N.M. Diderich Ph",
+    "L.D.F. Lameijer",
+    "D.L. Westbroek",
+    "Effect of mannitol and furosemide on kidney function postoperatively after renal transplantation in a double blind randomized study",
+    "Kidney international",
+    "13 (1978) 336."
+   ],
+   "year": 1978,
+   "journal": "Kidney International",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Sandal 2018"
+  },
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "C009",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "NRSI_prospective",
+  "questions": [
+   "Q3a_loop_diuretic"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 31,
+  "comparison": "Recipient furosemide 200-250 mg immediately before reperfusion (n=20) vs no loop diuretic (n=11)",
+  "reports_dgf": true,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "NRSI_prospective",
+   "questions": [
+    "Q3a_loop_diuretic"
+   ],
+   "note": "Title: cadaver kidney recipients; furosemide; dialysis requirement. Sandal 2018 Table 2: prospective cohort, recipient furosemide 200-250 mg before reperfusion (n=20) vs no loop diuretic (n=11); DGF 35% vs 40%; 6-month graft function 60% vs 84%. PICOS all confirmed. Unverified: primary text, publication format; groups had different surgical teams (confounding)."
+  },
+  "B": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "NRSI_prospective",
+   "questions": [
+    "Q3a_loop_diuretic"
+   ],
+   "note": "Title: cadaver kidney transplantation, furosemide, dialysis requirement. Sandal 2018 Table 2: recipient furosemide 200-250 mg immediately before reperfusion (n=20) vs no loop diuretic (n=11); prospective cohort; DGF 35% vs 40%; 6-month graft function 60% vs 84%. Tabulated confounder: different surgical team. Article format unverified (single page cited)."
+  },
+  "adjudication": null,
+  "rationale": "Title: cadaver kidney recipients; furosemide; dialysis requirement. Sandal 2018 Table 2: prospective cohort, recipient furosemide 200-250 mg before reperfusion (n=20) vs no loop diuretic (n=11); DGF 35% vs 40%; 6-month graft function 60% vs 84%. PICOS all confirmed. Unverified: primary text, publication format; groups had different surgical teams (confounding).",
+  "metadata": {
+   "title": "J.M. Barry, W.M. Bennett, Failure of furosemide to reduce dialysis requirement after cadaver kidney transplantation, Dialysis and Transplantation, 9 (1980) 553.",
+   "authors": [
+    "J.M. Barry",
+    "W.M. Bennett",
+    "Failure of furosemide to reduce dialysis requirement after cadaver kidney transplantation",
+    "Dialysis and Transplantation",
+    "9 (1980) 553."
+   ],
+   "year": 1980,
+   "journal": "Dialysis and Transplantation",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Sandal 2018"
+  },
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "C010",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "exclude",
+  "reason": "X7_donor",
+  "study_type": "RCT",
+  "questions": [],
+  "basis": "title_only+secondary_review",
+  "n_participants": 25,
+  "comparison": "Donor furosemide vs mannitol vs furosemide+mannitol vs control, 30 min before nephrectomy",
+  "reports_dgf": true,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "exclude",
+   "reason": "X7_donor",
+   "study_type": "RCT",
+   "questions": [],
+   "note": "Sandal 2018 Table 2: furosemide 100-200 mg IV and/or mannitol given to the DONOR 1/2 h before nephrectomy vs control; randomised double-blind; groups 9/5/5/6 (unit possibly donors). Outcomes: IGF (inverse of DGF) 54/53/44/45%, 1-month graft survival. Not a recipient intervention, so X7; human cadaveric KT (not X1)."
+  },
+  "B": {
+   "decision": "exclude",
+   "reason": "X7_donor",
+   "study_type": "RCT",
+   "questions": [],
+   "note": "Sandal 2018 Table 2: furosemide 100-200 mg IV, mannitol 12.5-25 g, both, or control given to cadaveric DONOR 30 min before nephrectomy; double-blind RCT. IGF 54/53/44/45%; 1-month survival 73/88/67/82%. Tabulated n 9/5/5/6=25; percentages inconsistent with these denominators. No recipient perioperative intervention."
+  },
+  "adjudication": null,
+  "rationale": "Sandal 2018 Table 2: furosemide 100-200 mg IV and/or mannitol given to the DONOR 1/2 h before nephrectomy vs control; randomised double-blind; groups 9/5/5/6 (unit possibly donors). Outcomes: IGF (inverse of DGF) 54/53/44/45%, 1-month graft survival. Not a recipient intervention, so X7; human cadaveric KT (not X1).",
+  "metadata": {
+   "title": "M.P. Kaplan, L.H. Toledo-Pereyra, R. Pietroski, Effect of furosemide and/or mannitol on the immediate function of preserved cadaver kidneys. A prospective double blind and randomized study: Preliminary observations, Transplantation proceedings, 18 (1986) 504-505.",
+   "authors": [
+    "M.P. Kaplan",
+    "L.H. Toledo-Pereyra",
+    "R. Pietroski",
+    "Effect of furosemide and/or mannitol on the immediate function of preserved cadaver kidneys. A prospective double blind and randomized study: Preliminary observations",
+    "Transplantation proceedings",
+    "18 (1986) 504-505."
+   ],
+   "year": 1986,
+   "journal": "Transplantation Proceedings",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Sandal 2018"
+  },
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "C011",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "NRSI_prospective",
+  "questions": [
+   "Q3a_loop_diuretic"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 40,
+  "comparison": "Mannitol plus single furosemide 200 mg vs same plus dopamine infusion and furosemide 200 mg q6h for 24-48 h",
+  "reports_dgf": true,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "NRSI_prospective",
+   "questions": [
+    "Q3a_loop_diuretic"
+   ],
+   "note": "Sandal 2018 Table 2: recipients, intra/postoperative; 'observational', 20 vs 20; Group I adds dopamine plus furosemide 200 mg q6h 24-48 h to mannitol+furosemide. ATN 55% vs 35%; dialysis treatments, urine volume similar. Furosemide confounded by dopamine; prospective/retrospective direction (study_type provisional) and ATN definition not reported."
+  },
+  "B": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "NRSI_prospective",
+   "questions": [
+    "Q3a_loop_diuretic"
+   ],
+   "note": "Sandal 2018 Table 2: recipients, intra-/postoperative; 20 vs 20; added dopamine plus furosemide 200 mg q6h 24-48 h vs mannitol+furosemide; ATN (DGF proxy) 55% vs 35%, dialysis treatments, urine volume. 'Observational': prospective/retrospective unstated (type provisional). Diuretic effect confounded by dopamine. Kidney inferred from title/outcomes."
+  },
+  "adjudication": null,
+  "rationale": "Sandal 2018 Table 2: recipients, intra/postoperative; 'observational', 20 vs 20; Group I adds dopamine plus furosemide 200 mg q6h 24-48 h to mannitol+furosemide. ATN 55% vs 35%; dialysis treatments, urine volume similar. Furosemide confounded by dopamine; prospective/retrospective direction (study_type provisional) and ATN definition not reported.",
+  "metadata": {
+   "title": "A. Baquero, M. Morris, A. Om, Dopamine and furosemide infusion for prevention of post-transplant oliguric renal failure, Dialysis and Transplantation, 16 (1987) 327-331.",
+   "authors": [
+    "A. Baquero",
+    "M. Morris",
+    "A. Om",
+    "Dopamine and furosemide infusion for prevention of post-transplant oliguric renal failure",
+    "Dialysis and Transplantation",
+    "16 (1987) 327-331."
+   ],
+   "year": 1987,
+   "journal": "Dialysis and Transplantation",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Sandal 2018"
+  },
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "C012",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "before_after",
+  "questions": [
+   "Q3a_loop_diuretic",
+   "Q2c_postop_hydration"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 123,
+  "comparison": "Era 2: furosemide + IV fluids to urine output 100-150 ml/h (multi-component protocol) vs historical era 1, no loop diuretic",
+  "reports_dgf": false,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "before_after",
+   "questions": [
+    "Q3a_loop_diuretic",
+    "Q2c_postop_hydration"
+   ],
+   "note": "Title: forced diuresis, careful hydration, human renal transplantation. Sandal 2018: post-KT era 2 (n=32) furosemide + IV fluids to urine output 100-150 ml/h vs historical era 1 (n=91) no loop diuretic; 1-year graft survival 84% vs 69% (p=0.14). Title co-interventions (ALG, dopamine, antiviral) confound; DGF, regimen duration not stated."
+  },
+  "B": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "before_after",
+   "questions": [
+    "Q2c_postop_hydration",
+    "Q3a_loop_diuretic"
+   ],
+   "note": "Sandal 2018: recipients post-KT; era 2 (n=32) furosemide + IV fluids to UO 100-150 ml/h vs historical era 1 (n=91) no LD; graft survival 6-mo 84% vs 74%, 1-yr 84% vs 69% (p=0.14). Confounded by ALG, antiviral prophylaxis, dopamine; DGF, duration, doses not reported. Sandal: LD interpretation N/A."
+  },
+  "adjudication": null,
+  "rationale": "Title: forced diuresis, careful hydration, human renal transplantation. Sandal 2018: post-KT era 2 (n=32) furosemide + IV fluids to urine output 100-150 ml/h vs historical era 1 (n=91) no loop diuretic; 1-year graft survival 84% vs 69% (p=0.14). Title co-interventions (ALG, dopamine, antiviral) confound; DGF, regimen duration not stated.",
+  "metadata": {
+   "title": "K.A. Jorgensen, N. Rohr, A. Elbirk, V. Svendsen, S.A. Birkeland, Minnesota-ALG, forced diuresis, careful control of hydration, virus infection prophylaxis and dopamine infusion in human renal transplantation, Transplantation proceedings, 24 (1992) 358-359.",
+   "authors": [
+    "K.A. Jorgensen",
+    "N. Rohr",
+    "A. Elbirk",
+    "V. Svendsen",
+    "S.A. Birkeland",
+    "Minnesota-ALG"
+   ],
+   "year": 1992,
+   "journal": "Transplantation Proceedings",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Sandal 2018"
+  },
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "C013",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "NRSI_retrospective",
+  "questions": [
+   "Q3a_loop_diuretic"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 99,
+  "comparison": "Intraoperative loop diuretic (n=57) vs no loop diuretic (n=42) in recipients; DGF and early urine output compared",
+  "reports_dgf": true,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "NRSI_retrospective",
+   "questions": [
+    "Q3a_loop_diuretic"
+   ],
+   "note": "Sandal 2018 Table 2: retrospective analysis, recipients given intraoperative LD (loop diuretic; drug/dose unstated) n=57 vs none n=42; DGF 24.5% vs 28.6%; early urine output reported. Title confirms diuretic stratification; full article pp.173-179. Missing: drug, dose, DGF definition, adjustment; confounding by surgeon."
+  },
+  "B": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "NRSI_retrospective",
+   "questions": [
+    "Q3a_loop_diuretic"
+   ],
+   "note": "Sandal 2018 Table 2: retrospective; recipients given loop diuretic ('LD') intra-operatively (n=57) vs none (n=42); DGF 24.5% vs 28.6%; urine <200 ml/4 h and <1 L/day 1 also compared. PICOS met. Missing: drug name/dose, DGF definition; 'LD' read as loop diuretic (title: 'diuretic use'). Confounder: different surgeons."
+  },
+  "adjudication": null,
+  "rationale": "Sandal 2018 Table 2: retrospective analysis, recipients given intraoperative LD (loop diuretic; drug/dose unstated) n=57 vs none n=42; DGF 24.5% vs 28.6%; early urine output reported. Title confirms diuretic stratification; full article pp.173-179. Missing: drug, dose, DGF definition, adjustment; confounding by surgeon.",
+  "metadata": {
+   "title": "S. Bhandari, D. Eisinger, J. Eris, Early postoperative urine flow predicts delayed graft function irrespective of diuretic use, Journal of Applied Research, 4 (2004) 173-179.",
+   "authors": [
+    "S. Bhandari",
+    "D. Eisinger",
+    "J. Eris",
+    "Early postoperative urine flow predicts delayed graft function irrespective of diuretic use",
+    "Journal of Applied Research",
+    "4 (2004) 173-179."
+   ],
+   "year": 2004,
+   "journal": "Journal of Applied Research",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Sandal 2018"
+  },
+  "source_review": "Sandal 2018, Tabela 2"
+ },
+ {
+  "rid": "C014",
+  "stage": "avaliacao_dupla_fonte_secundaria",
+  "decision": "include",
+  "reason": "eligible",
+  "study_type": "RCT",
+  "questions": [
+   "Q2a_fluid_type",
+   "Q2e_acid_base_bicarbonate",
+   "Q3a_loop_diuretic",
+   "Q3b_mannitol"
+  ],
+  "basis": "title_only+secondary_review",
+  "n_participants": 140,
+  "comparison": "Before arterial anastomosis: furosemide+mannitol vs +dopamine vs +aminophylline vs forced diuresis (D5W, NaHCO3, mannitol, IV fluids)",
+  "reports_dgf": false,
+  "decided_by": "consenso_A_B_fonte_secundaria",
+  "A": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "RCT",
+   "questions": [
+    "Q2a_fluid_type",
+    "Q2e_acid_base_bicarbonate",
+    "Q3a_loop_diuretic",
+    "Q3b_mannitol"
+   ],
+   "note": "Title and Sandal 2018 Table 2: double-blind RCT, recipients; intraoperative (pre-arterial-anastomosis) furosemide+mannitol vs forced diuresis (D5W, NaHCO3, mannitol, IV fluids); urine output, CrCl, sodium excretion higher with forced diuresis and dopamine. Dopamine contrast ineligible; aminophylline questionable. DGF, outcome timing not mentioned; primary text unverified."
+  },
+  "B": {
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "RCT",
+   "questions": [
+    "Q2a_fluid_type",
+    "Q2e_acid_base_bicarbonate",
+    "Q3a_loop_diuretic",
+    "Q3b_mannitol"
+   ],
+   "note": "Title: double-blind RCT, diuresis methods, kidney transplant recipients. Sandal 2018: recipient, before arterial anastomosis; 4 arms x35; urine output, CrCl higher with dopamine and forced diuresis. Eligible contrast: furosemide+mannitol vs forced diuresis (dextrose/NaHCO3/mannitol/fluids); dopamine arm X2-type. DGF and outcome timing not stated in secondary text."
+  },
+  "adjudication": null,
+  "rationale": "Title and Sandal 2018 Table 2: double-blind RCT, recipients; intraoperative (pre-arterial-anastomosis) furosemide+mannitol vs forced diuresis (D5W, NaHCO3, mannitol, IV fluids); urine output, CrCl, sodium excretion higher with forced diuresis and dopamine. Dopamine contrast ineligible; aminophylline questionable. DGF, outcome timing not mentioned; primary text unverified.",
+  "metadata": {
+   "title": "M. Lahsaee, H. Kamalipour, F. Ghahremaninejad, K. Kamali, Effects of different methods of diuresis on renal function of patients receiving kidney transplantation: A randomized, controlled, double-blind trial, Anaesthesia, Pain and Intensive Care, 16 (2012) 147-151.",
+   "authors": [
+    "M. Lahsaee",
+    "H. Kamalipour",
+    "F. Ghahremaninejad",
+    "K. Kamali",
+    "Effects of different methods of diuresis on renal function of patients receiving kidney transplantation: A randomized",
+    "controlled"
+   ],
+   "year": 2012,
+   "journal": "Anaesthesia, Pain and Intensive Care",
+   "retrieval_note": "neither full text nor abstract could be obtained; identified by citation searching of Sandal 2018"
+  },
+  "source_review": "Sandal 2018, Tabela 2"
+ }
+]

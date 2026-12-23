@@ -1,0 +1,2331 @@
+{
+ "question": "Q3a_loop_diuretic",
+ "title": "Diuréticos de alça",
+ "n_studies": 23,
+ "studies": [
+  {
+   "key": "Sandal2018The",
+   "rid": "R0612",
+   "label": "Sandal 2018",
+   "country": "Canada (McGill University Health Centre…",
+   "design": "revisão sistemática",
+   "text_basis": "fulltext",
+   "n": null,
+   "population": "both",
+   "donor_type": "Not summarised by the review. Deceased ('cadaver' / DDKT) donor transplants where stated in Table 2 aims, text or reference titles (Bewick 1975, McCa…",
+   "arms": [
+    {
+     "name": "Perioperative loop diuretic (LD)",
+     "n": null,
+     "role": "intervention",
+     "details": "Review-level exposure, heterogeneous across the 20 human studies (regimens as printed in Table 2). Anderson 1970: mannitol 25 g + ethacrynic acid 50 mg IV if oliguria during the first 48 hours, then LD infusion if urine output increased (5). Woods 1972: furosemide 100 mg IV at implantation, as needed thereafter to a m…"
+    },
+    {
+     "name": "No loop diuretic or other agent (varies by primary study)",
+     "n": null,
+     "role": "comparator",
+     "details": "As printed in Table 2: no LD in McCabe 1975 (100), Kreis 1977 (remaining recipients of the 82 and 143), Diderich 1978 (control 15 retrospective; 16 randomized), Barry 1980 (11), Lachance 1985 (26), Kaplan 1986 group I control (9) and group III mannitol (5), Jorgensen 1992 era 1 (91), Bhandari 2004 group B (42), Hanif…"
+    }
+   ],
+   "co_interventions": "Confounders listed per study in Table 2: mannitol (Anderson; Woods; Diderich '25% mannitol'; Lachance 'Mannitol 25-50 g'; Kaplan 'Mannitol 12.5-25 g'; Baquero; Hanif 'Mannitol in some'; Lahsaee; Taylor), dopamine (Baque…",
+   "dgf_definition": "Review's own general definition (Introduction): 'It is defined as the need for dialysis seven days post-KT'. The DGF definitions used by the individual included studies…",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "not specified by the review (early post-transplant; primary-study def…",
+     "by_arm": "Loop diuretic (LD), by primary study: Kreis 1977 (furosemide 500 mg IV): 21.4% in group 1 (TIT 0-12 hours) and 19.6% in group 2…; No LD / comparator, by primary study: Kreis 1977 (no LD): 52.9% in group 1 and 57.7% in group 2. Barry 1980 (no LD, n=11): 40%.…",
+     "effect": null,
+     "p": "No pooled test. As printed for individual studies…",
+     "adjusted": "unadjusted (narrative synthesis; primary-study adjustment not reported)",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "dialysis sessions",
+     "timepoint": "not specified",
+     "by_arm": "Baquero 1987 Group I (mannitol 25 g + furose…: No difference in number of dialysis treatments required (no figures given); Baquero 1987 Group II (mannitol 25 g IV and…: No difference in number of dialysis treatments required (no figures given)",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "pulmonary oedema",
+     "timepoint": "not specified",
+     "by_arm": "Central venous pressure >15 mmHg (paediatric…: pulmonary edema 'more likely' (no figures)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "mortality",
+     "timepoint": "not applicable",
+     "by_arm": "All included human studies: No data on patient survival was found",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "graft survival",
+     "timepoint": "6 months and 1 year",
+     "by_arm": "Loop diuretic (LD), by primary study: Hanif 2011 (LD, n=69): 1-year graft survival 94%. Jorgensen 1992 era 2 (furosemide and IV…; No LD / comparator, by primary study: Hanif 2011 (no LD, n=80): 1-year graft survival 94%. Jorgensen 1992 era 1 (no LD, n=91):…",
+     "effect": null,
+     "p": "Hanif 2011: p=0.08; Jorgensen 1992: p=0.14 (1-yea…",
+     "adjusted": "unadjusted (Jorgensen: historic control with different immunosuppression eras)",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "cardiovascular event",
+     "timepoint": "not specified",
+     "by_arm": "High-dose LD (Baquero 1987 [27]): two KT recipients with cardiac arrhythmias and fluid/electrolyte disturbances, to which h…; Comparator: not reported",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "various: postoperative days 2 and 3 (Razzaghi, Table 2); discharge (L…",
+     "by_arm": "Loop diuretic (LD), by primary study: Razzaghi 2004 group 2 (furosemide 3 to 5 mg/kg, n=50): SCr day 2 3.1 mg/dL; SCr day 3 1.7…; No LD / comparator, by primary study: Razzaghi 2004 group 1 (lidocaine 2% 2 mg/kg, n=50): SCr day 2 2.1 mg/dL; SCr day 3 1.18 m…",
+     "effect": null,
+     "p": "Razzaghi 2004: p<0.01 (text; serum creatinine LOW…",
+     "adjusted": "unadjusted, except Kahan 1987 (multivariate analysis; covariates not listed)",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "first hour, first 4 hours, 24 hours / day 1 (varies by study)",
+     "by_arm": "Loop diuretic (LD), by primary study: Razzaghi 2004 group 2 (furosemide 3 to 5 mg/kg, n=50): urine volume in first hour 348 mL;…; No LD / comparator, by primary study: Razzaghi 2004 group 1 (lidocaine 2% 2 mg/kg, n=50): urine volume in first hour 694 mL; in…",
+     "effect": null,
+     "p": "Razzaghi 2004: p<0.01 (text; urine volumes at 1-,…",
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (acute tubular necrosis / post-transplant acute renal failure)",
+     "timepoint": "not specified",
+     "by_arm": "Loop diuretic (LD), by primary study: Diderich 1978, Design 2 (prospective, randomized, double blind; furosemide 80 mg, n=19):…; No LD / comparator, by primary study: Diderich 1978, Design 2 control (n=16): ATN 31%. Diderich 1978, Design 1 control (n=15):…",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (immediate / initial graft function)",
+     "timepoint": "immediately after transplantation (not further defined)",
+     "by_arm": "Loop diuretic (LD), by primary study: Kaplan 1986 RCT (donor pre-treatment): IGF 53% in group II (furosemide 100-200 mg IV, n=5…; No LD / comparator, by primary study: Kaplan 1986: IGF 54% in group I (control, n=9) and 44% in group III (mannitol, n=5). McCa…",
+     "effect": null,
+     "p": "Kaplan 1986: p>0.05 (as printed in text); others…",
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (creatinine clearance / measured GFR)",
+     "timepoint": "1 hour and 24 hours post-KT (Bugge); not specified (Lahsaee)",
+     "by_arm": "Lahsaee 2012 groups 1 (furosemide 2 mg/kg +…: CrCl lower than in groups 2 and 4 (no figures); Lahsaee 2012 groups 2 (group 1 + dopamine 3…: 'Sodium excretion, urine output, CrCl were higher in groups 2 and 4' (no figures); Bugge 1999 (single arm, n=8; donor and recip…: Recipients attained 70% of the donor's GFR in 1 hour; at 24-hour, GFR and renal plasma fl…",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (graft function at 1 month and 6 months)",
+     "timepoint": "1 month / 30 days; 6 months",
+     "by_arm": "Loop diuretic (LD), by primary study: Barry 1980 (furosemide 200-250 mg, n=20): 6-month graft function 60%. Kaplan 1986 (donor…; No LD / comparator, by primary study: Barry 1980 control (no LD, n=11): 6-month graft function 84%. Kaplan 1986: 73% in group I…",
+     "effect": null,
+     "p": "Kaplan 1986: p>0.05 (text); others not given",
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 13,
+   "key_finding": "Systematic review without meta-analysis (Medline/Embase to September 8, 2016; 26 studies: 6 animal, 20 human, 4 RCTs): evidence that perioperative loop diuretics prevent DGF was judged weak - one RCT (Diderich 1978: ATN 32% with LD vs 31% control) and six other human studies showed no effect on DGF/ATN (e.g. Hanif 2011 DGF 23% with LD vs 26% without, p=0.07), one cohort reported lower DGF with furosemide 500 mg (Kreis 1977: 21.4% vs 52.9% and 19.6% vs 57.7%) and one matched-pair analysis higher DGF with furosemide…",
+   "rob": "AMSTAR-2: Criticamente baixa",
+   "rob_direction": "Unpredictable (narrative vote-counting across heterogeneous, mostly confounded observational studies; individual studies suggest both benefit and harm of LD)",
+   "notes": "1) Design: narrative systematic review ('comprehensive review'); no meta-analysis, no pooled estimates, no total participant count (n_participants left null). The review did not designate a primary outcome, so primary_outcome_of_study is null throughout; dire…",
+   "fluid_and_haemodynamic_data": {
+    "fluid_balance": "No data. Narrative rationale only: 'LD can help attain and maintain an optimal fluid balance and are an alternative to initiating dialysis, especially in pre-emptive KT recipients.' (Part II, PDF pages 15-16)",
+    "cvp": "Narrative (Part II), not part of the systematic synthesis: 'A study in 1982 demonstrated that maximal hydration and high central venous pressure (10-17 mmHg) were associated with improved early graft function.[56]'; 'Even in pediatric KT recipients, pulmonary…",
+    "vasopressor_use": "Dopamine only as a study arm / confounder: Lahsaee 2012 group 2 (dopamine at 3 ug/kg/min added to furosemide + mannitol); Baquero 1987 Group I (dopamine 3 um/kg/min as printed); dopamine listed as confounder in Taylor 2016.",
+    "postoperative_fluid_protocol": "Jorgensen 1992 era 2: furosemide and IV fluids to maintain urine output of 100-150 ml/h. Bewick 1975: furosemide (500 mg, then every 6 hours or continuous infusion starting at 2 mg/minute) with fluid load to maintain urine output at 200 ml/hour. Part II: 'Use…"
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide in almost all human studies (ethacrynic acid 50 mg IV in Anderson 1970; Bhandari 2004: the aim names 'intraoperative furosemide', dose not given; Taylor 2016: LD agent and dose not specified). Doses in Table 2 range from 40 mg IV (McCabe donor dose…",
+    "urine_output_response": "Conflicting. Lower urine output with furosemide than with lidocaine (Razzaghi: first hour 348 mL vs 694 mL; first 4 hours 2.57 L vs 3.98 L) and than with dopamine or forced-diuresis regimens (Lahsaee, p<0.05); lower 24-hour urine volume vs mannitol (Shackleto…"
+   },
+   "review_level": {
+    "n_studies": 26,
+    "n_participants": null,
+    "rob_tool": "Cochrane Collaboration's tool for assessing risk of bias (ref 45: Higgins et al…",
+    "included": [
+     "HUMAN (20 studies, Table 2):",
+     "Anderson 1970 (n=5) case series; ethacrynic acid…",
+     "Woods 1972 (n=28) cohort; furosemide at implantat…",
+     "Bewick 1975 (n=200) retrospective analysis; recip…",
+     "McCabe 1975 (intervention 50, control 100) prospe…",
+     "Kreis 1977 (group 1: 82; group 2: 143) cohort ana…",
+     "Diderich 1978 (Design 1 retrospective: control 15…",
+     "Barry 1980 (intervention 20, control 11) prospect…",
+     "Lachance 1985 (LD 24, control 26) prospective ana…",
+     "Kaplan 1986 (9 / 5 / 5 / 6) prospective randomize…",
+     "Baquero 1987 (20 / 20) observational; furosemide…",
+     "Kahan 1987 (n=303) retrospective multivariate ana…",
+     "Shackleton 1989 (22 / 22) retrospective analysis…",
+     "Jorgensen 1992 (era 1: 91; era 2: 32) observation…",
+     "Bugge 1999 (n=8) cohort analysis; living donor (r…",
+     "Razzaghi 2004 (50 / 50) randomized clinical trial…",
+     "Bhandari 2004 (LD 57, no LD 42) retrospective ana…",
+     "Brauer 2010 (100 / 100) retrospective analysis; P…",
+     "Hanif 2011 (LD 69, no LD 80) retrospective analys…",
+     "Lahsaee 2012 (35 / 35 / 35 / 35) randomized, cont…",
+     "Taylor 2016 (126/153 received LD) retrospective c…",
+     "ANIMAL (6 studies, Table 1):",
+     "Panijayanond 1973 [dog] (groups of 26, 5, 12, 6,…",
+     "Fernando 1974 [dog] (n not given: '?')",
+     "Chatterjee 1975 [dog] (5 groups of 4)",
+     "Aydin 1983 [rat] (furosemide-containing groups of…",
+     "Lane 1996 [rabbit] (6 groups of 5)",
+     "Prestel 1996 [pig] (piretanide 9 + 9; control 9 +…"
+    ],
+    "pooled_results": []
+   }
+  },
+  {
+   "key": "Razzaghi2004A",
+   "rid": "R1160",
+   "label": "Razzaghi 2004",
+   "country": null,
+   "design": "ECR",
+   "text_basis": "abstract_only",
+   "n": 100,
+   "population": null,
+   "donor_type": "not reported in abstract",
+   "arms": [
+    {
+     "name": "Group 1 - lidocaine",
+     "n": null,
+     "role": "intervention",
+     "details": "'lidocaine was injected into renal artery, before arterial anastomosis'. Dose, concentration and volume of lidocaine are not reported in the abstract. The abstract does not say whether this group also received furosemide. NOTE: this is the study's experimental arm; it is NOT the diuretic arm."
+    },
+    {
+     "name": "Group 2 - furosemide",
+     "n": null,
+     "role": "comparator",
+     "details": "'group 2 received furosemide as the conventional intervention'. Dose, route and timing of furosemide are not reported in the abstract. NOTE: this is the loop-diuretic arm relevant to review question Q3a, but in this trial it is the control (conventional) arm."
+    }
+   ],
+   "co_interventions": "not reported in abstract (fluids, mannitol, albumin, dopamine, CVP target, immunosuppression: none mentioned)",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "first postoperative day",
+     "by_arm": "Group 1 - lidocaine: numeric value not reported in abstract (stated to be significantly lower than in the furo…; Group 2 - furosemide: numeric value not reported in abstract",
+     "effect": null,
+     "p": "P <0.001",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "21 days after transplantation",
+     "by_arm": "Group 1 - lidocaine: numeric value not reported in abstract (stated to be significantly lower than in the furo…; Group 2 - furosemide: numeric value not reported in abstract",
+     "effect": null,
+     "p": "P <0.001",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "within 1 hour after transplantation",
+     "by_arm": "Group 1 - lidocaine: numeric value not reported in abstract (stated to be significantly higher than in the fur…; Group 2 - furosemide: numeric value not reported in abstract",
+     "effect": null,
+     "p": "P <0.001",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "within 4 hours after transplantation",
+     "by_arm": "Group 1 - lidocaine: numeric value not reported in abstract (stated to be significantly higher than in the fur…; Group 2 - furosemide: numeric value not reported in abstract",
+     "effect": null,
+     "p": "P <0.001",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "within 24 hours after transplantation",
+     "by_arm": "Group 1 - lidocaine: numeric value not reported in abstract (stated to be significantly higher than in the fur…; Group 2 - furosemide: numeric value not reported in abstract",
+     "effect": null,
+     "p": "P <0.001",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    }
+   ],
+   "n_outcomes_total": 5,
+   "key_finding": "In a randomised trial of 100 consecutive kidney transplant recipients, urine volumes at 1, 4 and 24 hours were significantly higher (P <0.001) and serum creatinine on the first postoperative day and at 21 days significantly lower (P <0.001) with lidocaine injected into the renal artery than with furosemide. The abstract gives no numeric values, no per-arm numbers and no DGF data.",
+   "rob": "RoB 2: Algumas preocupações",
+   "rob_direction": "Unpredictable from the abstract alone",
+   "notes": "1) Abstract only: no full text was available, so nothing here describes what the full paper may contain. 2) ARM ROLES: the study's experimental arm is lidocaine and furosemide is the control ('conventional intervention'). 'favours_intervention' in every outco…",
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide given to group 2 'as the conventional intervention' (furosemide is the trial's comparator arm); dose, route and timing are not reported in the abstract. The other arm (group 1, the trial's experimental arm) received lidocaine injected into the rena…",
+    "urine_output_response": "Urine volumes at 1, 4 and 24 hours after transplantation were 'higher significantly in lidocaine group (P <0.001)', i.e. lower in the furosemide group; no volumes are given in the abstract."
+   }
+  },
+  {
+   "key": "Liang2007Usage",
+   "rid": "R1079",
+   "label": "Liang 2007",
+   "country": null,
+   "design": "ECR",
+   "text_basis": "abstract_only",
+   "n": 52,
+   "population": null,
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "Torasemide",
+     "n": 26,
+     "role": "intervention",
+     "details": "Torasemide intravenously 'during perioperative treatment', 'given individually' (dose not reported), course of seven days. Start time relative to surgery, dose, frequency and mode of intravenous administration (bolus vs continuous infusion) not reported."
+    },
+    {
+     "name": "Furosemide",
+     "n": 26,
+     "role": "comparator",
+     "details": "Furosemide 'under the same way' (i.e. intravenously during perioperative treatment), course of seven days. Dose, frequency and start time relative to surgery not reported."
+    }
+   ],
+   "co_interventions": "not reported (ciclosporin trough concentration monitored in both groups)",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "'before and after the treatment' (7-day course); result reported 'Aft…",
+     "by_arm": "Torasemide: None; Furosemide: None",
+     "effect": null,
+     "p": "P0.05 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "24 h urinary volume, 'before and after the treatment' (7-day course);…",
+     "by_arm": "Torasemide: None; Furosemide: None",
+     "effect": null,
+     "p": "P0.01 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "serum potassium",
+     "timepoint": "'before and after the treatment' (7-day course); reported as the incr…",
+     "by_arm": "Torasemide: None; Furosemide: None",
+     "effect": null,
+     "p": "P0.01 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "significantly_higher_with_intervention (the increase in serum potassium was 'conspicuously higher' with torasemide than with furosemide, P0.01 as printed; no absolute values and no hypo- or hyperkalaemia events are reported; the authors read this as torasemide 'preserving potassium', but whether a higher serum potassium is a benefit or a harm after kidney transplantation cannot be judged from the abstract, so the result cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "other (urine potassium)",
+     "timepoint": "'before and after the treatment' (7-day course); reported as the incr…",
+     "by_arm": "Torasemide: None; Furosemide: None",
+     "effect": null,
+     "p": "P0.01 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "significantly_lower_with_intervention (the increase in urine potassium was 'obviously higher' in the furosemide group, i.e. lower with torasemide, P0.01 as printed; urinary potassium excretion is a mechanistic measure, not in itself a clinical benefit or harm, so the result cannot be classified as favours_intervention or favours_comparator; the authors read it as torasemide 'preserving potassium')"
+    },
+    {
+     "outcome": "other (urine sodium)",
+     "timepoint": "'before and after the treatment' (7-day course); result reported 'Aft…",
+     "by_arm": "Torasemide: None; Furosemide: None",
+     "effect": null,
+     "p": "P0.05 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (serum sodium)",
+     "timepoint": "'before and after the treatment' (7-day course); result reported 'Aft…",
+     "by_arm": "Torasemide: None; Furosemide: None",
+     "effect": null,
+     "p": "P0.05 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (blood pressure)",
+     "timepoint": "'before and after the treatment' (7-day course) - exact day not repor…",
+     "by_arm": "Torasemide: None; Furosemide: None",
+     "effect": null,
+     "p": "P0.05 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (ciclosporin whole-blood trough concentration)",
+     "timepoint": "not reported (the abstract states only that the whole-blood trough co…",
+     "by_arm": "Torasemide: None; Furosemide: None",
+     "effect": null,
+     "p": "P0.05 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (adverse reaction rate; type of reaction not specified)",
+     "timepoint": "not reported (the period over which adverse reactions were counted is…",
+     "by_arm": "Torasemide: 8% (2/26); Furosemide: 69% (18/26)",
+     "effect": null,
+     "p": "P0.01 (as printed; comparison operator missing in…",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    }
+   ],
+   "n_outcomes_total": 9,
+   "key_finding": "In 52 renal transplant recipients randomised to i.v. torasemide (n=26) or i.v. furosemide (n=26) for a 7-day perioperative course, the increase in 24 h urinary volume and in serum potassium was higher with torasemide (P0.01 as printed) with no significant difference in serum creatinine (P0.05 as printed); adverse reaction rates were 8% (2/26) vs 69% (18/26). DGF is not reported in the abstract and no arm-level values are given for the laboratory or urine outcomes.",
+   "rob": "RoB 2: Algumas preocupações",
+   "rob_direction": "Unpredictable",
+   "notes": "ABSTRACT ONLY - nothing here reflects the full paper. (1) DGF, slow graft function, primary non-function, dialysis sessions, eGFR, hyperkalaemia events, acid-base, fluid overload, length of stay, graft and patient survival are not mentioned in the abstract; n…",
+   "multiple_reports": {
+    "study": "Liang 2007/2008",
+    "role": "principal",
+    "other_reports": [
+     "Liang2008Perioperative"
+    ],
+    "instruction": "mesmo estudo: contar uma vez; nao somar participantes entre relatos"
+   },
+   "fluid_and_haemodynamic_data": {
+    "other_monitoring": "Blood pressure observed before and after treatment: 'no significant differences' between groups (P0.05 as printed); no values given."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Torasemide i.v. versus furosemide i.v., 'during perioperative treatment', 'with a course of seven days'. Doses 'given individually' - not reported. Start time relative to transplantation not reported.",
+    "urine_output_response": "Increase in 24 h urinary volume 'conspicuously higher' in the torasemide group than in the furosemide group (P0.01 as printed); absolute volumes not reported in the abstract."
+   }
+  },
+  {
+   "key": "Lachance1985Effect",
+   "rid": "C005",
+   "label": "Lachance, Steven L. 1985",
+   "country": null,
+   "design": "quase-randomizado",
+   "text_basis": "abstract_only",
+   "n": 50,
+   "population": null,
+   "donor_type": "Deceased (cadaver) donors, 100% ('alternate cadaver kidney transplant recipients'; 'All 50 kidneys'); DBD/DCD and expanded-criteria status not report…",
+   "arms": [
+    {
+     "name": "Furosemide",
+     "n": null,
+     "role": "intervention",
+     "details": "Furosemide 'infusions of 200 to 400 mg.', dose set 'Depending on recipient age' (age-dose scheme not reported), given 'just before restoration of renal circulation' (i.e. immediately before graft reperfusion); assigned to 'alternate cadaver kidney transplant recipients'. Infusion volume, rate and duration not reported."
+    },
+    {
+     "name": "Control",
+     "n": null,
+     "role": "comparator",
+     "details": "'controls': did not receive the furosemide infusion given 'just before restoration of renal circulation' (implied by alternate allocation and the contrast 'recipients given furosemide and controls'); no placebo mentioned; whether controls received furosemide or any other diuretic at other times is not reported. Receiv…"
+    }
+   ],
+   "co_interventions": "All recipients: 'infusions of mannitol during the hour before renal revascularization' (dose and volume not reported); all 50 kidneys 'preserved with intracellular electrolyte solutions'. Intraoperative fluid type/volum…",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "first post-transplant week ('first week dialysis requirement')",
+     "by_arm": "Furosemide: 75 per cent; Control: 73 per cent",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted (crude percentages; statistical test not reported)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "1-month nadir ('1-month serum creatinine nadirs')",
+     "by_arm": "Furosemide: 2.1 plus or minus 1.1 mg . per dl.; Control: 1.9 plus or minus 1.1 mg . per dl.",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "first post-transplant day",
+     "by_arm": "Furosemide: 2.2 plus or minus 4.2 (as printed; no unit stated); Control: 1.0 plus or minus 0.81. (as printed; '0.81.' may be '0.8 l.', see extractor_notes)",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (1-month function rate)",
+     "timepoint": "1 month",
+     "by_arm": "Furosemide: 92 per cent; Control: 92 per cent",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 4,
+   "key_finding": "In 50 cadaver kidney transplants in which all recipients received mannitol, giving alternate recipients 200 to 400 mg. furosemide just before revascularization did not significantly change first week dialysis requirement (75 versus 73 per cent, furosemide versus controls). First day urine output (2.2 plus or minus 4.2 versus 1.0 plus or minus 0.81.), 1-month serum creatinine nadirs (2.1 versus 1.9 mg . per dl.) and 1-month function rate (92 versus 92 per cent) also did not differ significantly.",
+   "rob": "RoB 2: Alto",
+   "rob_direction": "Unpredictable",
+   "notes": "1) Abstract only: source is null, so every field comes from the abstract in the input file. No full text, tables, protocol or registry record was available, and no outside knowledge was used, so country, centres, enrolment period, funding, recipient age/sex,…",
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide 'infusions of 200 to 400 mg.' (dose 'Depending on recipient age') 'just before restoration of renal circulation' in alternate recipients; controls did not receive this furosemide infusion (no placebo mentioned; any other furosemide or diuretic use…",
+    "urine_output_response": "First day urine output 2.2 plus or minus 4.2 (furosemide) versus 1.0 plus or minus 0.81. (controls), not significantly different; unit not clearly printed (see extractor_notes)."
+   }
+  },
+  {
+   "key": "Zomorrodi2017Bolus",
+   "rid": "R0628",
+   "label": "Zomorrodi 2017",
+   "country": "Iran",
+   "design": "ECR",
+   "text_basis": "abstract_only",
+   "n": 50,
+   "population": null,
+   "donor_type": "not reported",
+   "arms": [
+    {
+     "name": "Furosemide bolus",
+     "n": null,
+     "role": "intervention",
+     "details": "Furosemide bolus, as printed: 'bolus (120 mg stat)'. Route, exact timing relative to anastomosis / arterial declamping, and any repeat dosing are not reported in the abstract."
+    },
+    {
+     "name": "Furosemide infusion",
+     "n": null,
+     "role": "comparator",
+     "details": "Furosemide infusion, as printed: 'infusion (4 mg/minute)'. Duration of infusion, total dose, and start time relative to anastomosis / arterial declamping are not reported in the abstract."
+    }
+   ],
+   "co_interventions": "not reported",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "other (diuresis onset time after arterial declamping; abstract calls it 'urine onset time' in Methods and 'Di…",
+     "timepoint": "time from arterial declamping to diuresis onset, in minutes",
+     "by_arm": "Furosemide bolus: 5.41 ± 3.7 minutes; Furosemide infusion: 9.36 ± 7.65 minutes",
+     "effect": null,
+     "p": "P = .040",
+     "adjusted": null,
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "not reported",
+     "by_arm": "Furosemide bolus: not reported in abstract; Furosemide infusion: not reported in abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "measured for an hour after anastomosis, then each three hours for 24…",
+     "by_arm": "Furosemide bolus: no numerical value in abstract; described as higher than infusion group; Furosemide infusion: no numerical value in abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "serum potassium",
+     "timepoint": "not reported",
+     "by_arm": "Furosemide bolus: not reported in abstract; Furosemide infusion: not reported in abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (blood urea nitrogen)",
+     "timepoint": "not reported",
+     "by_arm": "Furosemide bolus: not reported in abstract; Furosemide infusion: not reported in abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (serum sodium)",
+     "timepoint": "not reported",
+     "by_arm": "Furosemide bolus: not reported in abstract; Furosemide infusion: not reported in abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 6,
+   "key_finding": "In 50 kidney transplant recipients, furosemide bolus (120 mg stat) was associated with a shorter diuresis onset time after arterial declamping than furosemide infusion (4 mg/minute): 5.41 ± 3.7 vs 9.36 ± 7.65 minutes (P = .040). Urine output, creatinine, blood urea nitrogen, sodium and potassium did not differ significantly; DGF is not reported in the abstract.",
+   "rob": "RoB 2: Algumas preocupações",
+   "rob_direction": "Unpredictable",
+   "notes": "ABSTRACT ONLY: the input record had source = null, so nothing beyond the abstract was read; all items not in the abstract are recorded as null / 'not reported'. (1) DGF is not mentioned in the abstract: no DGF definition, no DGF counts. (2) Arm sizes are not…",
+   "fluid_and_haemodynamic_data": {
+    "other_monitoring": "Vital signs (blood pressure, heart rate) listed as secondary outcomes; no results reported in the abstract. Urine volume measured 'with regular urine bags'."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide. Bolus group: 120 mg stat. Infusion group: 4 mg/minute. Timing relative to anastomosis / arterial declamping, infusion duration and total infused dose are not reported in the abstract.",
+    "urine_output_response": "Diuresis onset after arterial declamping: 5.41 ± 3.7 minutes (bolus) vs 9.36 ± 7.65 minutes (infusion), P = .040. Urine output 'was higher in bolus group but it was not statistically significant' (no volumes given in abstract)."
+   }
+  },
+  {
+   "key": "Diderich1978Effect",
+   "rid": "C008",
+   "label": "Diderich PNM 1978",
+   "country": null,
+   "design": "ECR",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": null,
+   "population": null,
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "Design 2 (randomised, double blind): LD - furosemide 80 mg",
+     "n": 19,
+     "role": "intervention",
+     "details": "'80 mg of furosemide' (secondary: Sandal 2018 Table 2, drug_dose 'Design 2:; Control: 16, LD: 19 got 80 mg of furosemide'). Route, timing relative to reperfusion and number of doses not reported. 'LD' is Sandal 2018's group label (not expanded in the transcribed row)."
+    },
+    {
+     "name": "Design 2 (randomised, double blind): Control",
+     "n": 16,
+     "role": "comparator",
+     "details": "Control regimen not described in either text (placebo or another regimen not stated). The title names both drugs: 'Effect of mannitol and furosemide on kidney function postoperatively after renal transplantation'."
+    },
+    {
+     "name": "Design 1 (retrospective, non-randomised): LD - furosemide 80 mg",
+     "n": 14,
+     "role": "intervention",
+     "details": "'80 mg of furosemide' (secondary: Sandal 2018 Table 2, drug_dose 'Design 1:; Control: 15, LD: 14 got 80 mg of furosemide'). Route and timing not reported."
+    },
+    {
+     "name": "Design 1 (retrospective, non-randomised): Control",
+     "n": 15,
+     "role": "comparator",
+     "details": "Control regimen not described. Not reported whether controls were contemporaneous or historical."
+    }
+   ],
+   "co_interventions": "Sandal 2018 Table 2 'confounders' column: '25% mannitol'. Dose, timing and which patients received it are not reported. No other co-interventions (albumin, dopamine, CVP target, fluids) reported.",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "other (ATN, conventionally acute tubular necrosis; not defined, and neither text calls it DGF) - Design 2, ra…",
+     "timepoint": "not reported (title: 'kidney function postoperatively')",
+     "by_arm": "Design 2 LD - furosemide 80 mg (n 19): 32%; Design 2 Control (n 16): 31%",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (ATN, conventionally acute tubular necrosis; not defined, and neither text calls it DGF) - Design 1, re…",
+     "timepoint": "not reported",
+     "by_arm": "Design 1 LD - furosemide 80 mg (n 14): 7%; Design 1 Control (n 15): 60%",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 2,
+   "key_finding": "In the randomised double-blind comparison (Design 2), ATN occurred in 32% of recipients given furosemide 80 mg (LD, n 19) and 31% of controls (n 16); a separate retrospective comparison (Design 1) reported 7% (LD, n 14) versus 60% (control, n 15). These figures come only from Sandal 2018 Table 2, with no counts, timepoint, ATN definition or statistical test, and the secondary review interprets them as 'LD did not prevent ATN after KT'.",
+   "rob": "RoB 2: Alto",
+   "rob_direction": "Unpredictable",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "(1) SOURCE: there is no abstract or full text. The secondary source (Sandal 2018 Table 2, row 'Diderich 1978', ref. 42, table label 'Diderich et. al.(1978) [42]') supplied every data item: design and blinding of both comparisons, arm sizes, furosemide 80 mg,…",
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide 80 mg in the LD groups (secondary: Sandal 2018 Table 2: 'LD: 19 got 80 mg of furosemide' [Design 2]; 'LD: 14 got 80 mg of furosemide' [Design 1]). Route, timing relative to reperfusion and number of doses not reported. Mannitol: the title says 'Eff…"
+   }
+  },
+  {
+   "key": "Lahsaee2012Effects",
+   "rid": "C014",
+   "label": "Lahsaee M 2012",
+   "country": null,
+   "design": "ECR",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": null,
+   "population": null,
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "Group 1: furosemide + mannitol",
+     "n": 35,
+     "role": "comparator",
+     "details": "'Group 1: 2 mg/kg furosemide and 500 mg/kg mannitol (35)'; given to the recipient 'before arterial anastomosis' (secondary: Sandal 2018 Table 2). Route, rate and duration not reported. Neither text names a control group; coded as comparator because Groups 2 and 3 are described as '1 +' add-ons to this regimen."
+    },
+    {
+     "name": "Group 2: Group 1 regimen + dopamine",
+     "n": 35,
+     "role": "intervention",
+     "details": "'Group 2: 1 + dopamine at 3 μg/kg/min (35)' ('1 +' read as the Group 1 regimen of 2 mg/kg furosemide and 500 mg/kg mannitol, plus dopamine); timing 'before arterial anastomosis' (secondary: Sandal 2018 Table 2). Duration of the dopamine infusion not reported."
+    },
+    {
+     "name": "Group 3: Group 1 regimen + aminophylline",
+     "n": 35,
+     "role": "intervention",
+     "details": "'Group 3: 1 + 3 mg/kg aminophylline (35)' ('1 +' read as the Group 1 regimen plus aminophylline); timing 'before arterial anastomosis' (secondary: Sandal 2018 Table 2). Route and rate not reported."
+    },
+    {
+     "name": "Group 4: dextrose 5% + NaHCO3 + mannitol + IV fluids (by inference, the 'forced diuresis'…",
+     "n": 35,
+     "role": "intervention",
+     "details": "'Group 4: 300 ml of dextrose 5%, 100 ml NaHCO3,100 ml mannitol + IV fluids (35)'; timing 'before arterial anastomosis' (secondary: Sandal 2018 Table 2). NaHCO3 and mannitol concentrations, and the type, volume and rate of the additional 'IV fluids', are not reported; no furosemide is listed for this group. Sandal's in…"
+    }
+   ],
+   "co_interventions": "None reported beyond the tabulated regimen. Mannitol is part of all four regimens (500 mg/kg in Group 1 and, on the reading of '1 +' as the Group 1 regimen, in Groups 2-3; '100 ml mannitol' in Group 4) and Sandal 2018 l…",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "urine output",
+     "timepoint": null,
+     "by_arm": "Group 1 (furosemide 2 mg/kg + mannitol 500 m…: no value reported; not named among the groups with higher values; Group 2 (Group 1 regimen + dopamine 3 μg/kg/…: 'higher' (no numerical value reported); Group 3 (Group 1 regimen + aminophylline 3 m…: no value reported; not named among the groups with higher values; Group 4 (dextrose 5% / NaHCO3 / mannitol + I…: 'higher' (no numerical value reported)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (creatinine clearance, CrCl)",
+     "timepoint": null,
+     "by_arm": "Group 1 (furosemide 2 mg/kg + mannitol 500 m…: no value reported; not named among the groups with higher values; Group 2 (Group 1 regimen + dopamine 3 μg/kg/…: 'higher' (no numerical value reported); Group 3 (Group 1 regimen + aminophylline 3 m…: no value reported; not named among the groups with higher values; Group 4 (dextrose 5% / NaHCO3 / mannitol + I…: 'higher' (no numerical value reported)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (sodium excretion)",
+     "timepoint": null,
+     "by_arm": "Group 1 (furosemide 2 mg/kg + mannitol 500 m…: no value reported; not named among the groups with higher values; Group 2 (Group 1 regimen + dopamine 3 μg/kg/…: 'higher' (no numerical value reported); Group 3 (Group 1 regimen + aminophylline 3 m…: no value reported; not named among the groups with higher values; Group 4 (dextrose 5% / NaHCO3 / mannitol + I…: 'higher' (no numerical value reported)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 3,
+   "key_finding": "Per Sandal 2018 Table 2 (no abstract or full text available), in a four-arm randomised trial (35 recipients per group) of diuresis regimens given before arterial anastomosis, 'Sodium excretion, urine output, CrCl were higher in groups 2 and 4' (Group 1 regimen + dopamine 3 μg/kg/min; '300 ml of dextrose 5%, 100 ml NaHCO3,100 ml mannitol + IV fluids'), with no numbers, timepoints or statistics reported. DGF is not reported in the available texts.",
+   "rob": "RoB 2: Alto",
+   "rob_direction": "Unpredictable",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "SOURCES: no abstract (field empty) and no full text, so 'abstract_plus_secondary_review' here means title + one Sandal 2018 Table 2 row. From the TITLE: randomised, controlled, double-blind design; population ('patients receiving kidney transplantation'); 'di…",
+   "fluid_and_haemodynamic_data": {
+    "intraoperative_fluid_volume": "Group 4 only (secondary: Sandal 2018 Table 2): '300 ml of dextrose 5%, 100 ml NaHCO3,100 ml mannitol + IV fluids', given 'before arterial anastomosis'; type and volume of the 'IV fluids' not stated. Fluid volumes for Groups 1-3 and total intraoperative volume…",
+    "vasopressor_use": "Group 2: 'dopamine at 3 μg/kg/min' added to the Group 1 regimen as a diuresis method (duration not stated; secondary: Sandal 2018 Table 2). No other vasopressor data reported."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Secondary: Sandal 2018 Table 2: Group 1 '2 mg/kg furosemide and 500 mg/kg mannitol'; Group 2 '1 + dopamine at 3 μg/kg/min'; Group 3 '1 + 3 mg/kg aminophylline'; Group 4 '300 ml of dextrose 5%, 100 ml NaHCO3,100 ml mannitol + IV fluids' (no furosemide listed).…",
+    "urine_output_response": "'Sodium excretion, urine output, CrCl were higher in groups 2 and 4' (no values, timepoints or statistics); Sandal's interpretation: 'Increased urinary output and higher CrCl was noted in those receiving dopamine and forced diuresis' (secondary: Sandal 2018 T…"
+   }
+  },
+  {
+   "key": "Baar2020Early",
+   "rid": "R0472",
+   "label": "Baar 2020",
+   "country": "Germany",
+   "design": "coorte retrospectiva",
+   "text_basis": "fulltext",
+   "n": 445,
+   "population": "adult (not explicitly stated: no age criterion is reported, 'all consecutive patients who underwent kidney transplantation'; mean recipient age 49.4 and 53.9 years)",
+   "donor_type": "Living donor, n (%): 145 (62%) no diuretics vs 55 (26%) with diuretics, P <.001 (all patients); 50 (47%) vs 45 (42%), P .493 (matched). The remainder…",
+   "arms": [
+    {
+     "name": "With diuretics (furosemide or mannitol or both within 24 hours postoperatively)",
+     "n": 211,
+     "role": "intervention",
+     "details": "Furosemide and/or mannitol given within the first 24 hours after transplantation on the transplantation intermediate care unit; no protocol ('The decision to administer postoperative diuretic therapy was based on an individual assessment of the attending immediate care unit physician'). Text: [trecho citado omitido] T…"
+    },
+    {
+     "name": "No diuretics within 24 hours postoperatively",
+     "n": 234,
+     "role": "comparator",
+     "details": "No furosemide and no mannitol within 24 hours after kidney transplantation (Table 2: mannitol first 24 hours 0 mL, furosemide first 24 hours 0 mg). N = 234 in the unmatched cohort; N = 107 in the propensity score-matched cohort of Tables 1-2 (N = 141 in Figures 1 and 3)."
+    },
+    {
+     "name": "Figure 2/3 category 'Furosemide' - received medication (postoperative furosemide, unmatch…",
+     "n": 108,
+     "role": "exposure level",
+     "details": "Subset of the diuretic group as labelled in Figure 2 (received 108, did not receive 337). Mean cumulative furosemide dose within 24 hours among recipients 77 mg (38). The Figure 2 categories overlap (108 furosemide, 174 mannitol, 71 both, 211 either). In Figure 3 (matched cohort of 282): received 74, did not receive 2…"
+    },
+    {
+     "name": "Figure 2/3 category 'Mannitol' - received medication (postoperative mannitol, unmatched c…",
+     "n": 174,
+     "role": "exposure level",
+     "details": "Subset of the diuretic group as labelled in Figure 2 (received 174, did not receive 271). Mean cumulative mannitol dose among recipients 49.6 g (11). In Figure 3 (matched cohort of 282): received 113, did not receive 169."
+    },
+    {
+     "name": "Figure 2/3 category 'Furosemide + Mannitol' - received medication (both drugs postoperati…",
+     "n": 71,
+     "role": "exposure level",
+     "details": "Subset as labelled in Figure 2 (received 71, did not receive 374). Doses for this subset not reported separately. In Figure 3 (matched cohort of 282): received 46, did not receive 236."
+    }
+   ],
+   "co_interventions": "All patients (standard operating procedure): 250 mg prednisolone and 10 g mannitol ahead of reperfusion; furosemide 125 mg with the onset of reperfusion. Intraoperative fluid and catecholamine management by the attendin…",
+   "dgf_definition": "'The outcome variable was DGF, defined as at least 1 hemodialysis within 7 days postoperatively.' (abstract). Introduction: 'Delayed graft function (DGF) defined as the…",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days postoperatively; propensity score-matched cohort (107 p…",
+     "by_arm": "No diuretics, propensity score-matched (N =…: 7 (7%); With diuretics, propensity score-matched (N…: 17 (16%)",
+     "effect": null,
+     "p": ".031",
+     "adjusted": "Propensity score matching (nearest neighbour, 1:1, without replacement, maximum propensit…",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days postoperatively; unmatched cohort (all patients)",
+     "by_arm": "No diuretics, all patients (N = 234): 12 (5%); With diuretics, all patients (N = 211): 52 (25%)",
+     "effect": null,
+     "p": "<.001",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days postoperatively; multivariable logistic regression in t…",
+     "by_arm": "Furosemide within 24 hours (yes vs no), unma…: B 1.070, SE 0.318, Wald 11.304, df 1, OR 2.915, CI (Lower) 1.562, CI (Upper) 5.440",
+     "effect": "OR 2.915 (1.562-5.440); confidence level of the interval not stated",
+     "p": ".001",
+     "adjusted": "Multivariable binary logistic regression, unmatched cohort. Variables shown in the model…",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days postoperatively; multivariable logistic regression in t…",
+     "by_arm": "Mannitol within 24 hours (yes vs no), unmatc…: B 1.410, SE 0.366, Wald 14.857, df 1, OR 4.094, CI (Lower) 1.999, CI (Upper) 8.383",
+     "effect": "OR 4.094 (1.999-8.383); confidence level of the interval not stated",
+     "p": ".000",
+     "adjusted": "Same model as the furosemide entry (Table 3): duration of surgery (per 15 min), furosemid…",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days postoperatively; by diuretic agent, unmatched cohort (F…",
+     "by_arm": "Furosemide - did not receive medication: 9% (30/337); Furosemide - received medication: 31% (34/108); Mannitol - did not receive medication: 6% (15/271); Mannitol - received medication: 28% (49/174); Furosemide + Mannitol - did not receive medi…: 9% (33/374)",
+     "effect": null,
+     "p": "P<0.001 printed for each of the four comparisons",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days postoperatively; by diuretic agent, 'matched cohort' as…",
+     "by_arm": "Furosemide - did not receive medication: 10% (21/208); Furosemide - received medication: 28% (21/74); Mannitol - did not receive medication: 8% (13/169); Mannitol - received medication: 26% (29/113); Furosemide + Mannitol - did not receive medi…: 10% (23/236)",
+     "effect": null,
+     "p": "P<0.001 (Furosemide); P<0.001 (Mannitol); P<0.001…",
+     "adjusted": "Propensity score matching, but in a matched cohort of 282 (141 per group) that conflicts…",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "12-24 hours postoperatively; propensity score-matched cohort",
+     "by_arm": "No diuretics, propensity score-matched (N =…: 4.76 mg/dL; With diuretics, propensity score-matched (N…: 5.51 mg/dL",
+     "effect": null,
+     "p": ".03",
+     "adjusted": "Propensity score matching (same 10 covariates as the DGF entry)",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "12-24 hours postoperatively; unmatched cohort",
+     "by_arm": "No diuretics, all patients (N = 234): 4.41 mg/dL; With diuretics, all patients (N = 211): 6.24 mg/dL",
+     "effect": null,
+     "p": "<.001",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "36-48 hours postoperatively; propensity score-matched cohort",
+     "by_arm": "No diuretics, propensity score-matched (N =…: 3.42 mg/dL; With diuretics, propensity score-matched (N…: 5.07 mg/dL",
+     "effect": null,
+     "p": "<.001",
+     "adjusted": "Propensity score matching (same 10 covariates as the DGF entry)",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "36-48 hours postoperatively; unmatched cohort",
+     "by_arm": "No diuretics, all patients (N = 234): 3.17 mg/dL; With diuretics, all patients (N = 211): 5.82 mg/dL",
+     "effect": null,
+     "p": "<.001",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "7 days postoperatively; propensity score-matched cohort",
+     "by_arm": "No diuretics, propensity score-matched (N =…: 2.2 mg/dL; With diuretics, propensity score-matched (N…: 3.1 mg/dL",
+     "effect": null,
+     "p": "printed as '0005' (bold, decimal point missing)",
+     "adjusted": "Propensity score matching (same 10 covariates as the DGF entry)",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "7 days postoperatively; unmatched cohort",
+     "by_arm": "No diuretics, all patients (N = 234): 2.08 mg/dL; With diuretics, all patients (N = 211): 3.97 mg/dL",
+     "effect": null,
+     "p": "<.001",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    }
+   ],
+   "n_outcomes_total": 20,
+   "key_finding": "Among 445 consecutive kidney recipients who had all received intraoperative mannitol and furosemide, DGF (dialysis within 7 days) occurred in 12 (5%) of 234 without vs 52 (25%) of 211 with furosemide and/or mannitol in the first 24 postoperative hours (P <.001), and in 7 (7%) vs 17 (16%) of 107 propensity score-matched pairs (P .031). Multivariable OR for DGF was 2.915 (1.562-5.440) for furosemide and 4.094 (1.999-8.383) for mannitol; the diuretic was given at physician discretion, so this is an association open t…",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Upward bias (overestimates the association between postoperative diuretics and DGF, i.e. favours the comparator, no diuretics): confounding by indication / reverse causa…",
+   "verification_note": "extracao de revisor unico; a verificacao independente foi tentada duas vezes e nao concluiu (interrupcao por limite de uso na primeira tentativa; bloqueio automatico do provedor do modelo na segunda). Dados usados com essa ressalva e testados em analise de sensibilidade quando aplicavel.",
+   "notes": "INTERNAL INCONSISTENCIES. (1) Size of the matched cohort: Methods ('107 nearest neighbor matching pairs'), abstract ('a matched cohort of 214 patients') and Tables 1-2 (N = 107 per group; DGF 7 (7%) vs 17 (16%), P .031) disagree with Figure 1 ('Propensity sco…",
+   "fluid_and_haemodynamic_data": {
+    "intraoperative_fluid_volume": "Values are no diuretics vs with diuretics. 'Crystalloid fluid, mL/min': 23.1 vs 23.0, P .845 (all patients); 20.1 vs 23.0, P .003 (matched). 'Colloid fluid, mL': 52 vs 66, P .458 (all); 57 vs 74, P .552 (matched). 'Received albumin 5%, n (%)': 40 (17%) vs 43…",
+    "fluid_balance": "'Fluidbalance postoperative 24 hours, mL': 2226 (no diuretics) vs 2987 (with diuretics), P <.001 (all patients); 2288 vs 2890, P .016 (matched). 'Volume inflow first 24 hours, mL': 12151 vs 6870, P <.001 (all); 11138 vs 7919, P <.001 (matched). Discussion: 'p…",
+    "map": "'Mean arterial pressure ahead of anastomosis, mm Hg': 91 (no diuretics) vs 88 (with diuretics), P .004 (all patients); 90 vs 89, P .616 (matched)",
+    "vasopressor_use": "Values are no diuretics vs with diuretics. 'Noradrenaline at anastomosis, µg/kg/min': 0.090 vs 0.091, P .871 (all); 0.093 vs 0.099, P .611 (matched). 'Maximum Noradrenaline, µg/kg/min': 0.195 vs 0.140, P .462 (all); 0.131 vs 0.129, P .908 (matched). 'No catec…"
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Intraoperative, all patients (standard operating procedure): mannitol 10 g ahead of reperfusion; furosemide 125 mg with the onset of reperfusion. Postoperative exposure under study: furosemide and/or mannitol within 24 hours after transplantation at the discr…",
+    "urine_output_response": "No dose-response or pre/post-dose urine output reported. 'Diuresis postoperative 24 hours, mL': 9810 (no diuretics) vs 3847 (with diuretics), P <.001 (all patients); 8656 vs 4957, P <.001 (matched)."
+   },
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "Only a general statement in the Discussion: 'Most patients received hemodialysis prior to surgery to optimize acid–base balance.' Timing, ultrafiltration volume and weight relative to dry weight not reported.",
+    "other": "'Rest diuresis per 24 hours, mL': 755 (no diuretics) vs 560 (with diuretics), P .011 (all patients); 743 vs 725, P .878 (matched). No other preoperative volume-status data."
+   }
+  },
+  {
+   "key": "Dawidson1992Intraoperative",
+   "rid": "R1441",
+   "label": "Dawidson 1992",
+   "country": null,
+   "design": "coorte prospectiva",
+   "text_basis": "abstract_only",
+   "n": 438,
+   "population": null,
+   "donor_type": "Cadaveric (deceased) donor in all patients as described ('438 cadaveric renal transplant recipients'); DBD / DCD / expanded-criteria split not report…",
+   "arms": [
+    {
+     "name": "High albumin dose",
+     "n": null,
+     "role": "intervention",
+     "details": "Albumin 1.2-1.6 g/kg bodyweight, administered intraoperatively. Concentration, volume in mL, rate and exact timing not reported in abstract."
+    },
+    {
+     "name": "Low albumin dose",
+     "n": null,
+     "role": "comparator",
+     "details": "Albumin 0-0.4 g/kg, administered intraoperatively (category includes 0 g/kg, i.e. no albumin). Concentration, volume in mL, rate and exact timing not reported in abstract."
+    },
+    {
+     "name": "Intermediate albumin dose intervals",
+     "n": null,
+     "role": "exposure level",
+     "details": "Albumin dose intervals between the low (0-0.4 g/kg) and the high (1.2-1.6 g/kg) categories; interval boundaries, number of intervals and results per interval not reported in abstract (described only as 'intermediate, generally describing a linear relationship')."
+    },
+    {
+     "name": "Mannitol, high vs low dose",
+     "n": null,
+     "role": "exposure level",
+     "details": "Mannitol analysed as high vs low dose in a weighted least-squares analysis of delayed function. Doses, timing and group sizes not reported in abstract."
+    },
+    {
+     "name": "Furosemide, high vs low dose",
+     "n": null,
+     "role": "exposure level",
+     "details": "Furosemide analysed as high vs low dose in a weighted least-squares analysis of delayed function. Doses, timing and group sizes not reported in abstract."
+    }
+   ],
+   "co_interventions": "Mannitol, furosemide and crystalloid solutions were analysed alongside albumin (as high vs low doses / volumes) in this study of intraoperative management; their timing is not stated explicitly in the abstract, and dose…",
+   "dgf_definition": "Delayed function, defined as the need for hemodialysis during the first posttransplant week",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "first posttransplant week",
+     "by_arm": "High albumin dose: 12%; Low albumin dose: 34%; Intermediate albumin dose intervals: not reported (described as 'intermediate')",
+     "effect": null,
+     "p": null,
+     "adjusted": "Unadjusted percentages by albumin dose group. Separately, a weighted least-squares analys…",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "first posttransplant week",
+     "by_arm": "Mannitol, high dose: not reported; Mannitol, low dose: not reported",
+     "effect": null,
+     "p": null,
+     "adjusted": "Not reported (weighted least-squares analysis; the abstract does not say whether albumin,…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "first posttransplant week",
+     "by_arm": "Furosemide, high dose: not reported; Furosemide, low dose: not reported",
+     "effect": null,
+     "p": null,
+     "adjusted": "Not reported (weighted least-squares analysis; the abstract does not say whether albumin,…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "first posttransplant week",
+     "by_arm": "Crystalloid solutions, high volume: not reported; Crystalloid solutions, low volume: not reported",
+     "effect": null,
+     "p": null,
+     "adjusted": "Not reported (weighted least-squares analysis; the abstract does not say whether albumin,…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "primary non-function",
+     "timepoint": "not reported (termed 'never-functioning kidney')",
+     "by_arm": "High albumin dose: 1%; Low albumin dose: 9%; Intermediate albumin dose intervals: not reported (described as 'intermediate')",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "mortality",
+     "timepoint": "3 months",
+     "by_arm": "High albumin dose: 2% (printed as 'dropped from 6% to 2%' with increasing albumin dose); Low albumin dose: 6% (printed as 'dropped from 6% to 2%' with increasing albumin dose); Intermediate albumin dose intervals: not reported (described as 'intermediate')",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "graft survival",
+     "timepoint": "1 year",
+     "by_arm": "High albumin dose: 78% (printed as 'improved from 59 to 78%' with increasing albumin dose); Low albumin dose: 59% (printed as 'improved from 59 to 78%' with increasing albumin dose); Intermediate albumin dose intervals: not reported (described as 'intermediate')",
+     "effect": null,
+     "p": "P less than 0.002",
+     "adjusted": "Not reported in abstract.",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "1 week",
+     "by_arm": "High albumin dose: 3.4 mg/dl; Low albumin dose: 5.8 mg/dl; Intermediate albumin dose intervals: not reported (described as 'intermediate')",
+     "effect": null,
+     "p": "P less than 0.0001",
+     "adjusted": "Not reported in abstract (group values compared; no adjustment described).",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "1 and 7 days",
+     "by_arm": "High albumin dose: 33 ml/min at 1 day; 47 ml/min at 7 days (probable reading of an ambiguously worded senten…; Low albumin dose: 21 ml/min at 1 day; 28 ml/min at 7 days (probable reading of an ambiguously worded senten…; Intermediate albumin dose intervals: not reported (described as 'intermediate')",
+     "effect": null,
+     "p": "P less than 0.01",
+     "adjusted": "Not reported in abstract (group means compared; no adjustment described).",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "onset of urine output within 30 min (reference time point not stated…",
+     "by_arm": "High albumin dose: 75% of patients with urine output within 30 min; Low albumin dose: 39% with urine output within 30 min; Intermediate albumin dose intervals: not reported (described as 'intermediate')",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "urine volume per 24 hr (which 24-hour period is not stated in abstrac…",
+     "by_arm": "High albumin dose: 7.3 L/24 hr; Low albumin dose: 3.7 L/24 hr; Intermediate albumin dose intervals: not reported (described as 'intermediate')",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted",
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 11,
+   "key_finding": "In 438 cadaveric kidney recipients, high-dose intraoperative albumin (1.2-1.6 g/kg) compared with low dose (0-0.4 g/kg) was associated with DGF in 12% vs 34%, never-functioning kidney in 1% vs 9%, and 1-year graft survival of 78% vs 59% (P less than 0.002). In a weighted least-squares analysis of delayed function with high vs low doses of albumin, mannitol, furosemide and crystalloid volume, only the albumin effect was significant.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable from the abstract. A bias in favour of high-dose albumin is plausible if higher doses were used in later years, when DGF incidence was lower (46% in 1982 v…",
+   "notes": "1) ABSTRACT ONLY, and truncated at 400 words; nothing here should be read as a description of the full paper. 2) Design: the abstract does not state whether data were collected retrospectively or prospectively; 'retrospective cohort' follows the eligibility-s…",
+   "fluid_and_haemodynamic_data": {
+    "intraoperative_fluid_volume": "Albumin: low dose 0-0.4 g/kg vs high dose 1.2-1.6 g/kg bodyweight (volumes in mL and concentration not reported). Crystalloid solutions: analysed as high vs low volumes; values not reported in abstract."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Mannitol and furosemide were analysed as 'high vs. low doses' within the study of intraoperative management; actual doses and timing are not reported in the abstract."
+   }
+  },
+  {
+   "key": "Ghozloujeh2024Diuretic",
+   "rid": "R0206",
+   "label": "Ghozloujeh 2024",
+   "country": "USA (Loma Linda, California)",
+   "design": "coorte retrospectiva",
+   "text_basis": "fulltext",
+   "n": 330,
+   "population": "adult",
+   "donor_type": "Deceased 141 (83.4%) in the furosemide group vs 76 (47.2%) in the no-furosemide group; Living 28 (16.6%) vs 85 (52.8%); P < .001 (Table 1). Whole coh…",
+   "arms": [
+    {
+     "name": "Furosemide (postoperative)",
+     "n": 169,
+     "role": "intervention",
+     "details": "Furosemide given postoperatively ('patients who received furosemide postoperative'). Dose, route, bolus vs infusion, time of first dose, duration and indication are NOT reported. The Discussion describes this group as 'patients who were given furosemide during and after transplantation' and frames the use as treatment…"
+    },
+    {
+     "name": "No furosemide",
+     "n": 161,
+     "role": "comparator",
+     "details": "No postoperative furosemide. Results text: '161 (48.7%) patients did not receive any diuretic postoperatively'; abstract: 'did not receive continued dose of diuretic postoperatively'. No placebo; management otherwise not described."
+    }
+   ],
+   "co_interventions": "Table 1 row 'Intra-op Furosemide': 100 (80-200) in this group (unit, summary statistic and number of patients who received it not stated). Mannitol, albumin, dopamine/vasopressors, fluid regimen and CVP targets: not rep…",
+   "dgf_definition": "The primary outcome assessed in this study was the incidence rate of DGF, specifically defined as the need for dialysis during the first post-kidney transplant week.",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "first post-kidney transplant week",
+     "by_arm": "Furosemide (n = 169): 75 (44.4%); No furosemide (n = 161): 7 (4.3%)",
+     "effect": null,
+     "p": "< .001",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "primary non-function",
+     "timepoint": "not stated",
+     "by_arm": "Furosemide (n = 169): not reported (listed as a secondary outcome in Methods; no result anywhere in the paper); No furosemide (n = 161): not reported (listed as a secondary outcome in Methods; no result anywhere in the paper)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": null
+    },
+    {
+     "outcome": "other (reason for dialysis: 'Hyperkalemia + Fluid Overload' and 'Other')",
+     "timepoint": "recorded reason for post-transplant dialysis (Table 1 block 'Reason f…",
+     "by_arm": "Furosemide (n = 169) - Hyperkalemia + Fluid…: 7 (4.1%); No furosemide (n = 161) - Hyperkalemia + Flu…: 0 (0%); Furosemide (n = 169) - Other: 16 (9.5%); No furosemide (n = 161) - Other: 0 (0%)",
+     "effect": null,
+     "p": "< .001 (single P value printed for the whole 'Rea…",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "hyperkalaemia",
+     "timepoint": "recorded as the reason for post-transplant dialysis (Table 1 block 'R…",
+     "by_arm": "Furosemide (n = 169): 40 (23.7%); No furosemide (n = 161): 6 (3.7%)",
+     "effect": null,
+     "p": "< .001 (single P value printed for the whole 'Rea…",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "fluid overload",
+     "timepoint": "recorded as the reason for post-transplant dialysis (Table 1 block 'R…",
+     "by_arm": "Furosemide (n = 169): 11 (6.5%); No furosemide (n = 161): 1 (0.6%)",
+     "effect": null,
+     "p": "< .001 (single P value printed for the whole 'Rea…",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "day 30 and day 90 post-transplant",
+     "by_arm": "Furosemide (n = 169): not reported (listed as a secondary outcome in Methods; no result anywhere in the paper); No furosemide (n = 161): not reported (listed as a secondary outcome in Methods; no result anywhere in the paper)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": null
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "day 30 post-transplant (whole cohort)",
+     "by_arm": "Furosemide (n = 169): 56.56 ± 24.5 mL/min/1.73 m2 (mean ± SD); No furosemide (n = 161): 71.77 ± 24.6 mL/min/1.73 m2 (mean ± SD)",
+     "effect": "Pearson correlation of postoperative furosemide with eGFR day 30: R= -298 (as printed, decimal point missing), P < .001",
+     "p": "< .001",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "day 90 post-transplant (whole cohort)",
+     "by_arm": "Furosemide (n = 169): 66.32 ± 27.0 mL/min/1.73 m2 (mean ± SD); No furosemide (n = 161): 78.44 ± 24.9 mL/min/1.73 m2 (mean ± SD)",
+     "effect": "Pearson correlation of postoperative furosemide with eGFR day 90: R= -226 (as printed, decimal point missing), P < .001",
+     "p": "< .001",
+     "adjusted": "unadjusted",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "day 30 post-transplant - subgroup WITHOUT DGF (n = 248)",
+     "by_arm": "Furosemide, non-DGF (N = 94): 67.61 ± 23.1 mL/min/1.73 m2 (mean ± SD); No furosemide, non-DGF (N = 154): 73.75 ± 22.3 mL/min/1.73 m2 (mean ± SD)",
+     "effect": null,
+     "p": ".04 (Table 4); the Results text gives P = .017 fo…",
+     "adjusted": "unadjusted (subgroup defined by the outcome DGF)",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "day 90 post-transplant - subgroup WITHOUT DGF (n = 248)",
+     "by_arm": "Furosemide, non-DGF (N = 94): 72.84 ± 21.8 mL/min/1.73 m2 (mean ± SD); No furosemide, non-DGF (N = 154): 68.95 ± 23.3 mL/min/1.73 m2 (mean ± SD)",
+     "effect": null,
+     "p": ".188",
+     "adjusted": "unadjusted (subgroup defined by the outcome DGF)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "day 30 post-transplant - subgroup WITH DGF (n = 82)",
+     "by_arm": "Furosemide, DGF (N = 75): 44 ± 22.4 mL/min/1.73 m2 (mean ± SD); No furosemide, DGF (N = 7): 40.1 ± 24.1 mL/min/1.73 m2 (mean ± SD)",
+     "effect": null,
+     "p": ".7",
+     "adjusted": "unadjusted (subgroup defined by the outcome DGF)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "eGFR",
+     "timepoint": "day 90 post-transplant - subgroup WITH DGF (n = 82)",
+     "by_arm": "Furosemide, DGF (N = 75): 51.3 ± 21 mL/min/1.73 m2 (mean ± SD); No furosemide, DGF (N = 7): 52.4 ± 23 mL/min/1.73 m2 (mean ± SD)",
+     "effect": null,
+     "p": ".89",
+     "adjusted": "unadjusted (subgroup defined by the outcome DGF)",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 18,
+   "key_finding": "In this unadjusted single-centre chart review (n = 330), DGF (dialysis in the first post-transplant week) occurred in 75 (44.4%) of 169 recipients given postoperative furosemide vs 7 (4.3%) of 161 not given it (P < .001), and eGFR was lower with furosemide at day 30 (56.56 ± 24.5 vs 71.77 ± 24.6 mL/min/1.73 m2, P < .001) and day 90 (66.32 ± 27.0 vs 78.44 ± 24.9, P < .001). The furosemide group had far more deceased-donor kidneys (83.4% vs 47.2%), longer cold ischaemia (923.30 ± 412.6 vs 595.52 ± 443.9 min) and mor…",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Favours comparator (no furosemide): uncontrolled confounding (more deceased-donor kidneys, longer cold ischaemia, older recipients, and oliguria as the trigger for givin…",
+   "notes": "1) Comparator described inconsistently: abstract '161(48.7%) patients did not receive continued dose of diuretic postoperatively' vs Results 'did not receive any diuretic postoperatively'; Discussion speaks of 'patients who were given furosemide during and af…",
+   "fluid_and_haemodynamic_data": {
+    "other_monitoring": "Graft resistance index (high vs normal + low, cut-off ≤75%) reported in Tables 1-3; method and timing of measurement not described."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide, postoperative: dose, route, frequency, time of first dose and duration NOT reported (the Conclusions mention 'especially in high doses' without giving any dose). Intra-operative furosemide (Table 1 row 'Intra-op Furosemide'): 100 (80-200) in the f…",
+    "urine_output_response": "Urine volumes and diuretic response not reported. Only 'Oliguric after surgery': Yes 55 (32.54%) in the furosemide group vs 4 (0.02%) in the no-furosemide group, P < .001 (Table 1; oliguria not defined)."
+   }
+  },
+  {
+   "key": "Kreis1977Biologic",
+   "rid": "C004",
+   "label": "Kreis H 1977",
+   "country": null,
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": 225,
+   "population": null,
+   "donor_type": "Cadaver (deceased-donor) kidneys only ('225 cadaver kidney transplantations'), all preserved in Collins' solution; DBD/DCD/expanded-criteria status a…",
+   "arms": [
+    {
+     "name": "Furosemide, TIT group 1 (<=12 h)",
+     "n": 14,
+     "role": "intervention",
+     "details": "Furosemide 500 mg IV to the recipient, 10 min before opening the kidney (secondary: 'Recipient: 10 min before opening the kidney'; 'Furosemide 500 mg IV given to 14/82 in group I'). No information on repeat doses or on criteria for giving it."
+    },
+    {
+     "name": "No furosemide, TIT group 1 (<=12 h)",
+     "n": null,
+     "role": "comparator",
+     "details": "No loop diuretic ('those with no LD'): the group 1 recipients (group total 82) who did not receive furosemide; their number is not printed separately. Any alternative diuretic or fluid regimen not reported."
+    },
+    {
+     "name": "Furosemide, TIT group 2 (12-30 h)",
+     "n": 117,
+     "role": "intervention",
+     "details": "Furosemide 500 mg IV to the recipient, 10 min before opening the kidney (secondary: 'Recipient: 10 min before opening the kidney'; 'Furosemide 500 mg IV given to ... 117/143 in group 2'). No information on repeat doses or on criteria for giving it."
+    },
+    {
+     "name": "No furosemide, TIT group 2 (12-30 h)",
+     "n": null,
+     "role": "comparator",
+     "details": "No loop diuretic ('those with no LD'): the group 2 recipients (group total 143) who did not receive furosemide; their number is not printed separately. Any alternative diuretic or fluid regimen not reported."
+    },
+    {
+     "name": "TIT group 1 (<=12 h), all recipients",
+     "n": 82,
+     "role": "exposure level",
+     "details": "Total ischaemic time <=12 h ('TIT less than or equal to 12 hr', abstract; 'TIT 0-12 hours', secondary); furosemide given to 14/82. n from the secondary source only (the abstract gives no group sizes). Used for the abstract's ischaemia-time comparisons, which are NOT diuretic comparisons."
+    }
+   ],
+   "co_interventions": "All kidneys preserved in Collins' solution. Mannitol, albumin, dopamine, intraoperative fluid type/volume and CVP target not reported.",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "not reported",
+     "by_arm": "Furosemide, TIT group 1 (<=12 h): 21.4%; No furosemide, TIT group 1 (<=12 h): 52.9%; Furosemide, TIT group 2 (12-30 h): 19.6%; No furosemide, TIT group 2 (12-30 h): 57.7%",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted (crude percentages presented separately within the two TIT strata; no other ad…",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "graft survival",
+     "timepoint": "6 months, 1 year and 2 years",
+     "by_arm": "TIT group 1 (<=12 h), all recipients: not reported numerically; TIT group 2 (12-30 h), all recipients: not reported numerically (described as better)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "up to 2 years",
+     "by_arm": "TIT group 1 (<=12 h), all recipients: not reported numerically; TIT group 2 (12-30 h), all recipients: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (graft outcomes at the end of the first month by furosemide exposure; specific outcomes not named)",
+     "timepoint": "at the end of the first month (verbatim: 'At the end of the first mon…",
+     "by_arm": "Furosemide (TIT stratum not specified in the…: not reported numerically; No furosemide (TIT stratum not specified in…: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference (as worded by Sandal 2018: 'At the end of the first month, no further influence on graft outcomes was noted'; the graft outcomes are not named and no values, statistical test or p-value are printed, so a tested between-group comparison is not shown)"
+    },
+    {
+     "outcome": "other (immediate graft function, percentage)",
+     "timepoint": "not reported",
+     "by_arm": "TIT group 1 (<=12 h), all recipients: not reported numerically; TIT group 2 (12-30 h), all recipients: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (incidence of abnormal blood pressure)",
+     "timepoint": "not reported",
+     "by_arm": "TIT group 1 (<=12 h), all recipients: not reported numerically; TIT group 2 (12-30 h), all recipients: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (pathologic changes on routine graft biopsies)",
+     "timepoint": "6 months and 2 years",
+     "by_arm": "TIT group 1 (<=12 h), all recipients: not reported numerically; TIT group 2 (12-30 h), all recipients: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (arteriographic features)",
+     "timepoint": "2 years",
+     "by_arm": "TIT group 1 (<=12 h), all recipients: not reported numerically; TIT group 2 (12-30 h), all recipients: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 8,
+   "key_finding": "In 225 Collins'-preserved cadaver kidney transplantations, the abstract reports no difference between TIT <=12 h and 12-30 h in immediate function, serum creatinine, blood pressure, biopsy or arteriographic findings, and better graft survival at 6 months, 1 and 2 years with TIT 12-30 h. Per Sandal 2018 (secondary), DGF was 21.4% with vs 52.9% without furosemide 500 mg IV (given 10 min before opening the kidney) in TIT group 1 (furosemide 14/82) and 19.6% vs 57.7% in TIT group 2 (furosemide 117/143), with no statis…",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable overall. Calendar-period or practice confounding (furosemide use differed markedly between TIT groups) and a diuresis-based DGF definition, if present, wou…",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "SOURCES. No full text. From the ABSTRACT: n = 225 cadaver kidney transplantations, Collins' solution preservation, TIT grouping, all TIT-group outcomes (immediate function, serum creatinine, abnormal blood pressure, routine biopsies at 6 months and 2 years, a…",
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide 500 mg IV to the recipient, 10 min before opening the kidney; given to 14/82 in group 1 (TIT <=12 h) and 117/143 in group 2 (TIT 12-30 h) (secondary: Sandal 2018 Table 2, 'Recipient: 10 min before opening the kidney'; 'Furosemide 500 mg IV given to…"
+   }
+  },
+  {
+   "key": "DeRosa2026Acute",
+   "rid": "R0006",
+   "label": "DeRosa 2026",
+   "country": null,
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_only",
+   "n": 200,
+   "population": "adult",
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "Acute-duration group (<48 h of furosemide)",
+     "n": 64,
+     "role": "comparator",
+     "details": "Furosemide for less than 48 h post-operatively ('<48 h of furosemide'). The project aim refers to 'postoperative intravenous furosemide'. Dose (mg or mg/kg), frequency, bolus versus infusion, start time, stopping criteria and indication: not reported in abstract. Role assigned by the extractor (shorter diuretic exposu…"
+    },
+    {
+     "name": "Prolonged-duration group (>48 h of furosemide)",
+     "n": 136,
+     "role": "intervention",
+     "details": "Furosemide for greater than 48 h post-operatively ('>48 h of furosemide'). The project aim refers to 'postoperative intravenous furosemide'. Dose (mg or mg/kg), frequency, bolus versus infusion, total duration, stopping criteria and indication for continuing beyond 48 h: not reported in abstract. Role assigned by the…"
+    }
+   ],
+   "co_interventions": null,
+   "dgf_definition": "'delayed graft function measured by the occurrence of post-transplant dialysis during their hospital stay up to post-operative day 7' (study's primary outcome). The abst…",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "during hospital stay up to post-operative day 7",
+     "by_arm": "Acute-duration group (<48 h of furosemide),…: 4 patients (6.3%) - printed as 'Four patients (6.3%)'; group n = 64; Prolonged-duration group (>48 h of furosemid…: 53 patients (39.0%); group n = 136",
+     "effect": null,
+     "p": "P < .001",
+     "adjusted": "unadjusted (crude proportions with a P value; the abstract describes no adjustment and do…",
+     "direction": "favours_comparator"
+    }
+   ],
+   "n_outcomes_total": 1,
+   "key_finding": "In a single-centre retrospective chart review of 200 adult kidney transplant recipients, DGF (dialysis in hospital up to post-operative day 7) occurred in 4 patients (6.3%) of the 64 given furosemide for <48 h versus 53 patients (39.0%) of the 136 given furosemide for >48 h (P < .001). The comparison is unadjusted in the abstract and no effect estimate is given.",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Favours comparator (acute-duration group), away from the null: patients with oliguria or poor early graft function are more likely both to be kept on furosemide beyond 4…",
+   "notes": "ABSTRACT ONLY: no full text was available, so every field comes from the abstract; nothing was taken from outside knowledge. (1) Arm roles ('intervention' = prolonged >48 h, 'comparator' = acute <48 h) were assigned by the extractor so that a direction could…",
+   "diuretic_data": {
+    "drug_dose_timing": "Post-operative intravenous furosemide (route as stated in the project aim). Groups defined by duration of use: less than 48 h ('acute-duration', n = 64) versus greater than 48 h ('prolonged-duration', n = 136). Dose, frequency, bolus versus infusion, time of…"
+   }
+  },
+  {
+   "key": "Bewick1975Shortterm",
+   "rid": "R1550",
+   "label": "Bewick 1975",
+   "country": "not reported",
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": 200,
+   "population": "not reported",
+   "donor_type": "Deceased (cadaver) donors only: '200 consecutive human cadaver kidneys' (abstract), i.e. 100% deceased. DBD/DCD split, donor age and expanded-criteri…",
+   "arms": [
+    {
+     "name": "Fluid load + loop diuretic (frusemide) drive",
+     "n": null,
+     "role": "intervention",
+     "details": "Recipients 'who received a fluid load and LD' (secondary: Sandal 2018 Table 2). Frusemide regimen (secondary: Sandal 2018 Table 2, tabulated as 'Recipient: intra-operative and then post-KT'): [trecho citado omitido]. Abstract: 'postoperative fluid load/frusemide drive to the recipient'. Stated purpose (abstract): [tre…"
+    },
+    {
+     "name": "No loop diuretic",
+     "n": null,
+     "role": "comparator",
+     "details": "Recipients 'who did not receive LD' in the same preservation group (donor heparin + crystalloid flush) (secondary: Sandal 2018 Table 2; membership of the same group is read from the sentence's scope 'In the group where...', not stated separately for the comparator). Not reported: whether they received a fluid load, an…"
+    }
+   ],
+   "co_interventions": "Both arms (as reported): donor pre-treatment with heparin and flushing of the kidneys with a crystalloid solution (secondary: 'the donor received heparin and the kidneys were flushed with a crystalloid solution'; the fl…",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "other (immediate graft function - converse of DGF; not defined)",
+     "timepoint": "immediate post-transplant (not further defined)",
+     "by_arm": "Fluid load + LD (donor heparin + crystalloid…: 39% had immediate function; No LD (same preservation group): none",
+     "effect": null,
+     "p": null,
+     "adjusted": "no adjustment reported (crude percentages within one preservation group; neither the abst…",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "other (12-week graft function)",
+     "timepoint": "12 weeks",
+     "by_arm": "Fluid load + LD drive ('In some cohorts, pro…: not reported numerically ('good immediate and 12-week graft function'); this is Sandal 20…; No LD: not reported",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (overall 'results' by preservation/recipient-treatment combination; measure not specified)",
+     "timepoint": "not reported",
+     "by_arm": "Intra-arterial crystalloid or colloid flush…: 'gave the best results' (no numbers in abstract); Other preservation techniques / recipient tr…: not reported",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "favours_intervention"
+    }
+   ],
+   "n_outcomes_total": 3,
+   "key_finding": "In 200 consecutive cadaver kidneys preserved with 6 techniques, the abstract reports (without numbers) that, with warm time <60 min and cold time <12 hours, intra-arterial crystalloid/colloid flushing plus donor pre-treatment plus postoperative fluid load/frusemide drive 'gave the best results'. Per Sandal 2018 Table 2, in the donor-heparin + crystalloid-flush group, 39% of recipients given a fluid load and LD had immediate function, compared with none of those not given LD (group sizes and statistics not reported…",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Unpredictable from the available texts; plausibly favours the intervention (e.g. if 'immediate function' was judged from urine output, which frusemide raises directly, o…",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "1) No full text (source null); text_basis = abstract + Sandal 2018 Table 2 row. Taken from the secondary source (Sandal 2018 Table 2): design ('Retrospective analysis'); n note ('200 (only total printed; n per group not printed in the table)'); recipient timi…",
+   "fluid_and_haemodynamic_data": {
+    "postoperative_fluid_protocol": "'postoperative fluid load/frusemide drive to the recipient' (abstract); recipients 'who received a fluid load and LD' (secondary: Sandal 2018 Table 2). Fluid type, volume, rate, duration and any balance target: not reported. Sandal 2018 lists 'IV fluids' as a…",
+    "other_monitoring": "Urine output target 'to maintain the urine output at 200 ml/hour (200)' (secondary: Sandal 2018 Table 2), used to titrate frusemide; no other monitoring reported."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide (frusemide): [trecho citado omitido] (secondary: Sandal 2018 Table 2; timing tabulated as 'Recipient: intra-operative and then post-KT'). Abstract: 'postoperative fluid load/frusemide drive to the recipient'. Not reported: duration, maximum dose, m…",
+    "urine_output_response": "Target: 'This was done to maintain the urine output at 200 ml/hour (200)' (secondary). Achieved urine output or diuretic response not reported. The outcome is reported only as immediate function (39% with fluid load + LD vs none without LD)."
+   },
+   "preoperative_volume_data": {
+    "other": "No recipient pre-operative volume data. Donor pre-treatment is reported (abstract: 'pre-treatment of the donor'; secondary: 'the donor received heparin')."
+   }
+  },
+  {
+   "key": "Levine2024Prospective",
+   "rid": "R0240",
+   "label": "Levine 2024",
+   "country": "Canada (London Health Sciences Centre,…",
+   "design": "coorte prospectiva",
+   "text_basis": "fulltext",
+   "n": 162,
+   "population": "adult",
+   "donor_type": "100% deceased donors (living donors excluded). NDD, no. (%): control 31 (54), furosemide 30 (63), mannitol 41 (72); DCD: control 26 (46), furosemide…",
+   "arms": [
+    {
+     "name": "Control (no diuretic)",
+     "n": 57,
+     "role": "comparator",
+     "details": "No intraoperative diuretic. Second study phase: 'From March 2019 to March 2020, both surgeons omitted intraoperative diuretic usage in patients (the control group).'"
+    },
+    {
+     "name": "Furosemide",
+     "n": 48,
+     "role": "intervention",
+     "details": "Furosemide 80 mg IV 'given within 30 minutes before vascular unclamping' (one dose stated; the text does not say 'single dose' and describes no repeat dosing). Given by Surgeon 1 in phase 1 (March 2018-March 2019) and by Surgeon 2 in phase 3 (March 2020-August 2020) (Figure 1)."
+    },
+    {
+     "name": "Mannitol",
+     "n": 57,
+     "role": "intervention",
+     "details": "Mannitol 0.5 g/kg IV 'given within 30 minutes before vascular unclamping' (one dose stated; the text does not say 'single dose' and describes no repeat dosing). Given by Surgeon 2 in phase 1 (March 2018-March 2019) and by Surgeon 1 in phase 3 (March 2020-August 2020) (Figure 1). Mannitol concentration, infusion volume…"
+    },
+    {
+     "name": "Any diuretic (furosemide and mannitol arms pooled; sensitivity analysis, Table 4)",
+     "n": 105,
+     "role": "intervention",
+     "details": "Pooled group: 'Defined as the use of either furosemide or mannitol intraoperatively' (furosemide 80 mg IV or mannitol 0.5 g/kg IV within 30 minutes before vascular unclamping)."
+    }
+   ],
+   "co_interventions": "Institutional kidney transplant care pathway for all patients: intraoperative systolic blood pressure maintained at 110 mm Hg or greater before unclamping of the anastomosis using crystalloid solution or vasopressors; p…",
+   "dgf_definition": "The primary outcome was the incidence of DGF, defined as requiring dialysis within 7 days of transplantation.",
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days of transplantation",
+     "by_arm": "Control (no diuretic), n = 57: 24 (42); Furosemide, n = 48: 14 (29); Mannitol, n = 57: 13 (23)",
+     "effect": "Cramér V 0.19 (no RR/OR reported for the 3-group comparison; no pairwise furosemide-v-control or mannitol-v-control effect estima…",
+     "p": "0.05",
+     "adjusted": "unadjusted (χ2 analysis across the 3 groups). Verifier arithmetic, not printed in the pap…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days of transplantation (sensitivity analysis: any diuretic…",
+     "by_arm": "Control (no diuretic), n = 57: 24 (44); Any diuretic (furosemide or mannitol), n = 1…: 27 (26)",
+     "effect": "OR 2.10 (95% CI 1.06–4.16) for any diuretic use, 'where the OR refers to freedom from DGF'",
+     "p": "0.03",
+     "adjusted": "Not stated for this estimate. Methods describe a logistic regression 'controlling for don…",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days of transplantation; subgroup: NDD donor kidneys",
+     "by_arm": "Control (NDD): 7 (23); Furosemide (NDD): 5 (17); Mannitol (NDD): 5 (12)",
+     "effect": null,
+     "p": "0.46",
+     "adjusted": "stratified by donor type (NDD); otherwise unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days of transplantation; subgroup: DCD donor kidneys",
+     "by_arm": "Control (DCD): 17 (68); Furosemide (DCD): 9 (50); Mannitol (DCD): 8 (50)",
+     "effect": null,
+     "p": "0.39",
+     "adjusted": "stratified by donor type (DCD); otherwise unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days of transplantation; any diuretic v. none within each do…",
+     "by_arm": "Control (no diuretic), NDD grafts: 23% (matches Table 3 control NDD 7 (23)); Any diuretic (furosemide or mannitol), NDD g…: 14% (text only; verifier sum of Table 3 rows 5 + 5 = 10 events among 30 + 41 = 71 NDD rec…; Control (no diuretic), DCD grafts: 68% (matches Table 3 control DCD 17 (68)); Any diuretic (furosemide or mannitol), DCD g…: 50% (text only; verifier sum of Table 3 rows 9 + 8 = 17 events among 18 + 16 = 34 DCD rec…",
+     "effect": null,
+     "p": "not reported (stated only as 'no significant diff…",
+     "adjusted": "stratified by donor type; otherwise unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "DGF",
+     "timepoint": "within 7 days of transplantation; whole cohort and by donor type (des…",
+     "by_arm": "Entire cohort: 31%; Recipients of DCD grafts (all arms): 58%; Recipients of NDD grafts (all arms): 17%",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (rejection as an underlying cause of DGF, expressed as a proportion of those with DGF in each group)",
+     "timepoint": "first week after transplant",
+     "by_arm": "Control (no diuretic): 5/24; Furosemide: 1/14; Mannitol: 2/13",
+     "effect": null,
+     "p": "0.63",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (rejection as an underlying cause of DGF; any diuretic v. none)",
+     "timepoint": "first week after transplant",
+     "by_arm": "Control (no diuretic), n = 57: 5 (21); Any diuretic (furosemide or mannitol), n = 1…: 3 (14)",
+     "effect": null,
+     "p": "0.7",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "primary non-function",
+     "timepoint": "allograft nephrectomy on postoperative day 1 and day 2",
+     "by_arm": "Study arm not explicitly stated (the sentenc…: 2 patients (allograft nephrectomy for arterial thrombosis), 'deemed primary nonfunction b…",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "hyperkalaemia (as the indication for haemodialysis, expressed as a proportion of those with DGF in each group)",
+     "timepoint": "first week after transplant",
+     "by_arm": "Control (no diuretic): Hyperkalemia 12/24; Both hyperkalemia and volume 4/24; Furosemide: Hyperkalemia 9/14; Both hyperkalemia and volume 1/14; Mannitol: Hyperkalemia 5/13; Both hyperkalemia and volume 1/13",
+     "effect": null,
+     "p": "0.78 (single p value printed for the HD-indicatio…",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "hyperkalaemia (as the indication for haemodialysis; any diuretic v. none)",
+     "timepoint": "first week after transplant",
+     "by_arm": "Control (no diuretic), n = 57: Hyperkalemia 12 (52); Both hyperkalemia and volume 4 (17); Any diuretic (furosemide or mannitol), n = 1…: Hyperkalemia 14 (61); Both hyperkalemia and volume 2 (9)",
+     "effect": null,
+     "p": "0.66 (single p value printed for the HD-indicatio…",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "fluid overload (printed as 'Volume' indication for haemodialysis, expressed as a proportion of those with DGF…",
+     "timepoint": "first week after transplant",
+     "by_arm": "Control (no diuretic): Volume 7/24; Both hyperkalemia and volume 4/24; Furosemide: Volume 3/14; Both hyperkalemia and volume 1/14; Mannitol: Volume 4/13; Both hyperkalemia and volume 1/13",
+     "effect": null,
+     "p": "0.78 (single p value printed for the HD-indicatio…",
+     "adjusted": "unadjusted",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 17,
+   "key_finding": "DGF (dialysis within 7 days) occurred in 24 (42%) control v. 14 (29%) furosemide v. 13 (23%) mannitol recipients (3-group χ2 p = 0.05); pooling both diuretic arms gave 27 (26%) v. 24 (44%), OR for freedom from DGF 2.10 (95% CI 1.06–4.16), p = 0.03, apparently unadjusted. No significant difference within NDD (p = 0.46) or DCD (p = 0.39) strata, in 1-month creatinine (p = 0.81) or in dialysis indications.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Probably favours intervention (overestimates the benefit of diuretics): the no-diuretic arm had more DCD kidneys and less machine perfusion. Partly offsetting: 2 primary…",
+   "notes": "DESIGN: authors call it a 'cohort study' and a 'prospective observational study'; in practice it is a non-randomised controlled study in which the regimen was fixed by surgeon and calendar phase (diuretic phase, then a no-diuretic year, then a diuretic phase…",
+   "fluid_and_haemodynamic_data": {
+    "cvp": "No CVP values or numeric target reported. Postoperative crystalloid was 'titrated to central venous pressure during the first 24 hours'.",
+    "map": "MAP not reported. Protocol target for all patients: 'systolic blood pressure was maintained at 110 mm Hg or greater before unclamping of the anastomosis using crystalloid solution or vasopressors.' Achieved pressures not reported (authors: 'lack of data on ..…",
+    "vasopressor_use": "Permitted to maintain SBP at 110 mm Hg or greater before unclamping; agent, dose and proportion of patients not reported.",
+    "postoperative_fluid_protocol": "Crystalloid solution titrated to central venous pressure during the first 24 hours with concomitant replacement of urine output during the first 48 hours; after 48 hours adjusted on clinical assessment of volume status, oral intake and urine output by the nep…",
+    "other_monitoring": "Routine postoperative Doppler ultrasonography on day 1 (allograft perfusion and resistive indices), subsequent ultrasonography for cause; Foley catheters left in place for 4–5 days after surgery."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide 80 mg IV (n = 48) or mannitol 0.5 g/kg IV (n = 57), intraoperative, 'given within 30 minutes before vascular unclamping' (number of doses not stated; no repeat dosing described); control (n = 57) received no intraoperative diuretic. Postoperative d…"
+   },
+   "preoperative_volume_data": {
+    "other": "Preoperative potassium, mmol/L, mean ± SD: control 4.5 ± 0.6, furosemide 4.5 ± 0.7, mannitol 4.4 ± 0.6 (p = 0.32). No preoperative volume-status data."
+   }
+  },
+  {
+   "key": "Taylor2016Intraoperative",
+   "rid": "R0679",
+   "label": "Taylor 2016",
+   "country": "not reported",
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": 156,
+   "population": "paediatric",
+   "donor_type": "38% from living donors (number not given); deceased donor grafts also present (analysed as a subgroup), proportion not stated; DCD/DBD/expanded-crite…",
+   "arms": [
+    {
+     "name": "Intraoperative loop diuretic (LD)",
+     "n": 126,
+     "role": "exposure level",
+     "details": "Secondary (Sandal 2018 Table 2): 'Some recipients received LD (126/153)'; 'Recipient: intraoperatively'; no drug name or dose printed. Abstract: 'Furosemide was used in 82% of cases' (dose, timing, route and indication not reported)."
+    },
+    {
+     "name": "No loop diuretic",
+     "n": null,
+     "role": "comparator",
+     "details": "Recipients in Sandal 2018's denominator of 153 who did not receive LD (number not printed); no further description."
+    },
+    {
+     "name": "Intraoperative dopamine",
+     "n": null,
+     "role": "exposure level",
+     "details": "Abstract: 'Pharmacological support to increase renal perfusion included mannitol in 95%, and dopamine in 83%'; 'Intraoperative use of dopamine'. Dose, timing and haemodynamic target not reported. This is the exposure of the authors' comparative analyses; dopamine is a vasoactive co-intervention, not one of the review'…"
+    },
+    {
+     "name": "No intraoperative dopamine",
+     "n": null,
+     "role": "comparator",
+     "details": "Recipients who did not receive intraoperative dopamine; number not reported."
+    }
+   ],
+   "co_interventions": "Whole-cohort figures, distribution by arm not reported: mannitol in 95%, dopamine in 83%; inotropic therapy continued into the postoperative period in 34%. No fluid type, fluid volume or CVP target reported.",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "pulmonary oedema",
+     "timepoint": "radiological diagnosis; timing and diagnostic criteria not reported",
+     "by_arm": "Whole cohort (denominator not stated; cohort…: 33%",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted (descriptive)",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "pulmonary oedema",
+     "timepoint": "clinical diagnosis; timing and diagnostic criteria not reported",
+     "by_arm": "Whole cohort (denominator not stated; cohort…: 7%",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted (descriptive)",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (time to creatinine nadir)",
+     "timepoint": "time to nadir creatinine (not further specified); loop diuretic vs no…",
+     "by_arm": "Intraoperative loop diuretic (LD): Results: N/A (126/153 received LD); No loop diuretic: Results: N/A (number of patients not printed)",
+     "effect": null,
+     "p": null,
+     "adjusted": "not reported; the Sandal 2018 confounders column lists 'Dopamine, mannitol' (it is not st…",
+     "direction": "no_significant_difference (as worded by Sandal 2018: 'Time to nadir creatinine was not affected by LD'; no values, test or p-value are printed ('Results: N/A') and the abstract reports no LD comparison, so statistical testing is not established)"
+    },
+    {
+     "outcome": "other (time to creatinine nadir)",
+     "timepoint": "time (days) to creatinine nadir; all grafts",
+     "by_arm": "Intraoperative dopamine: 9.5 days; No intraoperative dopamine: 6.5 days",
+     "effect": null,
+     "p": "P = 0.04",
+     "adjusted": "not reported for these group values (summary statistic not stated); the conclusion calls…",
+     "direction": "favours_comparator"
+    },
+    {
+     "outcome": "other (time to creatinine nadir)",
+     "timepoint": "time (days) to creatinine nadir; deceased donor grafts subgroup (n no…",
+     "by_arm": "Intraoperative dopamine (deceased donor graf…: 12.9 days; No intraoperative dopamine (deceased donor g…: 7.4 days",
+     "effect": null,
+     "p": "P = 0.007",
+     "adjusted": "not reported",
+     "direction": "favours_comparator"
+    }
+   ],
+   "n_outcomes_total": 5,
+   "key_finding": "In 156 children transplanted between 2006 and 2014, mannitol was used in 95%, dopamine in 83% and furosemide in 82%; intraoperative dopamine was associated with a longer time to creatinine nadir (9.5 vs 6.5 days, P = 0.04; deceased donor grafts 12.9 vs 7.4 days, P = 0.007), whereas Sandal 2018 reports that time to nadir creatinine 'was not affected by LD' (126/153 received LD; no numbers). Radiological pulmonary oedema occurred in 33% and clinical pulmonary oedema in 7%; DGF was not reported.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable. Confounding by indication (loop diuretic given to recipients with poor early urine output) would bias against LD and could mask a benefit, but most recipi…",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "(1) Sources: there is no full text; extraction used the abstract and the Sandal 2018 Table 2 row. Items taken from the secondary source: the LD exposure ('Some recipients received LD (126/153)'; 'Recipient: intraoperatively') used in arms 1-2 and diuretic_dat…",
+   "fluid_and_haemodynamic_data": {
+    "cvp": "Dopamine vs no dopamine: before clamp removal ('preclamp removal') '14 mmHg vs 11.5 mmHg (P = 0.12)', 'no significant difference' (arm order inferred from the parallel sentence structure); after clamp removal '14.3 mmHg vs 11.8 mmHg (P = 0.003)', where the ab…",
+    "vasopressor_use": "Dopamine in 83% (listed as 'Pharmacological support to increase renal perfusion'; 'Intraoperative use of dopamine'); 'Inotropic therapy continued into the postoperative period in 34%'. Doses not reported."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Abstract: mannitol in 95% (listed under 'Pharmacological support to increase renal perfusion'); 'Furosemide was used in 82% of cases'; doses, timing and indication not reported. Secondary (Sandal 2018 Table 2): 'Some recipients received LD (126/153)'; 'Recipi…"
+   },
+   "preoperative_volume_data": {
+    "pre_transplant_dialysis": "'One hundred and nineteen (77%) were dialysis dependent'; timing of last dialysis, ultrafiltration volume and weight vs dry weight not reported"
+   }
+  },
+  {
+   "key": "Hanif2011Outcome",
+   "rid": "R0922",
+   "label": "Hanif 2011",
+   "country": "Not explicitly reported for the compara…",
+   "design": "antes-depois",
+   "text_basis": "abstract_only",
+   "n": 149,
+   "population": null,
+   "donor_type": "Not reported. The abstract says only: 'The donor characteristics in both groups were comparable.'",
+   "arms": [
+    {
+     "name": "Group diuretics (GD)",
+     "n": 69,
+     "role": "intervention",
+     "details": "Renal transplant recipients 'who received intra-operative diuretics over a one year period'. The abstract does not state which diuretic(s) were given, the dose, the route or the exact intra-operative timing."
+    },
+    {
+     "name": "Group no-diuretics (GND)",
+     "n": 80,
+     "role": "comparator",
+     "details": "Renal transplants 'carried out from 2004 to 2008' without intra-operative diuretics. No further detail in the abstract (post-operative diuretic use is not reported)."
+    }
+   ],
+   "co_interventions": null,
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "not reported",
+     "by_arm": "Group diuretics (GD), n = 69: 16/69, 23%; Group no-diuretics (GND), n = 80: 21/80, 26%",
+     "effect": null,
+     "p": "p = 0.07",
+     "adjusted": "unadjusted (crude proportions with a p value; the abstract describes no adjustment and do…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "graft survival",
+     "timepoint": "one year",
+     "by_arm": "Group diuretics (GD), n = 69: N = 65/69, 94%; Group no-diuretics (GND), n = 80: 75/80, 94%",
+     "effect": null,
+     "p": "p = 0.08",
+     "adjusted": "unadjusted (crude proportions with a p value; the abstract describes no adjustment and do…",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 2,
+   "key_finding": "In a single-centre observational comparison, delayed graft function occurred in 16/69 (23%) recipients given intra-operative diuretics versus 21/80 (26%) given none (p = 0.07, as printed). One-year graft survival was 65/69 (94%) versus 75/80 (94%) (p = 0.08, as printed).",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable (it is not stated which period is later, why diuretics were or were not given, or how the groups differed in recipient and ischaemia factors)",
+   "notes": "1) ABSTRACT ONLY: no full text was available; everything not in the abstract is recorded as null / not reported. 2) n_enrolled / n_analysed = 149 is the extractor's sum of the two printed group sizes (GND n = 80 + GD n = 69); the total is not printed in the a…",
+   "diuretic_data": {
+    "drug_dose_timing": "GD group: 'intra-operative diuretics'; the abstract does not state the drug(s), dose or exact timing used in the study patients. Survey of UK surgeons (practice data, not the study patients): 'Mannitol is used by 10/40, Furosemide 6/40 and 11 surgeons use a c…"
+   }
+  },
+  {
+   "key": "Bhandari2004Early",
+   "rid": "C013",
+   "label": "Bhandari S 2004",
+   "country": "not reported",
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": "Group A (LD) 57; Group B (no LD) 42 (secondary: Sandal 2018 Table 2, 'n' column; total not printed; not stated whether these are enrolled or analysed numbers)",
+   "population": "not reported",
+   "donor_type": "not reported",
+   "arms": [
+    {
+     "name": "Group A: received LD",
+     "n": 57,
+     "role": "intervention",
+     "details": "As tabulated: 'Group A: received LD (57)'; recipient/donor column: 'Recipient: intra-operatively'. Drug name, dose, route and exact timing not printed (secondary-text note: 'No drug name or dose is printed in the Intervention cell (only 'received LD' / 'no LD')'). 'LD' is not expanded in the transcribed row; the title…"
+    },
+    {
+     "name": "Group B: no LD",
+     "n": 42,
+     "role": "comparator",
+     "details": "As tabulated: 'Group B: no LD (42)'. No other regimen details printed. (secondary: Sandal 2018 Table 2)"
+    }
+   ],
+   "co_interventions": "not reported (no information on mannitol, fluid regimen, CVP target, albumin or dopamine)",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": "not reported",
+     "by_arm": "Group A: received LD: 24.5%; Group B: no LD: 28.6%",
+     "effect": null,
+     "p": null,
+     "adjusted": "not reported (crude group percentages; no adjustment described)",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "other (early postoperative urine flow as a predictor of DGF, irrespective of diuretic use)",
+     "timepoint": "early postoperative (not further specified)",
+     "by_arm": "not arm-specific (title: 'irrespective of di…: no numerical result available; the title states that early postoperative urine flow predi…",
+     "effect": null,
+     "p": null,
+     "adjusted": "not reported",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "by 4 hours (starting point not stated; the title refers to early post…",
+     "by_arm": "Group A: received LD: 8.7% (urine output < 200 ml by 4 hours); Group B: no LD: 21.5% (urine output < 200 ml by 4 hours)",
+     "effect": null,
+     "p": null,
+     "adjusted": "not reported (crude group percentages; no adjustment described)",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "by day 1",
+     "by_arm": "Group A: received LD: 23.8% (urine output < 1 L by day 1); Group B: no LD: 15.7% (urine output < 1 L by day 1)",
+     "effect": null,
+     "p": null,
+     "adjusted": "not reported (crude group percentages; no adjustment described)",
+     "direction": "not_tested"
+    }
+   ],
+   "n_outcomes_total": 4,
+   "key_finding": "As tabulated by Sandal 2018, DGF occurred in 24.5% of recipients who received LD intra-operatively (Group A, n=57) vs 28.6% of those who did not (Group B, n=42). Urine output < 200 ml by 4 hours was 8.7% vs 21.5% and < 1 L by day 1 was 23.8% vs 15.7% (no p values available), and the title states that early postoperative urine flow predicts DGF irrespective of diuretic use.",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Unpredictable: LD may have been given preferentially to recipients judged at higher DGF risk (e.g. poor reperfusion or no early urine; bias against LD) or withheld from…",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "(1) Sources: no full text, and the abstract field is empty (retrieval note: neither could be obtained). Items from the secondary source (Sandal 2018 Table 2, one transcribed row): design ('Retrospective analysis'), timing ('Recipient: intra-operatively'), gro…",
+   "diuretic_data": {
+    "drug_dose_timing": "Group A 'received LD' (57) vs Group B 'no LD' (42); timing as tabulated: 'Recipient: intra-operatively'. Drug name, dose and route not printed; 'LD' not expanded in the transcribed row; the title refers to 'diuretic use'. (secondary: Sandal 2018 Table 2)",
+    "urine_output_response": "Urine output < 200 ml by 4 hours: 8.7% in A, 21.5% in B; urine output < 1 L by day 1: 23.8% in A, 15.7% in B (secondary: Sandal 2018 Table 2; no p values). Title: early postoperative urine flow predicts DGF irrespective of diuretic use. Secondary-review inter…"
+   }
+  },
+  {
+   "key": "Liang2008Perioperative",
+   "rid": "R1027",
+   "label": "梁思敏 (Liang Simin; romanised by the extractor) 2008",
+   "country": null,
+   "design": "coorte prospectiva",
+   "text_basis": "abstract_only",
+   "n": 52,
+   "population": "adult (not explicitly stated; inferred only from the reported ages, torasemide group (31±s10) and furosemide group (29±9) years; no age criterion or age range is given)",
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "Torasemide group (托拉塞米组)",
+     "n": 26,
+     "role": "intervention",
+     "details": "Torasemide 100 mg + sodium chloride injection 500 mL, iv, qd, in the perioperative period ('围手术期应用托拉塞米100 mg+氯化钠注射液500 mL,iv,qd'). Duration: 7 d as one course ('2组均治疗7d为一个疗程'). Not reported in the abstract: time of the first dose relative to surgery or reperfusion, infusion rate or duration, concentration of the sodiu…"
+    },
+    {
+     "name": "Furosemide group (呋塞米组)",
+     "n": 26,
+     "role": "comparator",
+     "details": "Furosemide 400 mg·d-1 + NS 500 mL, iv, qd, in the perioperative period ('围手术期中应用呋塞米400 mg·d-1+NS 500 mL,iv,qd'). Duration: 7 d as one course ('2组均治疗7d为一个疗程'). Not reported in the abstract: time of the first dose relative to surgery or reperfusion, infusion rate or duration, whether the dose was the same on all 7 days,…"
+    }
+   ],
+   "co_interventions": "Cyclosporine (whole-blood trough concentration monitored in both groups). Mannitol, albumin, dopamine, vasopressors, the intravenous fluid regimen and any CVP target are not mentioned in the abstract.",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "serum creatinine",
+     "timepoint": "After surgery ('手术后'). Measured before surgery and daily after surger…",
+     "by_arm": "Torasemide group: no numeric value in the abstract; reported as not significantly different from the furose…; Furosemide group: no numeric value in the abstract",
+     "effect": null,
+     "p": "P＞0.05",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "24 h urine volume after surgery. Measured before surgery and daily af…",
+     "by_arm": "Torasemide group: no numeric value in the abstract; reported as higher than the furosemide group; Furosemide group: no numeric value in the abstract",
+     "effect": null,
+     "p": "P＜0.01",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "serum potassium",
+     "timepoint": "After surgery. Measured before surgery and daily after surgery; treat…",
+     "by_arm": "Torasemide group: no numeric value in the abstract; reported as higher than the furosemide group; Furosemide group: no numeric value in the abstract",
+     "effect": null,
+     "p": "P＜0.01",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "significantly_higher_with_intervention (serum potassium higher with torasemide, P＜0.01; the abstract gives no potassium values and no hypokalaemia or hyperkalaemia counts; the authors read the difference as potassium-sparing ('相对保钾'), but a higher serum potassium is not in itself a benefit or a harm, and hyperkalaemia is a harm outcome of this review, so the result cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "other (24 h urinary potassium)",
+     "timepoint": "After surgery. Measured before surgery and daily after surgery; treat…",
+     "by_arm": "Torasemide group: no numeric value in the abstract; reported as lower than the furosemide group; Furosemide group: no numeric value in the abstract; reported as higher than the torasemide group",
+     "effect": null,
+     "p": "P＜0.01",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "significantly_lower_with_intervention (24 h urinary potassium lower with torasemide, i.e. higher with furosemide, P＜0.01; urinary potassium excretion is a physiological variable with no values given in the abstract, not in itself a clinical benefit or harm, so the result cannot be classified as favours_intervention or favours_comparator)"
+    },
+    {
+     "outcome": "other (24 h urinary sodium)",
+     "timepoint": "After surgery ('手术后'). Measured before surgery and daily after surger…",
+     "by_arm": "Torasemide group: no numeric value in the abstract; reported as not significantly different from the furose…; Furosemide group: no numeric value in the abstract",
+     "effect": null,
+     "p": "P＞0.05",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (serum sodium)",
+     "timepoint": "After surgery ('手术后'). Measured before surgery and daily after surger…",
+     "by_arm": "Torasemide group: no numeric value in the abstract; reported as not significantly different from the furose…; Furosemide group: no numeric value in the abstract",
+     "effect": null,
+     "p": "P＞0.05",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (blood pressure)",
+     "timepoint": "Not specified (blood pressure was observed before surgery and daily a…",
+     "by_arm": "Torasemide group: no numeric value in the abstract; Furosemide group: no numeric value in the abstract",
+     "effect": null,
+     "p": "P＞0.05",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (whole-blood cyclosporine trough concentration)",
+     "timepoint": "Not specified.",
+     "by_arm": "Torasemide group: no numeric value in the abstract; Furosemide group: no numeric value in the abstract",
+     "effect": null,
+     "p": "P＞0.05",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (incidence of adverse reactions; the types of reaction are not specified in the abstract)",
+     "timepoint": "Not specified (treatment course 7 d).",
+     "by_arm": "Torasemide group: 8%(2/26); Furosemide group: 69%(18/26)",
+     "effect": null,
+     "p": "P＜0.01",
+     "adjusted": "not stated (no adjustment mentioned in the abstract; between-group comparison only)",
+     "direction": "favours_intervention"
+    }
+   ],
+   "n_outcomes_total": 9,
+   "key_finding": "In 52 kidney transplant recipients (26 per group), perioperative torasemide 100 mg iv qd versus furosemide 400 mg·d-1 iv qd for 7 d showed no significant difference in postoperative serum creatinine (P＞0.05), while 24 h urine volume and serum potassium were higher with torasemide (P＜0.01) and adverse reactions were less frequent (8%(2/26) vs 69%(18/26), P＜0.01). DGF is not reported and the abstract gives no numeric values for creatinine, urine volume or potassium.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable. The allocation method and the baseline donor, graft and recipient characteristics are not reported, so an imbalance could favour either group.",
+   "notes": "1) Abstract only: nothing below was checked against a full text. 2) DGF, slow graft function, primary non-function, dialysis sessions, eGFR, acid-base variables, fluid overload, cardiovascular events, length of stay, graft survival and mortality are not menti…",
+   "multiple_reports": {
+    "study": "Liang 2007/2008",
+    "role": "adicional",
+    "other_reports": [
+     "Liang2007Usage"
+    ],
+    "instruction": "mesmo estudo: contar uma vez; nao somar participantes entre relatos"
+   },
+   "fluid_and_haemodynamic_data": {
+    "map": "MAP is not mentioned. Blood pressure was observed before surgery and daily after surgery; no values are reported; '2组血压和环孢素全血谷值血药浓度比较,差异不显著(P＞0.05)'.",
+    "other_monitoring": "Observed before surgery and daily after surgery: urinary potassium and sodium, serum potassium and sodium, blood pressure, serum creatinine and 24 h urine volume ('观察手术前和术后每日尿钾、钠及血钾、钠的含量,血压、血肌酐和24h尿量变化情况'). Whole-blood cyclosporine trough concentration was mo…"
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Torasemide 100 mg + sodium chloride injection 500 mL, iv, qd (n = 26) versus furosemide 400 mg·d-1 + NS 500 mL, iv, qd (n = 26), both given in the perioperative period, 7 d as one course in both groups. Time of the first dose relative to surgery or reperfusio…",
+    "urine_output_response": "24 h urine volume was higher in the torasemide group than in the furosemide group (P＜0.01); no volumes are reported in the abstract. 24 h urinary potassium was higher in the furosemide group (P＜0.01); 24 h urinary sodium did not differ (P＞0.05)."
+   }
+  },
+  {
+   "key": "Jorgensen1992MinnesotaALG",
+   "rid": "C012",
+   "label": "Jørgensen KA 1992",
+   "country": "not reported in available texts",
+   "design": "antes-depois",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": "Era 1: 91; Era 2: 32 (secondary: Sandal 2018 Table 2, 'n' column; total not printed; not stated whether these are enrolled or analysed numbers)",
+   "population": "not reported",
+   "donor_type": "not reported",
+   "arms": [
+    {
+     "name": "Era 1",
+     "n": 91,
+     "role": "comparator",
+     "details": "Historic control era. Sandal 2018 Table 2: 'Era 1: no LD (91)'. Fluid regimen, urine-output target, timing and other perioperative care not reported. ('LD' is not expanded in the transcribed row; in context it denotes loop diuretic.)"
+    },
+    {
+     "name": "Era 2",
+     "n": 32,
+     "role": "intervention",
+     "details": "Sandal 2018 Table 2: 'Era 2: furosemide and IV fluids to maintain urine output of 100-150 ml/h (32)'. Post-transplant ('Recipient: post-KT'). Furosemide dose, route, start time and duration not printed; IV fluid type, volume and duration not printed. Title refers to 'forced diuresis' and 'careful control of hydration'."
+    }
+   ],
+   "co_interventions": "not reported (whether the title-listed components - Minnesota-ALG, virus infection prophylaxis, dopamine infusion - were also used in era 1 is not stated)",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "graft survival",
+     "timepoint": "6 months",
+     "by_arm": "Era 1: 74%; Era 2: 84%",
+     "effect": null,
+     "p": null,
+     "adjusted": "not reported (no adjustment described; the confounders field of the Sandal 2018 row is nu…",
+     "direction": "not_tested"
+    },
+    {
+     "outcome": "graft survival",
+     "timepoint": "1 year (printed as '1-year graft survival estimate')",
+     "by_arm": "Era 1: 69%; Era 2: 84%",
+     "effect": null,
+     "p": "p=0.14",
+     "adjusted": "not reported (no adjustment described; the confounders field of the Sandal 2018 row is nu…",
+     "direction": "no_significant_difference"
+    }
+   ],
+   "n_outcomes_total": 2,
+   "key_finding": "In a historic-control comparison tabulated by Sandal 2018, era 2 (furosemide and IV fluids to maintain urine output of 100-150 ml/h; n=32) versus era 1 (no LD; n=91) had 6-month graft survival of 84% vs 74% and a 1-year graft survival estimate of 84% vs 69% (p=0.14). DGF was not reported in the available texts, and the title indicates that the protocol also involved Minnesota-ALG, virus infection prophylaxis and dopamine infusion.",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Favours intervention (upward bias): secular improvement in care between eras and any co-introduced Minnesota-ALG or virus infection prophylaxis would raise era-2 graft s…",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "1) Sources: no abstract (input abstract field empty) and no full text; retrieval note: 'neither full text nor abstract could be obtained; title from PubMed (esummary)'. text_basis set to abstract_plus_secondary_review per batch rules (title plus secondary rev…",
+   "fluid_and_haemodynamic_data": {
+    "vasopressor_use": "Title lists 'dopamine infusion'; dose, timing, indication and which era(s) received it are not reported",
+    "postoperative_fluid_protocol": "Era 2: 'furosemide and IV fluids to maintain urine output of 100-150 ml/h' (secondary: Sandal 2018 Table 2); fluid type, volume and duration not reported; title: 'careful control of hydration'. Era 1: not reported."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Era 2: furosemide given to the recipient after transplantation ('Recipient: post-KT'; dose, route, start time and duration not printed) with IV fluids to maintain urine output of 100-150 ml/h; Era 1: 'no LD' (secondary: Sandal 2018 Table 2). Title: 'forced di…"
+   }
+  },
+  {
+   "key": "Barry1980Failure",
+   "rid": "C009",
+   "label": "Barry JM 1980",
+   "country": null,
+   "design": "coorte prospectiva",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": null,
+   "population": null,
+   "donor_type": "Cadaver (deceased-donor) kidneys, per the title ('...after cadaver kidney transplantation'); proportions DBD / DCD / expanded criteria not reported",
+   "arms": [
+    {
+     "name": "Furosemide",
+     "n": 20,
+     "role": "intervention",
+     "details": "Furosemide 200-250 mg given to the recipient immediately prior to reperfusion (Sandal 2018 Table 2: 'Recipient: immediately prior to reperfusion'; 'Intervention: Furosemide 200-250 mg (20)'). Route, rate of administration and any repeat dosing not reported."
+    },
+    {
+     "name": "Control (no loop diuretic)",
+     "n": 11,
+     "role": "comparator",
+     "details": "'Control: no LD (11)' (Sandal 2018 Table 2). 'LD' is not expanded in the transcribed row (presumably loop diuretic). Whether controls received any other diuretic (e.g. mannitol), or furosemide at another time, is not reported."
+    }
+   ],
+   "co_interventions": "Not reported (no information on mannitol, albumin, dopamine, intraoperative fluid volume or CVP target). Sandal 2018 tabulates 'Different surgical team' as a confounder for this study.",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": null,
+     "by_arm": "Furosemide 200-250 mg (intervention, n=20): 35%; Control, no LD (n=11): 40%",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted (crude percentages by group; no adjusted analysis reported)",
+     "direction": "no_significant_difference (as worded by Sandal 2018, 'LD did not improve short-term graft outcomes', and consistent with the title, 'Failure of furosemide to reduce dialysis requirement'; neither text prints a statistical test, p-value or confidence interval, so a tested between-group comparison is not shown; values 35% vs 40%)"
+    },
+    {
+     "outcome": "other (6-month graft function)",
+     "timepoint": "6 months",
+     "by_arm": "Furosemide 200-250 mg (intervention, n=20): 60%; Control, no LD (n=11): 84%",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted (crude percentages by group; no adjusted analysis reported)",
+     "direction": "not_tested (numerically lower with furosemide, 60% vs 84%; neither text prints a statistical test, p-value or confidence interval, and it is not stated whether Sandal 2018's 'did not improve short-term graft outcomes' covers this outcome)"
+    }
+   ],
+   "n_outcomes_total": 2,
+   "key_finding": "Per Sandal 2018 Table 2 (no primary text available), DGF occurred in 35% of cadaver-kidney recipients given furosemide 200-250 mg immediately before reperfusion (n=20) versus 40% of controls given no loop diuretic (n=11), and 6-month graft function was 60% versus 84%. No statistical test or adjusted analysis is available, and the review interpreted the study as showing that the loop diuretic 'did not improve short-term graft outcomes'.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable: the direction of confounding by surgical team, and the effect of the unexplained control-group denominators, cannot be predicted from the available text.",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "SOURCE: no full text and no abstract (input retrieval_note: 'neither full text nor abstract could be obtained'); the title/citation comes from the input and from Sandal 2018 ref. 24. FROM THE SECONDARY SOURCE (secondary: Sandal 2018 Table 2): every study data…",
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide 200-250 mg, given to the recipient immediately prior to reperfusion (Sandal 2018 Table 2), versus no LD in controls. Route, infusion rate, repeat doses and mannitol co-administration not reported."
+   }
+  },
+  {
+   "key": "Baquero1987Dopamine",
+   "rid": "C011",
+   "label": "Baquero A 1987",
+   "country": null,
+   "design": "coorte prospectiva",
+   "text_basis": "abstract_plus_secondary_review",
+   "n": null,
+   "population": null,
+   "donor_type": "not reported",
+   "arms": [
+    {
+     "name": "Group I (Group II regimen + dopamine + furosemide 200 mg IV q6h for 24-48 h)",
+     "n": 20,
+     "role": "intervention",
+     "details": "As printed (secondary: Sandal 2018 Table 2): 'Group I: II + dopamine 3 um/kg/min and furosemide 200 mg IV every 6 hours for 24-48 hours (20)', read as the Group II regimen (mannitol 25 g IV and furosemide 200 mg IV) plus dopamine 3 um/kg/min (unit as printed) and furosemide 200 mg IV every 6 hours for 24-48 hours, giv…"
+    },
+    {
+     "name": "Group II (mannitol 25 g IV + furosemide 200 mg IV)",
+     "n": 20,
+     "role": "comparator",
+     "details": "As printed (secondary: Sandal 2018 Table 2): 'Group II: mannitol 25 g IV and furosemide 200 mg IV (20),', given to the 'Recipient intra- and post-operatively'. Timing relative to surgery or reperfusion, number of doses and infusion rate not reported. The row lists no dopamine and no repeat furosemide for this group."
+    }
+   ],
+   "co_interventions": "Mannitol 25 g IV and furosemide 200 mg IV (the Group II regimen, also received by Group I per 'II +'). Fluid type/volume, albumin, CVP target and immunosuppression not reported.",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "dialysis sessions",
+     "timepoint": "not reported",
+     "by_arm": "Group I (Group II regimen + dopamine + furos…: not reported numerically; Group II (mannitol 25 g IV + furosemide 200…: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference (as worded by Sandal 2018: 'No difference in number of dialysis treatments required'; no values, test or p-value are printed, so statistical testing is not established)"
+    },
+    {
+     "outcome": "urine output",
+     "timepoint": "not reported",
+     "by_arm": "Group I (Group II regimen + dopamine + furos…: not reported numerically; Group II (mannitol 25 g IV + furosemide 200…: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference (as worded by Sandal 2018: 'No difference in ... urine volume'; no values, units, test or p-value are printed, so statistical testing is not established)"
+    },
+    {
+     "outcome": "other (acute tubular necrosis, 'ATN' - the term used in the secondary source; DGF is not reported under that…",
+     "timepoint": "not reported",
+     "by_arm": "Group I (Group II regimen + dopamine + furos…: 55%; Group II (mannitol 25 g IV + furosemide 200…: 35%",
+     "effect": null,
+     "p": null,
+     "adjusted": "unadjusted (crude percentages; no adjustment reported)",
+     "direction": "not_tested (numerically higher with the intervention: ATN 55% in Group I vs 35% in Group II; no test, p-value or CI is printed; Sandal 2018 interprets it as the infusion 'did not decrease the incidence ATN')"
+    },
+    {
+     "outcome": "other (conversion of ATN to non-oliguric ATN)",
+     "timepoint": "not reported",
+     "by_arm": "Group I (Group II regimen + dopamine + furos…: not reported numerically; Group II (mannitol 25 g IV + furosemide 200…: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference (as worded in Sandal 2018's 'Interpretation with respect to LD' column, not its results column: the infusion 'did not decrease ... its conversion to non-oliguric ATN'; no values, test or p-value are printed and the wording is ambiguous (extractor note 4), so a tested between-group comparison is not shown)"
+    },
+    {
+     "outcome": "other (number of rejection episodes)",
+     "timepoint": "not reported",
+     "by_arm": "Group I (Group II regimen + dopamine + furos…: not reported numerically; Group II (mannitol 25 g IV + furosemide 200…: not reported numerically",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference (as worded by Sandal 2018: 'No difference in ... number of rejection episodes'; no values, test or p-value are printed, so statistical testing is not established)"
+    }
+   ],
+   "n_outcomes_total": 5,
+   "key_finding": "Per the secondary review (Sandal 2018 Table 2), ATN was 55% in Group I (n = 20; mannitol 25 g IV + furosemide 200 mg IV plus dopamine 3 um/kg/min and furosemide 200 mg IV every 6 hours for 24-48 hours) vs 35% in Group II (n = 20; mannitol 25 g IV + furosemide 200 mg IV), with no statistical test reported. No difference was reported in number of dialysis treatments required, rejection episodes or urine volume, and the infusion 'did not decrease the incidence ATN or its conversion to non-oliguric ATN'.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable. If Group I went preferentially to recipients judged at higher risk of ATN (allocation method not reported), bias would favour the comparator; if ATN ascer…",
+   "secondary_source": "dados de fonte secundaria: Sandal 2018, Tabela 2 (sem texto integral nem resumo do proprio relato, ou resumo insuficiente); citar como tal",
+   "notes": "SOURCES. No full text and no abstract (source null; abstract empty; the retrieval note says neither could be obtained and the title comes from Sandal 2018's reference list, ref. 27). From the TITLE/CITATION: authors Baquero A, Morris M, Om A; year 1987; Dialy…",
+   "fluid_and_haemodynamic_data": {
+    "vasopressor_use": "Dopamine 3 um/kg/min (unit as printed) in Group I only, as part of the intervention ('II + dopamine 3 um/kg/min and furosemide 200 mg IV every 6 hours for 24-48 hours'); the row places drug administration 'intra- and post-operatively' without saying which dru…"
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Both groups: mannitol 25 g IV and furosemide 200 mg IV (the Group II regimen). Group I additionally: dopamine 3 um/kg/min and furosemide 200 mg IV every 6 hours for 24-48 hours ('Group I: II + dopamine 3 um/kg/min and furosemide 200 mg IV every 6 hours for 24…",
+    "urine_output_response": "'No difference in ... urine volume' between Group I and Group II (values, units and timepoint not reported); the infusion 'did not decrease the incidence ATN or its conversion to non-oliguric ATN' (secondary: Sandal 2018 Table 2)."
+   }
+  },
+  {
+   "key": "Pulver2025Outcomes",
+   "rid": "R0151",
+   "label": "Pulver 2025",
+   "country": null,
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_only",
+   "n": null,
+   "population": null,
+   "donor_type": null,
+   "arms": [
+    {
+     "name": "Concentrated furosemide infusion (500 mg/50 mL)",
+     "n": null,
+     "role": "intervention",
+     "details": "Furosemide infusion of 500 mg/50 mL, given to kidney transplant recipients between June 2022 and May 2023. Furosemide exposure reported as 2.3 g (summary statistic and time window not stated). Infusion rate, time of start relative to surgery, duration, titration rule and indication are not reported in the abstract."
+    },
+    {
+     "name": "Dilute furosemide infusion (500 mg/250 mL)",
+     "n": null,
+     "role": "comparator",
+     "details": "Furosemide infusion of 500 mg/250 mL, given to kidney transplant recipients between January 2013 and December 2017 (earlier, non-concurrent period). Furosemide exposure reported as 1.4 g (summary statistic and time window not stated). Infusion rate, time of start relative to surgery, duration, titration rule and indic…"
+    }
+   ],
+   "co_interventions": "not reported",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "fluid overload (reported as net fluid balance, L)",
+     "timepoint": "not stated (the study analysed the index hospitalization)",
+     "by_arm": "Concentrated furosemide infusion (500 mg/50…: 0.4 L (summary statistic not stated); Dilute furosemide infusion (500 mg/250 mL): 1.4 L (summary statistic not stated)",
+     "effect": null,
+     "p": "P < .001",
+     "adjusted": "not reported (no adjustment mentioned in the abstract)",
+     "direction": "favours_intervention"
+    },
+    {
+     "outcome": "cardiovascular event (postoperative atrial fibrillation) - whole cohort",
+     "timepoint": "index hospitalization",
+     "by_arm": "Concentrated furosemide infusion (500 mg/50…: 7.7%; Dilute furosemide infusion (500 mg/250 mL): 12.4%",
+     "effect": null,
+     "p": "P = .101",
+     "adjusted": "not reported (the abstract gives crude percentages with a P value and mentions no adjustm…",
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "cardiovascular event (postoperative atrial fibrillation) - subgroup excluding recipients with immediate graft…",
+     "timepoint": "index hospitalization",
+     "by_arm": "Concentrated furosemide infusion (500 mg/50…: 9.3%; Dilute furosemide infusion (500 mg/250 mL): 22.0%",
+     "effect": null,
+     "p": "P = .031",
+     "adjusted": "not reported (the abstract gives crude percentages with a P value and mentions no adjustm…",
+     "direction": "favours_intervention"
+    }
+   ],
+   "n_outcomes_total": 3,
+   "key_finding": "In a single-centre retrospective cohort with non-concurrent groups, postoperative atrial fibrillation did not differ significantly between concentrated (500 mg/50 mL) and dilute (500 mg/250 mL) furosemide infusions (7.7% vs 12.4%; P = .101), although it was lower with the concentrated infusion after excluding recipients with immediate graft function (9.3% vs 22.0%, P = .031). Net fluid balance was lower with the concentrated infusion (0.4 L vs 1.4 L; P < .001) at a higher furosemide exposure (2.3 g vs 1.4 g; P < .…",
+   "rob": "ROBINS-I V2: Crítico",
+   "rob_direction": "Unpredictable. As worded in the abstract, the concentrated group had the higher baseline cardiovascular risk, which would bias against the concentrated infusion for atri…",
+   "notes": "ABSTRACT ONLY - no full text was available; nothing beyond the abstract and the citation in the input file was extracted or assumed. (1) DGF is NOT an outcome of this study. 'Immediate graft function' and 'slow/delayed graft function' are used, without defini…",
+   "fluid_and_haemodynamic_data": {
+    "fluid_balance": "Net fluid balance: concentrated 0.4 L vs dilute 1.4 L; P < .001 (summary statistic, sign convention and time window not stated in the abstract)"
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide infusion. Concentrated: 500 mg/50 mL (June 2022 to May 2023). Dilute: 500 mg/250 mL (January 2013 to December 2017). [Arithmetic from the stated preparations, not stated in the abstract: 10 mg/mL vs 2 mg/mL, i.e. 50 mL vs 250 mL of infusion volume…"
+   }
+  },
+  {
+   "key": "Brauer2010Effect",
+   "rid": "R0940",
+   "label": "Brauer 2010",
+   "country": null,
+   "design": "coorte retrospectiva",
+   "text_basis": "abstract_only",
+   "n": null,
+   "population": null,
+   "donor_type": "\"cadaveric renal allografts\" (deceased donor) as stated in the abstract; % DBD / DCD / expanded criteria not reported",
+   "arms": [
+    {
+     "name": "Drug regimen (PGE1 + furosemide + dopamine)",
+     "n": 100,
+     "role": "intervention",
+     "details": "Perioperative drug regimen \"consisting of prostaglandin E(1) (PGE(1)) furosemide and dopamine\"; furosemide described as \"high-dose\". Doses, routes, rates, timing and duration are NOT reported in the abstract."
+    },
+    {
+     "name": "Control group",
+     "n": null,
+     "role": "comparator",
+     "details": "Described only as \"a control group\". The abstract does not state its size, how it was selected (concurrent or historical), or what it received (in particular whether any furosemide or dopamine was given)."
+    }
+   ],
+   "co_interventions": "not reported",
+   "dgf_definition": null,
+   "outcomes": [
+    {
+     "outcome": "DGF",
+     "timepoint": null,
+     "by_arm": "Drug regimen (PGE1 + furosemide + dopamine): not reported in abstract (no DGF incidence given); Control group: not reported in abstract (no DGF incidence given)",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference (as worded in the authors' conclusion only: effectiveness 'in diminishing DGF was not demonstrated'; the abstract gives no DGF incidence, statistical test or p value, so a tested between-group comparison of DGF is not shown)"
+    },
+    {
+     "outcome": "serum creatinine",
+     "timepoint": null,
+     "by_arm": "Drug regimen (PGE1 + furosemide + dopamine): \"increased\" (plasma creatinine; no numerical value in abstract); Control group: not reported in abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "favours_comparator (as worded in the abstract: plasma creatinine 'increased in the drug regimen group'; no values, time point, test or p value are given, so statistical significance is not established; the comparison with the control group is implied by 'In contrast' rather than stated)"
+    },
+    {
+     "outcome": "other (renal function / primary graft function; measure not specified in abstract)",
+     "timepoint": null,
+     "by_arm": "Drug regimen (PGE1 + furosemide + dopamine): not reported in abstract (qualitative statement only: no significant improvement); Control group: not reported in abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "no_significant_difference"
+    },
+    {
+     "outcome": "other (plasma urea)",
+     "timepoint": null,
+     "by_arm": "Drug regimen (PGE1 + furosemide + dopamine): \"increased\" (no numerical value in abstract); Control group: not reported in abstract",
+     "effect": null,
+     "p": null,
+     "adjusted": null,
+     "direction": "favours_comparator (as worded in the abstract: plasma urea 'increased in the drug regimen group'; no values, time point, test or p value are given, so statistical significance is not established; the comparison with the control group is implied by 'In contrast' rather than stated)"
+    }
+   ],
+   "n_outcomes_total": 4,
+   "key_finding": "Retrospective single-centre comparison of 100 cadaveric-kidney recipients given a perioperative regimen of PGE1 + high-dose furosemide + dopamine versus a control group (size not reported): no significant improvement in renal function, and plasma creatinine and urea were reported as increased in the regimen group (statistical significance not stated). The abstract gives no numerical results.",
+   "rob": "ROBINS-I V2: Grave",
+   "rob_direction": "Unpredictable",
+   "notes": "ABSTRACT ONLY - no full text was available, so everything not in the abstract is null. (1) The abstract contains no numbers other than n = 100 in the drug-regimen group; the control-group size, total N, DGF incidence, DGF definition, creatinine/urea values, t…",
+   "fluid_and_haemodynamic_data": {
+    "vasopressor_use": "Dopamine was a component of the intervention regimen (dose not reported); the abstract gives no other vasopressor data."
+   },
+   "diuretic_data": {
+    "drug_dose_timing": "Furosemide, described as \"high-dose\", given perioperatively as part of a three-drug regimen with prostaglandin E1 and dopamine. Dose, route, timing and duration are not reported in the abstract."
+   }
+  }
+ ]
+}

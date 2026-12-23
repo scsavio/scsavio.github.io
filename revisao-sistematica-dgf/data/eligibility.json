@@ -1055,10 +1055,24 @@
    "basis": "abstract",
    "note": "All 65 received the GDHM algorithm; 'early outcomes were similar' across phenotypes. Missing: which early outcomes (DGF/creatinine?) and whether any fluid-volume or responsiveness exposure was related to them. Preprint."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R0083",
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "study_type": "NRSI_prospective",
+   "questions": [
+    "Q2b_volume_hemodynamic_targets"
+   ],
+   "basis": "abstract",
+   "n_participants": 65,
+   "comparison": "Single-arm pulse-contour GDHM; circulatory phenotypes compared on fluid responsiveness, intraoperative volume and unspecified early outcomes",
+   "reports_dgf": null,
+   "point_of_disagreement": "Whether the abstract alone establishes absence of any eligible comparison (A: X3) or leaves open an outcome association across haemodynamic phenotypes (B: unclear).",
+   "rationale": "All 65 recipients received GDHM, so no comparator strategy. But abstract states 'intraoperative volume, vasoactive support and early outcomes were similar', implying a between-phenotype comparison; which outcomes (DGF, creatinine?) and whether they are analysed against haemodynamic or fluid exposure levels is not stated. No full text."
+  },
+  "final_decision": "unclear",
+  "final_reason": "insufficient_information",
+  "decided_by": "terceiro_revisor",
   "study_type": "NRSI_prospective",
   "study_type_concordant": true,
   "questions": [
@@ -1066,7 +1080,7 @@
   ],
   "n_participants": 65,
   "reports_dgf": null,
-  "comparison": "Single-arm pulse-contour GDHM; circulatory phenotypes compared on fluid responsiveness, no alternative fluid strategy"
+  "comparison": "Single-arm pulse-contour GDHM; circulatory phenotypes compared on fluid responsiveness, intraoperative volume and unspecified early outcomes"
  },
  {
   "rid": "R0086",
@@ -1420,19 +1434,31 @@
    "basis": "abstract",
    "note": "RCT meets PICO on abstract (DGF 5.6% vs 5.7%). Missing: publication type. JASN record without full text and with trailing figure caption suggests meeting abstract only; verify."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R0124",
+   "decision": "exclude",
+   "reason": "X5_publication_type",
+   "study_type": "RCT",
+   "questions": [
+    "Q2a_fluid_type",
+    "Q2c_postop_hydration"
+   ],
+   "basis": "abstract",
+   "n_participants": 71,
+   "comparison": "Postoperative Ringer's lactate vs 0.9% saline plus 5% dextrose water",
+   "reports_dgf": true,
+   "point_of_disagreement": "Publication type: A included on the abstract's PICOS; B held it undeterminable whether this JASN record is a full article or a meeting abstract only.",
+   "rationale": "Abstract meets PICOS (RCT, 36 RLS vs 35 NSS+D5W, DGF 5.6% vs 5.7%), but the review's record is JASN 36(10S), a supplement issue, no pages, two authors, embedded figure caption: meeting abstract only. Same trial's full report is already included as R0082 (Kidney Int Rep 2026)."
+  },
+  "final_decision": "exclude",
+  "final_reason": "X5_publication_type",
+  "decided_by": "terceiro_revisor",
   "study_type": "RCT",
   "study_type_concordant": true,
-  "questions": [
-   "Q2a_fluid_type",
-   "Q2c_postop_hydration"
-  ],
+  "questions": [],
   "n_participants": 71,
   "reports_dgf": true,
-  "comparison": "Postoperative Ringer's lactate vs normal saline plus 5% dextrose water"
+  "comparison": "Postoperative Ringer's lactate vs 0.9% saline plus 5% dextrose water"
  },
  {
   "rid": "R0128",
@@ -3805,10 +3831,24 @@
    "basis": "title_only",
    "note": "Indexed as letter, single author, no abstract; judged correspondence without original data from title and publication type only. Absence of original data not verifiable without full text."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R0346",
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "study_type": "other",
+   "questions": [
+    "Q2a_fluid_type"
+   ],
+   "basis": "title_only",
+   "n_participants": null,
+   "comparison": "Not determinable from title (normal saline and DGF)",
+   "reports_dgf": null,
+   "point_of_disagreement": "Whether indexing as a single-author letter, with no abstract or full text, suffices to exclude as X5 (letter without original data) or leaves eligibility undeterminable.",
+   "rationale": "Only the title is available: 'Influence of normal saline on delayed graft function in kidney transplantation', indexed as letter. X5 requires a letter without original data, and abstract-only exclusion requires X5 to be unambiguous; the title cannot show absence of original comparative data. Full text is needed."
+  },
+  "final_decision": "unclear",
+  "final_reason": "insufficient_information",
+  "decided_by": "terceiro_revisor",
   "study_type": "other",
   "study_type_concordant": true,
   "questions": [
@@ -4822,18 +4862,30 @@
    "basis": "abstract",
    "note": "Fluid management is a stated area of interest and DGF is reported, but abstract gives no fluid-versus-outcome analysis; full text needed to judge comparison criterion."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R0460",
+   "decision": "exclude",
+   "reason": "X3_no_comparison",
+   "study_type": "NRSI_retrospective",
+   "questions": [
+    "Q2b_volume_hemodynamic_targets"
+   ],
+   "basis": "abstract",
+   "n_participants": 90,
+   "comparison": "Deceased-donor (n=52) vs living-donor (n=38) recipients; no comparison across fluid exposure levels",
+   "reports_dgf": true,
+   "point_of_disagreement": "Whether the abstract alone suffices to conclude there is no fluid-versus-outcome comparison (A: exclude X3) or the full text is required (B: unclear).",
+   "rationale": "No full text available. Abstract states a descriptive aim ('reviewed the anesthetic management procedures used'), lists fluid management only as an area of interest, and reports only cadaveric-versus-living comparisons (surgery duration, cold ischaemia, DGF). No analysis across fluid exposure levels is reported or implied, so the comparison criterion fails."
+  },
+  "final_decision": "exclude",
+  "final_reason": "X3_no_comparison",
+  "decided_by": "terceiro_revisor",
   "study_type": "NRSI_retrospective",
   "study_type_concordant": true,
-  "questions": [
-   "Q2b_volume_hemodynamic_targets"
-  ],
+  "questions": [],
   "n_participants": 90,
   "reports_dgf": true,
-  "comparison": "Cadaveric vs living donor recipients (not a fluid comparison)"
+  "comparison": "Deceased-donor (n=52) vs living-donor (n=38) recipients; no comparison across fluid exposure levels"
  },
  {
   "rid": "R0463",
@@ -4966,18 +5018,32 @@
    "basis": "title_only",
    "note": "No abstract/full text. Title: association of Ringer's vs normal saline with intraoperative base excess and potassium changes in living-donor transplantation. Design presumed observational, unverified; full text needed."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
-  "study_type": "other",
+  "adjudication": {
+   "rid": "R0465",
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "NRSI_retrospective",
+   "questions": [
+    "Q2a_fluid_type"
+   ],
+   "basis": "title_only",
+   "n_participants": null,
+   "comparison": "Ringer's solution vs normal saline intraoperatively in living-donor renal transplantation (per title only)",
+   "reports_dgf": null,
+   "point_of_disagreement": "Whether a title alone, without abstract or full text, suffices to include (B) or must be left unclear (A) because population, design and data are unverified.",
+   "rationale": "Title states living-donor renal transplantation (recipient operation), intraoperative Ringer's vs normal saline, an association analysis, and base excess/potassium outcomes: every PICOS element is asserted, so the title allows a decision. Design (retrospective) inferred, n and DGF unknown; full text must be retrieved before extraction."
+  },
+  "final_decision": "unclear",
+  "final_reason": "insufficient_information",
+  "decided_by": "terceiro_revisor+sem_resumo_nem_texto",
+  "study_type": "NRSI_retrospective",
   "study_type_concordant": false,
   "questions": [
    "Q2a_fluid_type"
   ],
   "n_participants": null,
   "reports_dgf": null,
-  "comparison": "Ringer's solution vs normal saline (per title only)"
+  "comparison": "Ringer's solution vs normal saline intraoperatively in living-donor renal transplantation (per title only)"
  },
  {
   "rid": "R0469",
@@ -6246,18 +6312,28 @@
    "basis": "abstract",
    "note": "Doppler-guided goal-directed fluids are a core bundle component; length of stay shorter. Multicomponent: fluid effect not isolable; design (before-after vs concurrent) and DGF not stated in abstract."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R0568",
+   "decision": "exclude",
+   "reason": "X2_intervention",
+   "study_type": "NRSI_retrospective",
+   "questions": [],
+   "basis": "abstract",
+   "n_participants": 286,
+   "comparison": "Enhanced recovery bundle (incl. oesophageal-Doppler goal-directed fluids), n=135, vs traditional recovery, n=151",
+   "reports_dgf": null,
+   "point_of_disagreement": "Whether a multicomponent enhanced-recovery bundle that includes Doppler-guided goal-directed fluids satisfies criterion I when the fluid component is not evaluated separately.",
+   "rationale": "Abstract evaluates the enhanced recovery programme (carbohydrate loading, Doppler-guided fluids, intrathecal diamorphine, TAP blocks, early oral intake, catheter removal) versus traditional recovery; outcomes: morphine use, length of stay, cost, readmission. Fluid strategy is one co-intervention, its effect not isolable, so it is not the thing evaluated. Design timing unstated."
+  },
+  "final_decision": "exclude",
+  "final_reason": "X2_intervention",
+  "decided_by": "terceiro_revisor",
   "study_type": "NRSI_retrospective",
   "study_type_concordant": true,
-  "questions": [
-   "Q2b_volume_hemodynamic_targets"
-  ],
+  "questions": [],
   "n_participants": 286,
   "reports_dgf": null,
-  "comparison": "Enhanced recovery bundle (including oesophageal-Doppler goal-directed fluids) vs traditional recovery"
+  "comparison": "Enhanced recovery bundle (incl. oesophageal-Doppler goal-directed fluids), n=135, vs traditional recovery, n=151"
  },
  {
   "rid": "R0569",
@@ -6817,7 +6893,7 @@
   "quartile_source": "sem_metrica",
   "quality_gate_pass": true,
   "text_source": "apenas_resumo",
-  "basis": "title_only",
+  "basis": "title_only+secondary_review",
   "A": {
    "decision": "include",
    "reason": "eligible",
@@ -6839,17 +6915,28 @@
    "note": "No abstract or full text. Title states intraoperative saline vs balanced solution, ionic and acid-base status, live renal transplant recipients; design and sample size unverified."
   },
   "adjudication": null,
-  "final_decision": "unclear",
-  "final_reason": "insufficient_information",
-  "decided_by": "consenso+sem_resumo_nem_texto",
-  "study_type": "other",
+  "final_decision": "include",
+  "final_reason": "eligible",
+  "decided_by": "terceiro_revisor_fonte_secundaria",
+  "study_type": "RCT",
   "study_type_concordant": true,
   "questions": [
    "Q2a_fluid_type"
   ],
-  "n_participants": null,
-  "reports_dgf": null,
-  "comparison": "intraoperative 0.9% saline vs balanced electrolyte solution"
+  "n_participants": 30,
+  "reports_dgf": false,
+  "comparison": "Intraoperative Plasmalyte (balanced electrolyte solution) vs 0.9% normal saline in living-donor kidney transplant recipients",
+  "previous_final": {
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "decided_by": "consenso+sem_resumo_nem_texto"
+  },
+  "secondary_review": {
+   "source_review": "Chang 2024, tabela de caracteristicas dos estudos incluidos",
+   "point_of_disagreement": "Both reviewers included on title alone but flagged design and sample size as unverified; prior consensus therefore recorded unclear. Issue: whether S (study design) is confirmed.",
+   "rationale": "Title: intraoperative 0.9% saline vs balanced electrolyte solution, ionic and acid-base status (acidosis/electrolyte outcomes), ESRD patients undergoing live renal transplantation (P, I, C, O). Secondary text (Chang 2024 table): RCT, n=30, living donor, Plasmalyte vs 0.9% saline, assessed with RoB 2 (S confirmed). DGF not meta-analysed.",
+   "stage": "readjudicacao_terceiro_revisor"
+  }
  },
  {
   "rid": "R0637",
@@ -7113,10 +7200,24 @@
    "basis": "title_only",
    "note": "No abstract or full text. Title fits P/I/C; missing: design (randomised?), sample size, outcomes reported, and whether it is a full article or a meeting abstract."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R0663",
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "study_type": "other",
+   "questions": [
+    "Q2b_volume_hemodynamic_targets"
+   ],
+   "basis": "title_only",
+   "n_participants": null,
+   "comparison": "Transoesophageal Doppler-guided vs CVP-guided intraoperative fluid therapy (title only)",
+   "reports_dgf": null,
+   "point_of_disagreement": "Whether a title alone (no abstract, no full text) suffices to include: A accepted the title as meeting PICOS; B held outcomes, design and publication type unverifiable.",
+   "rationale": "Only the title is available (no abstract, DOI, PMID or full text). It establishes P, I and C, but 'renal allograft outcome' does not name an eligible outcome, design is unstated, and a conference-abstract-only record (X5) cannot be ruled out. Full text needed."
+  },
+  "final_decision": "unclear",
+  "final_reason": "insufficient_information",
+  "decided_by": "terceiro_revisor",
   "study_type": "other",
   "study_type_concordant": true,
   "questions": [
@@ -7124,7 +7225,7 @@
   ],
   "n_participants": null,
   "reports_dgf": null,
-  "comparison": "transesophageal Doppler-guided vs CVP-guided intraoperative fluid therapy"
+  "comparison": "Transoesophageal Doppler-guided vs CVP-guided intraoperative fluid therapy (title only)"
  },
  {
   "rid": "R0664",
@@ -7233,7 +7334,7 @@
   "quartile_source": "openalex_estimado",
   "quality_gate_pass": true,
   "text_source": "apenas_resumo",
-  "basis": "abstract",
+  "basis": "abstract+secondary_review",
   "A": {
    "decision": "unclear",
    "reason": "insufficient_information",
@@ -7259,19 +7360,30 @@
    "note": "Paediatric chart review; abstract gives comparative results only for dopamine (creatinine nadir, CVP). Missing: whether fluid volume, CVP, mannitol or furosemide were analysed against graft outcomes or pulmonary oedema."
   },
   "adjudication": null,
-  "final_decision": "unclear",
-  "final_reason": "insufficient_information",
-  "decided_by": "consenso",
+  "final_decision": "include",
+  "final_reason": "eligible",
+  "decided_by": "terceiro_revisor_fonte_secundaria",
   "study_type": "NRSI_retrospective",
   "study_type_concordant": true,
   "questions": [
-   "Q2b_volume_hemodynamic_targets",
    "Q3a_loop_diuretic",
-   "Q3b_mannitol"
+   "Q3b_mannitol",
+   "Q2b_volume_hemodynamic_targets"
   ],
   "n_participants": 156,
-  "reports_dgf": null,
-  "comparison": "Abstract compares dopamine vs no dopamine only; fluid volume, CVP, mannitol, furosemide comparisons not stated"
+  "reports_dgf": false,
+  "comparison": "Intraoperative loop diuretic (furosemide) recipients (126/153) versus non-recipients; time to creatinine nadir; dopamine, mannitol considered confounders.",
+  "previous_final": {
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "decided_by": "consenso"
+  },
+  "secondary_review": {
+   "source_review": "Sandal 2018, Tabela 2",
+   "point_of_disagreement": "No substantive disagreement: both reviewers rated unclear because the abstract shows comparisons only for dopamine; unknown whether furosemide, mannitol or CVP/fluids were analysed against outcomes.",
+   "rationale": "Abstract: 156 paediatric recipients, retrospective chart review, furosemide in 82%, outcome time to creatinine nadir (P, S, O). Secondary text supplies I and C: 'Recipient: intraoperatively', '126/153 received LD', 'Time to nadir creatinine was not affected by LD' (confounders dopamine, mannitol), an LD-versus-no-LD association on early creatinine.",
+   "stage": "readjudicacao_terceiro_revisor"
+  }
  },
  {
   "rid": "R0680",
@@ -10287,10 +10399,24 @@
    "basis": "abstract",
    "note": "Evaluated exposure is chronic pretransplant dialysis mode. Fluid load appears only as a covariate (lower in DGF group, P<0.001), not the thing being evaluated."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R1139",
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "NRSI_retrospective",
+   "questions": [
+    "Q2b_volume_hemodynamic_targets"
+   ],
+   "basis": "abstract",
+   "n_participants": 174,
+   "comparison": "DGF (n=40) vs normal graft function compared on fluid load; primary exposure peritoneal vs haemodialysis.",
+   "reports_dgf": true,
+   "point_of_disagreement": "Whether fluid load, compared between DGF and normal-function groups, is an evaluated exposure (A) or only a passing covariate in a study of chronic dialysis modality (B).",
+   "rationale": "Abstract reports DGF group had significantly lower fluid load (P<0.001) and that all variables were correlated with T1/2SCr: a tested association, matching the protocol's DGF-vs-no-DGF fluid-volume example. Dialysis mode itself is ineligible. Fluid-load definition and timing are not stated; no full text."
+  },
+  "final_decision": "include",
+  "final_reason": "eligible",
+  "decided_by": "terceiro_revisor",
   "study_type": "NRSI_retrospective",
   "study_type_concordant": true,
   "questions": [
@@ -10298,7 +10424,7 @@
   ],
   "n_participants": 174,
   "reports_dgf": true,
-  "comparison": "DGF vs normal graft function compared on fluid load; primary exposure peritoneal vs haemodialysis"
+  "comparison": "DGF (n=40) vs normal graft function compared on fluid load; primary exposure peritoneal vs haemodialysis."
  },
  {
   "rid": "R1160",
@@ -10593,10 +10719,24 @@
    "basis": "title_only",
    "note": "No abstract or full text. Title reads like a narrative overview of paediatric post-transplant intensive care; publication type and any comparative fluid data cannot be confirmed."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R1271",
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "study_type": "other",
+   "questions": [
+    "Q2c_postop_hydration"
+   ],
+   "basis": "title_only",
+   "n_participants": null,
+   "comparison": "not determinable (title only)",
+   "reports_dgf": null,
+   "point_of_disagreement": "Whether the title alone unambiguously establishes a narrative review (X5), permitting exclusion without abstract or full text, or leaves the publication type undetermined.",
+   "rationale": "No abstract or full text. Title names a topic (paediatric post-transplant intensive care) central to Q2 but states no design; pub_types says 'article', not review. X5 is likely but not unambiguous, so title-only exclusion is not permitted. Missing: abstract/full text showing design and any fluid comparison. Q2c tentative."
+  },
+  "final_decision": "unclear",
+  "final_reason": "insufficient_information",
+  "decided_by": "terceiro_revisor",
   "study_type": "other",
   "study_type_concordant": true,
   "questions": [
@@ -10604,7 +10744,7 @@
   ],
   "n_participants": null,
   "reports_dgf": null,
-  "comparison": "none apparent"
+  "comparison": "not determinable (title only)"
  },
  {
   "rid": "R1276",
@@ -12598,10 +12738,24 @@
    "basis": "abstract",
    "note": "Abstract only: single-centre 22-year experience (1362 grafts); hydration protocol 'has allowed to reduce significantly the incidence of delayed graft function'. Comparative data unverified; n is grafts."
   },
-  "adjudication": null,
-  "final_decision": "pendente",
-  "final_reason": null,
-  "decided_by": "discordante",
+  "adjudication": {
+   "rid": "R1501",
+   "decision": "include",
+   "reason": "eligible",
+   "study_type": "before_after",
+   "questions": [
+    "Q2b_volume_hemodynamic_targets"
+   ],
+   "basis": "abstract",
+   "n_participants": 1362,
+   "comparison": "Maximal intraoperative hydration guided by pulmonary arterial pressure vs earlier practice in the same centre (historical; implied, not quantified)",
+   "reports_dgf": true,
+   "point_of_disagreement": "Whether the abstract alone establishes an original before-after comparison (B) or leaves open that this is a narrative protocol description without comparative data (A).",
+   "rationale": "Abstract only. Own-centre series of 1362 grafts (1963-1984); a pulmonary-arterial-pressure-guided maximal intraoperative hydration protocol 'has allowed to reduce significantly the incidence of delayed graft function' - an eligible exposure, a historical comparison and DGF. No numbers or groups given; comparative data must be verified at extraction."
+  },
+  "final_decision": "include",
+  "final_reason": "eligible",
+  "decided_by": "terceiro_revisor",
   "study_type": "before_after",
   "study_type_concordant": true,
   "questions": [
@@ -12609,7 +12763,7 @@
   ],
   "n_participants": 1362,
   "reports_dgf": true,
-  "comparison": "Maximal intraoperative hydration guided by pulmonary arterial pressure vs earlier practice (historical comparison only implied)"
+  "comparison": "Maximal intraoperative hydration guided by pulmonary arterial pressure vs earlier practice in the same centre (historical; implied, not quantified)"
  },
  {
   "rid": "R1504",
@@ -13075,7 +13229,7 @@
   "quartile_source": "openalex_estimado",
   "quality_gate_pass": false,
   "text_source": "apenas_resumo",
-  "basis": "abstract",
+  "basis": "abstract+secondary_review",
   "A": {
    "decision": "unclear",
    "reason": "insufficient_information",
@@ -13099,9 +13253,9 @@
    "note": "Mainly a preservation study, but recipient postoperative fluid load/frusemide drive was assessed. Abstract does not show whether it was compared separately from preservation technique and donor pre-treatment."
   },
   "adjudication": null,
-  "final_decision": "unclear",
-  "final_reason": "insufficient_information",
-  "decided_by": "consenso",
+  "final_decision": "include",
+  "final_reason": "eligible",
+  "decided_by": "terceiro_revisor_fonte_secundaria",
   "study_type": "NRSI_retrospective",
   "study_type_concordant": false,
   "questions": [
@@ -13110,7 +13264,18 @@
   ],
   "n_participants": 200,
   "reports_dgf": true,
-  "comparison": "Six preservation techniques with/without donor pretreatment and recipient postoperative fluid load/frusemide drive"
+  "comparison": "Recipient intra/postoperative fluid load plus frusemide drive versus no frusemide, within heparin-donor/crystalloid-flush preservation group",
+  "previous_final": {
+   "decision": "unclear",
+   "reason": "insufficient_information",
+   "decided_by": "consenso"
+  },
+  "secondary_review": {
+   "source_review": "Sandal 2018, Tabela 2",
+   "point_of_disagreement": "Both chose unclear, differing only on design (retrospective vs prospective); shared gap was whether recipient fluid/frusemide was compared separately. Secondary text: retrospective, yes.",
+   "rationale": "Abstract gives P/I: 200 cadaver-kidney recipients; postoperative fluid load/frusemide drive assessed. Secondary text (Sandal 2018 Table 2, attributed to this paper) gives C/O/S: fluid load plus furosemide vs no furosemide in heparin/crystalloid group, immediate function 39% vs 0%; retrospective analysis. Bewick 1974 is not a separate record.",
+   "stage": "readjudicacao_terceiro_revisor"
+  }
  },
  {
   "rid": "R1552",

@@ -1,0 +1,1136 @@
+{
+ "PRISMA2020": {
+  "doi": "10.1136/bmj.n71",
+  "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+  "journal": "BMJ",
+  "year": 2021,
+  "volume": null,
+  "issue": null,
+  "page": "n71",
+  "author": [
+   {
+    "family": "Page",
+    "given": "Matthew J"
+   },
+   {
+    "family": "McKenzie",
+    "given": "Joanne E"
+   },
+   {
+    "family": "Bossuyt",
+    "given": "Patrick M"
+   },
+   {
+    "family": "Boutron",
+    "given": "Isabelle"
+   },
+   {
+    "family": "Hoffmann",
+    "given": "Tammy C"
+   },
+   {
+    "family": "Mulrow",
+    "given": "Cynthia D"
+   },
+   {
+    "family": "Shamseer",
+    "given": "Larissa"
+   },
+   {
+    "family": "Tetzlaff",
+    "given": "Jennifer M"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A"
+   },
+   {
+    "family": "Brennan",
+    "given": "Sue E"
+   },
+   {
+    "family": "Chou",
+    "given": "Roger"
+   },
+   {
+    "family": "Glanville",
+    "given": "Julie"
+   },
+   {
+    "family": "Grimshaw",
+    "given": "Jeremy M"
+   },
+   {
+    "family": "Hróbjartsson",
+    "given": "Asbjørn"
+   },
+   {
+    "family": "Lalu",
+    "given": "Manoj M"
+   },
+   {
+    "family": "Li",
+    "given": "Tianjing"
+   },
+   {
+    "family": "Loder",
+    "given": "Elizabeth W"
+   },
+   {
+    "family": "Mayo-Wilson",
+    "given": "Evan"
+   },
+   {
+    "family": "McDonald",
+    "given": "Steve"
+   },
+   {
+    "family": "McGuinness",
+    "given": "Luke A"
+   },
+   {
+    "family": "Stewart",
+    "given": "Lesley A"
+   },
+   {
+    "family": "Thomas",
+    "given": "James"
+   },
+   {
+    "family": "Tricco",
+    "given": "Andrea C"
+   },
+   {
+    "family": "Welch",
+    "given": "Vivian A"
+   },
+   {
+    "family": "Whiting",
+    "given": "Penny"
+   },
+   {
+    "family": "Moher",
+    "given": "David"
+   }
+  ],
+  "desc": "Declaracao PRISMA 2020"
+ },
+ "PRISMA_S": {
+  "doi": "10.1186/s13643-020-01542-z",
+  "title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+  "journal": "Systematic Reviews",
+  "year": 2021,
+  "volume": "10",
+  "issue": "1",
+  "page": "39",
+  "author": [
+   {
+    "family": "Rethlefsen",
+    "given": "Melissa L."
+   },
+   {
+    "family": "Kirtley",
+    "given": "Shona"
+   },
+   {
+    "family": "Waffenschmidt",
+    "given": "Siw"
+   },
+   {
+    "family": "Ayala",
+    "given": "Ana Patricia"
+   },
+   {
+    "family": "Moher",
+    "given": "David"
+   },
+   {
+    "family": "Page",
+    "given": "Matthew J."
+   },
+   {
+    "family": "Koffel",
+    "given": "Jonathan B."
+   },
+   {
+    "name": "PRISMA-S Group"
+   },
+   {
+    "family": "Blunt",
+    "given": "Heather"
+   },
+   {
+    "family": "Brigham",
+    "given": "Tara"
+   },
+   {
+    "family": "Chang",
+    "given": "Steven"
+   },
+   {
+    "family": "Clark",
+    "given": "Justin"
+   },
+   {
+    "family": "Conway",
+    "given": "Aislinn"
+   },
+   {
+    "family": "Couban",
+    "given": "Rachel"
+   },
+   {
+    "family": "de Kock",
+    "given": "Shelley"
+   },
+   {
+    "family": "Farrah",
+    "given": "Kelly"
+   },
+   {
+    "family": "Fehrmann",
+    "given": "Paul"
+   },
+   {
+    "family": "Foster",
+    "given": "Margaret"
+   },
+   {
+    "family": "Fowler",
+    "given": "Susan A."
+   },
+   {
+    "family": "Glanville",
+    "given": "Julie"
+   },
+   {
+    "family": "Harris",
+    "given": "Elizabeth"
+   },
+   {
+    "family": "Hoffecker",
+    "given": "Lilian"
+   },
+   {
+    "family": "Isojarvi",
+    "given": "Jaana"
+   },
+   {
+    "family": "Kaunelis",
+    "given": "David"
+   },
+   {
+    "family": "Ket",
+    "given": "Hans"
+   },
+   {
+    "family": "Levay",
+    "given": "Paul"
+   },
+   {
+    "family": "Lyon",
+    "given": "Jennifer"
+   },
+   {
+    "family": "McGowan",
+    "given": "Jessie"
+   },
+   {
+    "family": "Murad",
+    "given": "M. Hassan"
+   },
+   {
+    "family": "Nicholson",
+    "given": "Joey"
+   },
+   {
+    "family": "Pannabecker",
+    "given": "Virginia"
+   },
+   {
+    "family": "Paynter",
+    "given": "Robin"
+   },
+   {
+    "family": "Pinotti",
+    "given": "Rachel"
+   },
+   {
+    "family": "Ross-White",
+    "given": "Amanda"
+   },
+   {
+    "family": "Sampson",
+    "given": "Margaret"
+   },
+   {
+    "family": "Shields",
+    "given": "Tracy"
+   },
+   {
+    "family": "Stevens",
+    "given": "Adrienne"
+   },
+   {
+    "family": "Sutton",
+    "given": "Anthea"
+   },
+   {
+    "family": "Weinfurter",
+    "given": "Elizabeth"
+   },
+   {
+    "family": "Wright",
+    "given": "Kath"
+   },
+   {
+    "family": "Young",
+    "given": "Sarah"
+   }
+  ],
+  "desc": "PRISMA-S (relato de buscas)"
+ },
+ "RoB2": {
+  "doi": "10.1136/bmj.l4898",
+  "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials",
+  "journal": "BMJ",
+  "year": 2019,
+  "volume": null,
+  "issue": null,
+  "page": "l4898",
+  "author": [
+   {
+    "family": "Sterne",
+    "given": "Jonathan A C"
+   },
+   {
+    "family": "Savović",
+    "given": "Jelena"
+   },
+   {
+    "family": "Page",
+    "given": "Matthew J"
+   },
+   {
+    "family": "Elbers",
+    "given": "Roy G"
+   },
+   {
+    "family": "Blencowe",
+    "given": "Natalie S"
+   },
+   {
+    "family": "Boutron",
+    "given": "Isabelle"
+   },
+   {
+    "family": "Cates",
+    "given": "Christopher J"
+   },
+   {
+    "family": "Cheng",
+    "given": "Hung-Yuan"
+   },
+   {
+    "family": "Corbett",
+    "given": "Mark S"
+   },
+   {
+    "family": "Eldridge",
+    "given": "Sandra M"
+   },
+   {
+    "family": "Emberson",
+    "given": "Jonathan R"
+   },
+   {
+    "family": "Hernán",
+    "given": "Miguel A"
+   },
+   {
+    "family": "Hopewell",
+    "given": "Sally"
+   },
+   {
+    "family": "Hróbjartsson",
+    "given": "Asbjørn"
+   },
+   {
+    "family": "Junqueira",
+    "given": "Daniela R"
+   },
+   {
+    "family": "Jüni",
+    "given": "Peter"
+   },
+   {
+    "family": "Kirkham",
+    "given": "Jamie J"
+   },
+   {
+    "family": "Lasserson",
+    "given": "Toby"
+   },
+   {
+    "family": "Li",
+    "given": "Tianjing"
+   },
+   {
+    "family": "McAleenan",
+    "given": "Alexandra"
+   },
+   {
+    "family": "Reeves",
+    "given": "Barnaby C"
+   },
+   {
+    "family": "Shepperd",
+    "given": "Sasha"
+   },
+   {
+    "family": "Shrier",
+    "given": "Ian"
+   },
+   {
+    "family": "Stewart",
+    "given": "Lesley A"
+   },
+   {
+    "family": "Tilling",
+    "given": "Kate"
+   },
+   {
+    "family": "White",
+    "given": "Ian R"
+   },
+   {
+    "family": "Whiting",
+    "given": "Penny F"
+   },
+   {
+    "family": "Higgins",
+    "given": "Julian P T"
+   }
+  ],
+  "desc": "Ferramenta RoB 2 (ensaios randomizados)"
+ },
+ "ROBINS_I": {
+  "doi": "10.1136/bmj.i4919",
+  "title": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions",
+  "journal": "BMJ",
+  "year": 2016,
+  "volume": null,
+  "issue": null,
+  "page": "i4919",
+  "author": [
+   {
+    "family": "Sterne",
+    "given": "Jonathan AC"
+   },
+   {
+    "family": "Hernán",
+    "given": "Miguel A"
+   },
+   {
+    "family": "Reeves",
+    "given": "Barnaby C"
+   },
+   {
+    "family": "Savović",
+    "given": "Jelena"
+   },
+   {
+    "family": "Berkman",
+    "given": "Nancy D"
+   },
+   {
+    "family": "Viswanathan",
+    "given": "Meera"
+   },
+   {
+    "family": "Henry",
+    "given": "David"
+   },
+   {
+    "family": "Altman",
+    "given": "Douglas G"
+   },
+   {
+    "family": "Ansari",
+    "given": "Mohammed T"
+   },
+   {
+    "family": "Boutron",
+    "given": "Isabelle"
+   },
+   {
+    "family": "Carpenter",
+    "given": "James R"
+   },
+   {
+    "family": "Chan",
+    "given": "An-Wen"
+   },
+   {
+    "family": "Churchill",
+    "given": "Rachel"
+   },
+   {
+    "family": "Deeks",
+    "given": "Jonathan J"
+   },
+   {
+    "family": "Hróbjartsson",
+    "given": "Asbjørn"
+   },
+   {
+    "family": "Kirkham",
+    "given": "Jamie"
+   },
+   {
+    "family": "Jüni",
+    "given": "Peter"
+   },
+   {
+    "family": "Loke",
+    "given": "Yoon K"
+   },
+   {
+    "family": "Pigott",
+    "given": "Theresa D"
+   },
+   {
+    "family": "Ramsay",
+    "given": "Craig R"
+   },
+   {
+    "family": "Regidor",
+    "given": "Deborah"
+   },
+   {
+    "family": "Rothstein",
+    "given": "Hannah R"
+   },
+   {
+    "family": "Sandhu",
+    "given": "Lakhbir"
+   },
+   {
+    "family": "Santaguida",
+    "given": "Pasqualina L"
+   },
+   {
+    "family": "Schünemann",
+    "given": "Holger J"
+   },
+   {
+    "family": "Shea",
+    "given": "Beverly"
+   },
+   {
+    "family": "Shrier",
+    "given": "Ian"
+   },
+   {
+    "family": "Tugwell",
+    "given": "Peter"
+   },
+   {
+    "family": "Turner",
+    "given": "Lucy"
+   },
+   {
+    "family": "Valentine",
+    "given": "Jeffrey C"
+   },
+   {
+    "family": "Waddington",
+    "given": "Hugh"
+   },
+   {
+    "family": "Waters",
+    "given": "Elizabeth"
+   },
+   {
+    "family": "Wells",
+    "given": "George A"
+   },
+   {
+    "family": "Whiting",
+    "given": "Penny F"
+   },
+   {
+    "family": "Higgins",
+    "given": "Julian PT"
+   }
+  ],
+  "desc": "ROBINS-I, versao original de 2016"
+ },
+ "QUADAS2": {
+  "doi": "10.7326/0003-4819-155-8-201110180-00009",
+  "title": "QUADAS-2: A Revised Tool for the Quality Assessment of Diagnostic Accuracy Studies",
+  "journal": "Annals of Internal Medicine",
+  "year": 2011,
+  "volume": "155",
+  "issue": "8",
+  "page": "529-536",
+  "author": [
+   {
+    "family": "Whiting",
+    "given": "Penny F."
+   },
+   {
+    "family": "Rutjes",
+    "given": "Anne W.S."
+   },
+   {
+    "family": "Westwood",
+    "given": "Marie E."
+   },
+   {
+    "family": "Mallett",
+    "given": "Susan"
+   },
+   {
+    "family": "Deeks",
+    "given": "Jonathan J."
+   },
+   {
+    "family": "Reitsma",
+    "given": "Johannes B."
+   },
+   {
+    "family": "Leeflang",
+    "given": "Mariska M.G."
+   },
+   {
+    "family": "Sterne",
+    "given": "Jonathan A.C."
+   },
+   {
+    "family": "Bossuyt",
+    "given": "Patrick M.M."
+   },
+   {
+    "name": "the QUADAS-2 Group*"
+   }
+  ],
+  "desc": "QUADAS-2 (acuracia diagnostica)"
+ },
+ "AMSTAR2": {
+  "doi": "10.1136/bmj.j4008",
+  "title": "AMSTAR 2: a critical appraisal tool for systematic reviews that include randomised or non-randomised studies of healthcare interventions, or both",
+  "journal": "BMJ",
+  "year": 2017,
+  "volume": null,
+  "issue": null,
+  "page": "j4008",
+  "author": [
+   {
+    "family": "Shea",
+    "given": "Beverley J"
+   },
+   {
+    "family": "Reeves",
+    "given": "Barnaby C"
+   },
+   {
+    "family": "Wells",
+    "given": "George"
+   },
+   {
+    "family": "Thuku",
+    "given": "Micere"
+   },
+   {
+    "family": "Hamel",
+    "given": "Candyce"
+   },
+   {
+    "family": "Moran",
+    "given": "Julian"
+   },
+   {
+    "family": "Moher",
+    "given": "David"
+   },
+   {
+    "family": "Tugwell",
+    "given": "Peter"
+   },
+   {
+    "family": "Welch",
+    "given": "Vivian"
+   },
+   {
+    "family": "Kristjansson",
+    "given": "Elizabeth"
+   },
+   {
+    "family": "Henry",
+    "given": "David A"
+   }
+  ],
+  "desc": "AMSTAR 2 (qualidade de revisoes sistematicas)"
+ },
+ "GRADE": {
+  "doi": "10.1136/bmj.39489.470347.ad",
+  "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations",
+  "journal": "BMJ",
+  "year": 2008,
+  "volume": "336",
+  "issue": "7650",
+  "page": "924-926",
+  "author": [
+   {
+    "family": "Guyatt",
+    "given": "Gordon H"
+   },
+   {
+    "family": "Oxman",
+    "given": "Andrew D"
+   },
+   {
+    "family": "Vist",
+    "given": "Gunn E"
+   },
+   {
+    "family": "Kunz",
+    "given": "Regina"
+   },
+   {
+    "family": "Falck-Ytter",
+    "given": "Yngve"
+   },
+   {
+    "family": "Alonso-Coello",
+    "given": "Pablo"
+   },
+   {
+    "family": "Schünemann",
+    "given": "Holger J"
+   }
+  ],
+  "desc": "GRADE (certeza da evidencia)"
+ },
+ "SWiM": {
+  "doi": "10.1136/bmj.l6890",
+  "title": "Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline",
+  "journal": "BMJ",
+  "year": 2020,
+  "volume": null,
+  "issue": null,
+  "page": "l6890",
+  "author": [
+   {
+    "family": "Campbell",
+    "given": "Mhairi"
+   },
+   {
+    "family": "McKenzie",
+    "given": "Joanne E"
+   },
+   {
+    "family": "Sowden",
+    "given": "Amanda"
+   },
+   {
+    "family": "Katikireddi",
+    "given": "Srinivasa Vittal"
+   },
+   {
+    "family": "Brennan",
+    "given": "Sue E"
+   },
+   {
+    "family": "Ellis",
+    "given": "Simon"
+   },
+   {
+    "family": "Hartmann-Boyce",
+    "given": "Jamie"
+   },
+   {
+    "family": "Ryan",
+    "given": "Rebecca"
+   },
+   {
+    "family": "Shepperd",
+    "given": "Sasha"
+   },
+   {
+    "family": "Thomas",
+    "given": "James"
+   },
+   {
+    "family": "Welch",
+    "given": "Vivian"
+   },
+   {
+    "family": "Thomson",
+    "given": "Hilary"
+   }
+  ],
+  "desc": "SWiM: relato de sintese sem metanalise"
+ },
+ "LandisKoch": {
+  "doi": "10.2307/2529310",
+  "title": "The Measurement of Observer Agreement for Categorical Data",
+  "journal": "Biometrics",
+  "year": 1977,
+  "volume": "33",
+  "issue": "1",
+  "page": "159",
+  "author": [
+   {
+    "family": "Landis",
+    "given": "J. Richard"
+   },
+   {
+    "family": "Koch",
+    "given": "Gary G."
+   }
+  ],
+  "desc": "Interpretacao do kappa"
+ },
+ "Mallon2013": {
+  "doi": "10.1097/tp.0b013e3182a19348",
+  "title": "Defining Delayed Graft Function after Renal Transplantation",
+  "journal": "Transplantation",
+  "year": 2013,
+  "volume": "96",
+  "issue": "10",
+  "page": "885-889",
+  "author": [
+   {
+    "family": "Mallon",
+    "given": "Dermot H."
+   },
+   {
+    "family": "Summers",
+    "given": "Dominic M."
+   },
+   {
+    "family": "Bradley",
+    "given": "J. Andrew"
+   },
+   {
+    "family": "Pettigrew",
+    "given": "Gavin J."
+   }
+  ],
+  "desc": "Definicao de DGF: dialise na primeira semana ('simplest is best')"
+ },
+ "Yarlagadda2008": {
+  "doi": "10.1093/ndt/gfn158",
+  "title": "Marked variation in the definition and diagnosis of delayed graft function: a systematic review",
+  "journal": "Nephrology Dialysis Transplantation",
+  "year": 2008,
+  "volume": "23",
+  "issue": "9",
+  "page": "2995-3003",
+  "author": [
+   {
+    "family": "Yarlagadda",
+    "given": "S. G."
+   },
+   {
+    "family": "Coca",
+    "given": "S. G."
+   },
+   {
+    "family": "Garg",
+    "given": "A. X."
+   },
+   {
+    "family": "Doshi",
+    "given": "M."
+   },
+   {
+    "family": "Poggio",
+    "given": "E."
+   },
+   {
+    "family": "Marcus",
+    "given": "R. J."
+   },
+   {
+    "family": "Parikh",
+    "given": "C. R."
+   }
+  ],
+  "desc": "Revisao sistematica sobre a variacao nas definicoes de DGF"
+ },
+ "Yarlagadda2009": {
+  "doi": "10.1093/ndt/gfn667",
+  "title": "Association between delayed graft function and allograft and patient survival: a systematic review and meta-analysis",
+  "journal": "Nephrology Dialysis Transplantation",
+  "year": 2008,
+  "volume": "24",
+  "issue": "3",
+  "page": "1039-1047",
+  "author": [
+   {
+    "family": "Yarlagadda",
+    "given": "S. G."
+   },
+   {
+    "family": "Coca",
+    "given": "S. G."
+   },
+   {
+    "family": "Formica",
+    "given": "R. N."
+   },
+   {
+    "family": "Poggio",
+    "given": "E. D."
+   },
+   {
+    "family": "Parikh",
+    "given": "C. R."
+   }
+  ],
+  "desc": "Metanalise: DGF e sobrevida do enxerto e do paciente"
+ },
+ "Siedlecki2011": {
+  "doi": "10.1111/j.1600-6143.2011.03754.x",
+  "title": "Delayed Graft Function in the Kidney Transplant",
+  "journal": "American Journal of Transplantation",
+  "year": 2011,
+  "volume": "11",
+  "issue": "11",
+  "page": "2279-2296",
+  "author": [
+   {
+    "family": "Siedlecki",
+    "given": "A."
+   },
+   {
+    "family": "Irish",
+    "given": "W."
+   },
+   {
+    "family": "Brennan",
+    "given": "D.C."
+   }
+  ],
+  "desc": "Revisao: DGF no transplante renal"
+ },
+ "Chawla2013": {
+  "doi": "10.1186/cc13015",
+  "title": "Development and Standardization of a Furosemide Stress Test to Predict the Severity of Acute Kidney Injury",
+  "journal": "Critical Care",
+  "year": 2013,
+  "volume": "17",
+  "issue": "5",
+  "page": "R207",
+  "author": [
+   {
+    "family": "Chawla",
+    "given": "Lakhmir S"
+   },
+   {
+    "family": "Davison",
+    "given": "Danielle L"
+   },
+   {
+    "family": "Brasha-Mitchell",
+    "given": "Ermira"
+   },
+   {
+    "family": "Koyner",
+    "given": "Jay L"
+   },
+   {
+    "family": "Arthur",
+    "given": "John M"
+   },
+   {
+    "family": "Shaw",
+    "given": "Andrew D"
+   },
+   {
+    "family": "Tumlin",
+    "given": "James A"
+   },
+   {
+    "family": "Trevino",
+    "given": "Sharon A"
+   },
+   {
+    "family": "Kimmel",
+    "given": "Paul L"
+   },
+   {
+    "family": "Seneff",
+    "given": "Michael G"
+   }
+  ],
+  "desc": "Padronizacao do teste de estresse com furosemida na lesao renal aguda"
+ },
+ "DerSimonian1986": {
+  "doi": "10.1016/0197-2456(86)90046-2",
+  "title": "Meta-analysis in clinical trials",
+  "journal": "Controlled Clinical Trials",
+  "year": 1986,
+  "volume": "7",
+  "issue": "3",
+  "page": "177-188",
+  "author": [
+   {
+    "family": "DerSimonian",
+    "given": "Rebecca"
+   },
+   {
+    "family": "Laird",
+    "given": "Nan"
+   }
+  ],
+  "desc": "Modelo de efeitos aleatorios"
+ },
+ "IntHout2014": {
+  "doi": "10.1186/1471-2288-14-25",
+  "title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method",
+  "journal": "BMC Medical Research Methodology",
+  "year": 2014,
+  "volume": "14",
+  "issue": "1",
+  "page": "25",
+  "author": [
+   {
+    "family": "IntHout",
+    "given": "Joanna"
+   },
+   {
+    "family": "Ioannidis",
+    "given": "John PA"
+   },
+   {
+    "family": "Borm",
+    "given": "George F"
+   }
+  ],
+  "desc": "Metodo Hartung-Knapp-Sidik-Jonkman"
+ },
+ "HigginsI2": {
+  "doi": "10.1136/bmj.327.7414.557",
+  "title": "Measuring inconsistency in meta-analyses",
+  "journal": "BMJ",
+  "year": 2003,
+  "volume": "327",
+  "issue": "7414",
+  "page": "557-560",
+  "author": [
+   {
+    "family": "Higgins",
+    "given": "Julian P T"
+   },
+   {
+    "family": "Thompson",
+    "given": "Simon G"
+   },
+   {
+    "family": "Deeks",
+    "given": "Jonathan J"
+   },
+   {
+    "family": "Altman",
+    "given": "Douglas G"
+   }
+  ],
+  "desc": "Estatistica I2"
+ },
+ "GRADEimprecision": {
+  "doi": "10.1016/j.jclinepi.2011.01.012",
+  "title": "GRADE guidelines 6. Rating the quality of evidence—imprecision",
+  "journal": "Journal of Clinical Epidemiology",
+  "year": 2011,
+  "volume": "64",
+  "issue": "12",
+  "page": "1283-1293",
+  "author": [
+   {
+    "family": "Guyatt",
+    "given": "Gordon H."
+   },
+   {
+    "family": "Oxman",
+    "given": "Andrew D."
+   },
+   {
+    "family": "Kunz",
+    "given": "Regina"
+   },
+   {
+    "family": "Brozek",
+    "given": "Jan"
+   },
+   {
+    "family": "Alonso-Coello",
+    "given": "Pablo"
+   },
+   {
+    "family": "Rind",
+    "given": "David"
+   },
+   {
+    "family": "Devereaux",
+    "given": "P.J."
+   },
+   {
+    "family": "Montori",
+    "given": "Victor M."
+   },
+   {
+    "family": "Freyschuss",
+    "given": "Bo"
+   },
+   {
+    "family": "Vist",
+    "given": "Gunn"
+   },
+   {
+    "family": "Jaeschke",
+    "given": "Roman"
+   },
+   {
+    "family": "Williams",
+    "given": "John W."
+   },
+   {
+    "family": "Murad",
+    "given": "Mohammad Hassan"
+   },
+   {
+    "family": "Sinclair",
+    "given": "David"
+   },
+   {
+    "family": "Falck-Ytter",
+    "given": "Yngve"
+   },
+   {
+    "family": "Meerpohl",
+    "given": "Joerg"
+   },
+   {
+    "family": "Whittington",
+    "given": "Craig"
+   },
+   {
+    "family": "Thorlund",
+    "given": "Kristian"
+   },
+   {
+    "family": "Andrews",
+    "given": "Jeff"
+   },
+   {
+    "family": "Schünemann",
+    "given": "Holger J."
+   }
+  ],
+  "desc": "GRADE: imprecisao"
+ }
+}

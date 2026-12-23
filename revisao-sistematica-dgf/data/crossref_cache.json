@@ -1,0 +1,867 @@
+{
+ "R0006": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1177/15269248261469262"
+ },
+ "R0014": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.3390/life16091567"
+ },
+ "R0018": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.21203/rs.3.rs-9724990/v1"
+ },
+ "R0019": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1186/s12871-026-04148-5"
+ },
+ "R0020": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/ija.ija_1519_25"
+ },
+ "R0024": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/petr.70414"
+ },
+ "R0035": {
+  "verified": true,
+  "title_match": 0.667,
+  "doi": "10.1001/jamanetworkopen.2026.47251"
+ },
+ "R0040": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1053/j.jvca.2026.05.049"
+ },
+ "R0045": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s11739-025-04021-2"
+ },
+ "R0048": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/petr.70319"
+ },
+ "R0052": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.isci.2025.114463"
+ },
+ "R0053": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/mat.0000000000002500"
+ },
+ "R0063": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/petr.70558"
+ },
+ "R0069": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1159/000552658"
+ },
+ "R0079": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.14740/jocmr6632"
+ },
+ "R0080": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/sja.sja_915_25"
+ },
+ "R0082": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.ekir.2026.107081"
+ },
+ "R0086": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/txd.0000000000001978"
+ },
+ "R0101": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.xkme.2026.101574"
+ },
+ "R0110": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.25258/ijpqa.16.8.61"
+ },
+ "R0116": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/bjoa.bjoa_76_25"
+ },
+ "R0120": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/txd.0000000000001687"
+ },
+ "R0128": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.33545/26648466.2025.v7.i1a.10"
+ },
+ "R0130": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s00467-024-06520-4"
+ },
+ "R0134": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/roaic.roaic_58_25"
+ },
+ "R0151": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1177/15269248251349757"
+ },
+ "R0152": {
+  "verified": true,
+  "title_match": 0.0,
+  "doi": "10.6002/ect.2025.0058"
+ },
+ "R0156": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1371/journal.pone.0320082"
+ },
+ "R0168": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/fs9.0000000000000245"
+ },
+ "R0171": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.24908/pocusj.v10i01.18260"
+ },
+ "R0181": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.kint.2023.09.032"
+ },
+ "R0191": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1213/ane.0000000000006932"
+ },
+ "R0196": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.bja.2024.08.008"
+ },
+ "R0199": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/singaporemedj.smj-2023-150"
+ },
+ "R0206": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2023.11.024"
+ },
+ "R0207": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.21203/rs.3.rs-3983305/v1"
+ },
+ "R0214": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.ajt.2024.05.020"
+ },
+ "R0221": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1038/s41598-024-75474-2"
+ },
+ "R0233": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s11255-023-03936-z"
+ },
+ "R0237": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.5812/numonthly-146899"
+ },
+ "R0240": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1503/cjs.006422"
+ },
+ "R0248": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.trre.2024.100834"
+ },
+ "R0257": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.7759/cureus.49813"
+ },
+ "R0260": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.47102/annals-acadmedsg.202367"
+ },
+ "R0268": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/s0140-6736(23)00642-6"
+ },
+ "R0280": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1177/15269248231164165"
+ },
+ "R0282": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2023.03.050"
+ },
+ "R0287": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.54875/jarss.2023.26056"
+ },
+ "R0291": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.21926/obm.transplant.2302181"
+ },
+ "R0294": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s00467-022-05690-3"
+ },
+ "R0309": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.3390/medicina59111931"
+ },
+ "R0314": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.ekir.2022.02.013"
+ },
+ "R0318": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.7759/cureus.28957"
+ },
+ "R0329": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/sja.sja_334_21"
+ },
+ "R0338": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.bjane.2021.08.015"
+ },
+ "R0339": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.3349/ymj.2022.63.4.380"
+ },
+ "R0364": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/iju.14772"
+ },
+ "R0379": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s12630-021-02130-y"
+ },
+ "R0381": {
+  "verified": true,
+  "title_match": 0.778,
+  "doi": "10.4103/iju.iju_239_21"
+ },
+ "R0386": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/joacp.joacp_23_20"
+ },
+ "R0396": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.23876/j.krcp.21.027"
+ },
+ "R0400": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/tri.13926"
+ },
+ "R0402": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2021.07.001"
+ },
+ "R0403": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R0411": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.21203/rs.3.rs-1090775/v1"
+ },
+ "R0415": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1038/s41390-020-01330-4"
+ },
+ "R0422": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/ctr.14489"
+ },
+ "R0429": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.7759/cureus.18247"
+ },
+ "R0431": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/aln.0000000000003887"
+ },
+ "R0452": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2020.05.018"
+ },
+ "R0454": {
+  "verified": true,
+  "title_match": 0.0,
+  "doi": "10.1016/j.bjan.2020.02.008"
+ },
+ "R0464": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s12630-020-01577-9"
+ },
+ "R0472": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1177/1526924820913505"
+ },
+ "R0478": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.6002/ect.2018.0328"
+ },
+ "R0484": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1177/1089253220901665"
+ },
+ "R0487": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1186/s12882-020-01961-z"
+ },
+ "R0490": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2020.01.166"
+ },
+ "R0508": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/ija.ija_605_20"
+ },
+ "R0522": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/ejca.ejca_2_19"
+ },
+ "R0528": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.18502/aacc.v5i3.1208"
+ },
+ "R0531": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.3390/jcm8070955"
+ },
+ "R0533": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1159/000495765"
+ },
+ "R0537": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.3390/jcm8101587"
+ },
+ "R0541": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1177/1526924819855357"
+ },
+ "R0542": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2019.03.050"
+ },
+ "R0548": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.3390/jcm8010080"
+ },
+ "R0561": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2019.03.010"
+ },
+ "R0569": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/petr.13198"
+ },
+ "R0573": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s12630-018-1118-y"
+ },
+ "R0574": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/ctr.13238"
+ },
+ "R0594": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2017.06.040"
+ },
+ "R0603": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1590/2175-8239-jbn-2018-0020"
+ },
+ "R0612": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.trre.2017.11.002"
+ },
+ "R0615": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1080/1354750x.2017.1387934"
+ },
+ "R0620": {
+  "verified": true,
+  "title_match": 0.818,
+  "doi": "10.1007/s00508-017-1180-4"
+ },
+ "R0628": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R0637": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1093/bja/aex163"
+ },
+ "R0644": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/pan.13201"
+ },
+ "R0646": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.14302/issn.2576-9359.jot-17-1807"
+ },
+ "R0653": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1093/ckj/sfx040"
+ },
+ "R0664": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R0665": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.15436/2377-1364.17.068"
+ },
+ "R0680": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2016.06.046"
+ },
+ "R0687": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1002/14651858.cd010741.pub2"
+ },
+ "R0698": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4236/ojots.2016.63003"
+ },
+ "R0703": {
+  "verified": true,
+  "title_match": 0.792,
+  "doi": "10.1213/ane.0000000000000419"
+ },
+ "R0713": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s00540-015-2046-4"
+ },
+ "R0720": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/0970-9185.155144"
+ },
+ "R0722": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/01819236-201543030-00005"
+ },
+ "R0741": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4285/jkstn.2015.29.4.194"
+ },
+ "R0759": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1007/s11255-014-0785-z"
+ },
+ "R0764": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4103/1319-2442.144246"
+ },
+ "R0818": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2012.03.058"
+ },
+ "R0821": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R0822": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2013.02.124"
+ },
+ "R0862": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2012.05.042"
+ },
+ "R0865": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1186/2008-2231-20-36"
+ },
+ "R0876": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R0910": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R0913": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/j.1399-0012.2011.01496.x"
+ },
+ "R0919": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1093/ndt/gfr017"
+ },
+ "R0922": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.ijsu.2011.04.010"
+ },
+ "R0940": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2010.01.057"
+ },
+ "R0941": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R0960": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1213/ane.0b013e3181d82ca8"
+ },
+ "R0961": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/j.transproceed.2010.08.042"
+ },
+ "R0974": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/tp.0b013e3181bc03ab"
+ },
+ "R0978": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.5457/ams.v38i1.35"
+ },
+ "R0981": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1590/s0034-70942009000200004"
+ },
+ "R1014": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1080/08860220802064770"
+ },
+ "R1027": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": "10.3760/cma.j.issn.1674-6090.2008.01.013"
+ },
+ "R1034": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1213/ane.0b013e3181732d64"
+ },
+ "R1070": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/j.1600-6143.2007.01744.x"
+ },
+ "R1079": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R1110": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1159/000093613"
+ },
+ "R1117": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1213/01.ane.0000150939.28904.81"
+ },
+ "R1120": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": "10.3760/cma.j.issn.0254-1785.2005.11.008"
+ },
+ "R1135": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.4097/kjae.2005.49.1.59"
+ },
+ "R1139": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/j.1432-2277.2005.00099.x"
+ },
+ "R1160": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": "10.22037/uj.v1i4.295"
+ },
+ "R1209": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R1305": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/00007890-200002270-00008"
+ },
+ "R1344": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/s0022-3468(98)90016-1"
+ },
+ "R1346": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/j.1399-0012.1998.tb01007.x"
+ },
+ "R1355": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1681/asn.v93473"
+ },
+ "R1378": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": "10.3760/cma.j.issn.0254-1785.1997.02.022"
+ },
+ "R1380": {
+  "verified": true,
+  "title_match": 0.345,
+  "doi": "10.1097/00007890-199706150-00015"
+ },
+ "R1400": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R1407": {
+  "verified": true,
+  "title_match": 0.824,
+  "doi": "10.1111/j.1399-0012.1995.tb00370.x"
+ },
+ "R1441": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/00007890-199204000-00014"
+ },
+ "R1481": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/j.1399-0012.1988.tb00492.x"
+ },
+ "R1491": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.3109/00365598709180310"
+ },
+ "R1493": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/00003246-198707000-00001"
+ },
+ "R1494": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/00007890-198712000-00012"
+ },
+ "R1501": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R1504": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/00007611-198608000-00013"
+ },
+ "R1510": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/00000658-198502000-00020"
+ },
+ "R1514": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R1528": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1097/00007890-198210000-00008"
+ },
+ "C001": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.5812/ircmj.68102"
+ },
+ "C002": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "C005": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1016/s0022-5347(17)49326-8"
+ },
+ "R0636": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "R0679": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/pan.12979"
+ },
+ "R1550": {
+  "verified": true,
+  "title_match": 1.0,
+  "doi": "10.1111/j.1464-410x.1975.tb06247.x"
+ },
+ "C004": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "C006": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "C008": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "C009": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "C011": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "C012": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "C013": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ },
+ "C014": {
+  "verified": false,
+  "title_match": 0.0,
+  "doi": null
+ }
+}

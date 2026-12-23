@@ -1,0 +1,370 @@
+[
+ {
+  "rid": "C001",
+  "title": "Treatment of Metabolic Acidosis in Altering Inflammatory Biomarkers in Renal Transplant Recipients; A Randomized Clinical Trial",
+  "authors": [
+   "Fathi, Mohammad",
+   "Massoudi, Nilofar",
+   "Alirezaei, Amirhesam",
+   "Bakhtiyari, Mahmood"
+  ],
+  "year": 2018,
+  "journal": "Iranian Red Crescent Medical Journal",
+  "doi": "10.5812/ircmj.68102",
+  "pmid": null,
+  "volume": null,
+  "issue": null,
+  "pages": null,
+  "journal_quartile": "Q3",
+  "quartile_source": "openalex_estimado_regua_corpus",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "citation searching: included in Imran 2024 and Jahangir 2021",
+  "quartile_estimate_detail": {
+   "batch_estimate": "Q3",
+   "citedness_2y": 0.14,
+   "percentile_vs_main_corpus": 0.252
+  }
+ },
+ {
+  "rid": "C002",
+  "title": "The effects of intraoperative normal saline versus lactated ringer solution on clinical outcomes and laboratory findings in renal transplant patients",
+  "authors": [
+   "Nuraei, Navid",
+   "Khajenouri, Reza",
+   "Soleimani, Mohammad",
+   "Dabbagh, Ali"
+  ],
+  "year": 2010,
+  "journal": "Tehran University Medical Journal",
+  "doi": null,
+  "pmid": null,
+  "volume": "68",
+  "issue": "4",
+  "pages": "243-249",
+  "journal_quartile": "Q3",
+  "quartile_source": "openalex_estimado_regua_corpus",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "citation searching: included in Imran 2024",
+  "quartile_estimate_detail": {
+   "batch_estimate": "Q3",
+   "citedness_2y": 0.22,
+   "percentile_vs_main_corpus": 0.274
+  }
+ },
+ {
+  "rid": "C003",
+  "title": "Reduction of acute tubular necrosis (ATN) by furosemide and steroids in cadaveric kidney recovery.",
+  "authors": [
+   "McCabe, R",
+   "Stevens, L E",
+   "Subramamian, A",
+   "Lattes, C",
+   "Hashim, G M"
+  ],
+  "year": 1975,
+  "journal": "American journal of surgery",
+  "doi": "10.1016/0002-9610(75)90232-9",
+  "pmid": "1091177",
+  "volume": "129",
+  "issue": "3",
+  "pages": "246-248",
+  "journal_quartile": "Q1",
+  "quartile_source": "scimago2024",
+  "quality_gate_pass": true,
+  "source_database": "citation_searching",
+  "found_via": "citation searching: included in Sandal 2018",
+  "quartile_estimate_detail": null
+ },
+ {
+  "rid": "C004",
+  "title": "Biologic, pathologic, and radiologic studies of cadaver kidneys preserved in Collins' solution.",
+  "authors": [
+   "Kreis, H",
+   "Noël, L H",
+   "Moreau, J F",
+   "Barbanel, C",
+   "Crosnier, J"
+  ],
+  "year": 1977,
+  "journal": "Transplantation proceedings",
+  "doi": null,
+  "pmid": "331599",
+  "volume": "9",
+  "issue": "3",
+  "pages": "1611-1616",
+  "journal_quartile": "Q3",
+  "quartile_source": "scimago2024",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "citation searching: included in Sandal 2018",
+  "quartile_estimate_detail": null
+ },
+ {
+  "rid": "C005",
+  "title": "Effect of Furosemide on Dialysis Requirement Following Cadaveric Kidney Transplantation",
+  "authors": [
+   "Lachance, Steven L.",
+   "Barry, John M."
+  ],
+  "year": 1985,
+  "journal": "The Journal of Urology",
+  "doi": "10.1016/s0022-5347(17)49326-8",
+  "pmid": null,
+  "volume": "133",
+  "issue": "6",
+  "pages": "950-951",
+  "journal_quartile": "Q3",
+  "quartile_source": "openalex_estimado_regua_corpus",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "citation searching: included in Sandal 2018",
+  "quartile_estimate_detail": {
+   "batch_estimate": "Q2",
+   "citedness_2y": 0.59,
+   "percentile_vs_main_corpus": 0.394
+  }
+ },
+ {
+  "rid": "C006",
+  "title": "A comparative study of impact of infusion of Ringer's Lactate solution versus normal saline on acid-base balance and serum electrolytes during live related renal transplantation",
+  "authors": [
+   "Modi, MP",
+   "Vora, KS",
+   "Parikh, GP",
+   "Shah, VR"
+  ],
+  "year": 2012,
+  "journal": "Saudi Journal of Kidney Diseases and Transplantation",
+  "doi": null,
+  "pmid": "22237237",
+  "volume": "23",
+  "issue": "1",
+  "pages": "135-7",
+  "journal_quartile": "Q3",
+  "quartile_source": "openalex_estimado_regua_corpus",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "Imran 2024; Jahangir 2021; Wan 2025",
+  "quartile_estimate_detail": {
+   "batch_estimate": "Q1",
+   "citedness_2y": 0.95,
+   "percentile_vs_main_corpus": 0.465
+  },
+  "metadata_source": "PubMed (esummary)",
+  "retrieval": "nao_recuperado: Saudi J Kidney Dis Transpl 2012;23(1):135-7 (PMID 22237237); carta sem resumo"
+ },
+ {
+  "rid": "C007",
+  "title": "Use of diuretic agents during oliguria after renal transplantation",
+  "authors": [
+   "Anderson, CF",
+   "O'Kane, HO",
+   "Shorter, RG",
+   "Johnson, WJ",
+   "Hallenbeck, GA"
+  ],
+  "year": 1970,
+  "journal": "Surgery",
+  "doi": null,
+  "pmid": "4903929",
+  "volume": "67",
+  "issue": "2",
+  "pages": "249-54",
+  "journal_quartile": "Q1",
+  "quartile_source": "scimago2024",
+  "quality_gate_pass": true,
+  "source_database": "citation_searching",
+  "found_via": "Sandal 2018",
+  "quartile_estimate_detail": null,
+  "metadata_source": "PubMed (esummary)",
+  "retrieval": "nao_recuperado: Surgery 1970;67(2):249-54 (PMID 4903929); sem resumo"
+ },
+ {
+  "rid": "C008",
+  "title": "Effect of mannitol and furosemide on kidney function postoperatively after renal transplantation in a double blind randomized study",
+  "authors": [
+   "Diderich, PNM",
+   "Lameijer, LDF",
+   "Westbroek, DL"
+  ],
+  "year": 1978,
+  "journal": "Kidney International",
+  "doi": null,
+  "pmid": null,
+  "volume": "13",
+  "issue": null,
+  "pages": "336",
+  "journal_quartile": "Q1",
+  "quartile_source": "openalex_estimado_regua_corpus",
+  "quality_gate_pass": true,
+  "source_database": "citation_searching",
+  "found_via": "Sandal 2018",
+  "quartile_estimate_detail": {
+   "batch_estimate": "Q1",
+   "citedness_2y": 9.63,
+   "percentile_vs_main_corpus": 0.98
+  },
+  "metadata_source": "lista de referencias de Sandal 2018 (ref. 42)",
+  "retrieval": "nao_recuperado: Kidney Int 1978;13:336 (citacao de pagina unica, possivelmente resumo de congresso); nao localizado no PubMed, Europe PMC ou OpenAlex"
+ },
+ {
+  "rid": "C009",
+  "title": "Failure of furosemide to reduce dialysis requirement after cadaver kidney transplantation",
+  "authors": [
+   "Barry, JM",
+   "Bennett, WM"
+  ],
+  "year": 1980,
+  "journal": "Dialysis & Transplantation",
+  "doi": null,
+  "pmid": null,
+  "volume": "9",
+  "issue": null,
+  "pages": "553",
+  "journal_quartile": "Q4",
+  "quartile_source": "openalex_estimado_regua_corpus",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "Sandal 2018",
+  "quartile_estimate_detail": {
+   "batch_estimate": "Q4",
+   "citedness_2y": 0.0,
+   "percentile_vs_main_corpus": 0.223
+  },
+  "metadata_source": "lista de referencias de Sandal 2018 (ref. 24)",
+  "retrieval": "nao_recuperado: Dialysis and Transplantation 1980;9:553; sem resumo"
+ },
+ {
+  "rid": "C010",
+  "title": "Effect of furosemide and/or mannitol on the immediate function of preserved cadaver kidneys. A prospective double blind and randomized study: Preliminary observations",
+  "authors": [
+   "Kaplan, MP",
+   "Toledo-Pereyra, LH",
+   "Pietroski, R"
+  ],
+  "year": 1986,
+  "journal": "Transplantation Proceedings",
+  "doi": null,
+  "pmid": null,
+  "volume": "18",
+  "issue": null,
+  "pages": "504-505",
+  "journal_quartile": "Q3",
+  "quartile_source": "scimago2024",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "Sandal 2018",
+  "quartile_estimate_detail": null,
+  "metadata_source": "lista de referencias de Sandal 2018 (ref. 26)",
+  "retrieval": "nao_recuperado: Transplant Proc 1986;18:504-5; nao localizado"
+ },
+ {
+  "rid": "C011",
+  "title": "Dopamine and furosemide infusion for prevention of post-transplant oliguric renal failure",
+  "authors": [
+   "Baquero, A",
+   "Morris, M",
+   "Om, A"
+  ],
+  "year": 1987,
+  "journal": "Dialysis & Transplantation",
+  "doi": null,
+  "pmid": null,
+  "volume": "16",
+  "issue": null,
+  "pages": "327-331",
+  "journal_quartile": "Q4",
+  "quartile_source": "openalex_estimado_regua_corpus",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "Sandal 2018",
+  "quartile_estimate_detail": {
+   "batch_estimate": "Q4",
+   "citedness_2y": 0.0,
+   "percentile_vs_main_corpus": 0.223
+  },
+  "metadata_source": "lista de referencias de Sandal 2018 (ref. 27)",
+  "retrieval": "nao_recuperado: Dialysis and Transplantation 1987;16:327-31; nao localizado"
+ },
+ {
+  "rid": "C012",
+  "title": "Minnesota-ALG, forced diuresis, careful control of hydration, virus infection prophylaxis and dopamine infusion in human renal transplantation",
+  "authors": [
+   "Jørgensen, KA",
+   "Rohr, N",
+   "Elbirk, A",
+   "Svendsen, V",
+   "Birkeland, SA"
+  ],
+  "year": 1992,
+  "journal": "Transplantation Proceedings",
+  "doi": null,
+  "pmid": "1539317",
+  "volume": "24",
+  "issue": "1",
+  "pages": "358-9",
+  "journal_quartile": "Q3",
+  "quartile_source": "scimago2024",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "Sandal 2018",
+  "quartile_estimate_detail": null,
+  "metadata_source": "PubMed (esummary)",
+  "retrieval": "nao_recuperado: Transplant Proc 1992;24(1):358-9 (PMID 1539317); sem resumo"
+ },
+ {
+  "rid": "C013",
+  "title": "Early postoperative urine flow predicts delayed graft function irrespective of diuretic use",
+  "authors": [
+   "Bhandari, S",
+   "Eisinger, D",
+   "Eris, J"
+  ],
+  "year": 2004,
+  "journal": "Journal of Applied Research",
+  "doi": null,
+  "pmid": null,
+  "volume": "4",
+  "issue": null,
+  "pages": "173-179",
+  "journal_quartile": "Unknown",
+  "quartile_source": "sem_metrica",
+  "quality_gate_pass": true,
+  "source_database": "citation_searching",
+  "found_via": "Sandal 2018",
+  "quartile_estimate_detail": null,
+  "metadata_source": "lista de referencias de Sandal 2018 (ref. 36)",
+  "retrieval": "nao_recuperado: Journal of Applied Research 2004;4:173-9; nao localizado"
+ },
+ {
+  "rid": "C014",
+  "title": "Effects of different methods of diuresis on renal function of patients receiving kidney transplantation: A randomized, controlled, double-blind trial",
+  "authors": [
+   "Lahsaee, M",
+   "Kamalipour, H",
+   "Ghahremaninejad, F",
+   "Kamali, K"
+  ],
+  "year": 2012,
+  "journal": "Anaesthesia, Pain & Intensive Care",
+  "doi": null,
+  "pmid": null,
+  "volume": "16",
+  "issue": null,
+  "pages": "147-151",
+  "journal_quartile": "Q3",
+  "quartile_source": "openalex_estimado_regua_corpus",
+  "quality_gate_pass": false,
+  "source_database": "citation_searching",
+  "found_via": "Sandal 2018",
+  "quartile_estimate_detail": {
+   "batch_estimate": "Q2",
+   "citedness_2y": 0.74,
+   "percentile_vs_main_corpus": 0.427
+  },
+  "metadata_source": "lista de referencias de Sandal 2018 (ref. 32)",
+  "retrieval": "nao_recuperado: Anaesthesia, Pain and Intensive Care 2012;16:147-51; nao localizado"
+ }
+]

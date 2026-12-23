@@ -17,52 +17,55 @@
   "include|exclude": 1
  },
  "final": {
-  "include": 158,
-  "exclude": 95,
-  "unclear": 32,
-  "pendente": 10
+  "include": 163,
+  "exclude": 98,
+  "unclear": 34
  },
  "decided_by": {
-  "consenso": 283,
-  "discordante": 10,
-  "consenso+sem_resumo_nem_texto": 2
+  "consenso": 281,
+  "terceiro_revisor": 9,
+  "terceiro_revisor+sem_resumo_nem_texto": 1,
+  "terceiro_revisor_fonte_secundaria": 3,
+  "consenso+sem_resumo_nem_texto": 1
  },
  "exclusion_reasons": {
-  "X2_intervention": 38,
-  "X5_publication_type": 28,
+  "X2_intervention": 39,
+  "X5_publication_type": 29,
   "X4_outcome": 8,
   "X6_timing": 1,
-  "X3_no_comparison": 13,
+  "X3_no_comparison": 14,
   "X8_duplicate": 2,
   "X1_population": 3,
   "X7_donor": 2
  },
  "included_by_basis": {
-  "abstract": 98,
-  "fulltext": 60
+  "abstract": 100,
+  "fulltext": 60,
+  "title_only+secondary_review": 1,
+  "abstract+secondary_review": 2
  },
  "included_by_text_source": {
-  "apenas_resumo": 98,
+  "apenas_resumo": 103,
   "europepmc_oa": 40,
   "corpus_referencia": 13,
   "envio_usuario": 7
  },
  "included_by_type": {
-  "NRSI_retrospective": 65,
-  "RCT": 49,
+  "NRSI_retrospective": 68,
+  "RCT": 50,
   "SR_MA": 13,
-  "before_after": 7,
+  "before_after": 8,
   "NRSI_prospective": 21,
   "prognostic_accuracy": 2,
   "other": 1
  },
  "included_by_quartile": {
-  "Q3": 39,
-  "Q1": 67,
-  "Unknown": 4,
-  "Q2": 32,
-  "Q4": 15,
+  "Q3": 40,
+  "Q1": 68,
+  "Unknown": 5,
+  "Q2": 33,
+  "Q4": 16,
   "null": 1
  },
- "n_discordant_pending": 10
+ "n_discordant_pending": 0
 }

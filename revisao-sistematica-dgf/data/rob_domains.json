@@ -1,0 +1,2897 @@
+[
+ {
+  "rid": "C001",
+  "key": "Fathi2018Treatment",
+  "label": "Fathi 2018",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "C002",
+  "key": "Nuraei2010The",
+  "label": "Nuraei, Navid 2010",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "C004",
+  "key": "Kreis1977Biologic",
+  "label": "Kreis H 1977",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Baixo",
+   "D4": "Grave",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "C005",
+  "key": "Lachance1985Effect",
+  "label": "Lachance, Steven L. 1985",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Alto",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "quase-randomizado",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "C006",
+  "key": "Modi2012A",
+  "label": "Modi MP 2012",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "C008",
+  "key": "Diderich1978Effect",
+  "label": "Diderich PNM 1978",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Alto",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "C009",
+  "key": "Barry1980Failure",
+  "label": "Barry JM 1980",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "C011",
+  "key": "Baquero1987Dopamine",
+  "label": "Baquero A 1987",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "C012",
+  "key": "Jorgensen1992MinnesotaALG",
+  "label": "Jørgensen KA 1992",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "C013",
+  "key": "Bhandari2004Early",
+  "label": "Bhandari S 2004",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "C014",
+  "key": "Lahsaee2012Effects",
+  "label": "Lahsaee M 2012",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Alto",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "R0006",
+  "key": "DeRosa2026Acute",
+  "label": "DeRosa 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Grave",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0014",
+  "key": "Varga2026BaselineReferenced",
+  "label": "Varga 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Moderado",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Moderado",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0018",
+  "key": "Kumar2026Comparisonb",
+  "label": "Kumar 2026",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0019",
+  "key": "Kumar2026Comparison",
+  "label": "Kumar 2026",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Alto",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0020",
+  "key": "Aditya2026Comparison",
+  "label": "Aditya 2026",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Alto",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0024",
+  "key": "Donmez2026Do",
+  "label": "Donmez 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0035",
+  "key": "Girerd2026Eplerenone",
+  "label": "Girerd 2026",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Baixo"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0040",
+  "key": "Vu2026GoalDirected",
+  "label": "Vu 2026",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0045",
+  "key": "Laici2026Impact",
+  "label": "Laici 2026",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0048",
+  "key": "AlAlawyat2026Impact",
+  "label": "Al Alawyat 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Grave",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0052",
+  "key": "Zhang2026Intraoperative",
+  "label": "Zhang Y 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Grave",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0053",
+  "key": "Chang2026Intraoperative",
+  "label": "Chang 2026",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Sem informação",
+   "I4": "Sem informação",
+   "I7": "Sem informação",
+   "I9": "Sem informação",
+   "I11": "Sem informação",
+   "I13": "Sem informação",
+   "I15": "Sem informação"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0063",
+  "key": "Chen2026PeriReperfusion",
+  "label": "Chen 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0069",
+  "key": "SosaBarrios2026PointofCare",
+  "label": "Sosa Barrios 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Baixo",
+   "D3": "Moderado",
+   "D4": "Baixo",
+   "D5": "Grave",
+   "D6": "Moderado"
+  },
+  "design": "antes-depois",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0079",
+  "key": "Le2026Pulse",
+  "label": "Le 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0080",
+  "key": "Gupta2026Pulse",
+  "label": "Gupta 2026",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Algumas preocupações",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0082",
+  "key": "Sawasdichai2026Randomized",
+  "label": "Sawasdichai 2026",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Alto",
+   "D3": "Alto",
+   "D4": "Algumas preocupações",
+   "D5": "Baixo"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0086",
+  "key": "Manfro2026Ringer",
+  "label": "Manfro 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Moderado",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "antes-depois",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0101",
+  "key": "Fernandes2026Timing",
+  "label": "Fernandes 2026",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Moderado",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0110",
+  "key": "Toshniwal2025A",
+  "label": "Toshniwal 2025",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0116",
+  "key": "Kurniawaty2025Association",
+  "label": "Kurniawaty 2025",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0120",
+  "key": "Wan2025Balanced",
+  "label": "Wan 2025",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Parcial",
+   "I4": "Parcial",
+   "I7": "Não",
+   "I9": "Sim",
+   "I11": "Sim",
+   "I13": "Sim",
+   "I15": "Não"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0128",
+  "key": "Yousif2025Effect",
+  "label": "Yousif 2025",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0130",
+  "key": "Zhang2025Effect",
+  "label": "Zhang 2025",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Moderado",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0134",
+  "key": "Fahmy2025Extravascular",
+  "label": "Fahmy 2025",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0151",
+  "key": "Pulver2025Outcomes",
+  "label": "Pulver 2025",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0152",
+  "key": "Botea2025Pediatric",
+  "label": "Botea LM 2025",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0156",
+  "key": "Chang2025Plasmalyte",
+  "label": "Chang 2025",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Parcial",
+   "I4": "Não",
+   "I7": "Não",
+   "I9": "Sim",
+   "I11": "Sim",
+   "I13": "Não",
+   "I15": "Sim"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0168",
+  "key": "Masri2025The",
+  "label": "Masri 2025",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0171",
+  "key": "Beltramino2025The",
+  "label": "Beltramino 2025",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Crítico",
+   "D3": "Moderado",
+   "D4": "Baixo",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0181",
+  "key": "Hayes2024A",
+  "label": "Hayes 2024",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Baixo"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0191",
+  "key": "CarvalhoPereira2024Balanced",
+  "label": "Carvalho Pereira 2024",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Sem informação",
+   "I4": "Sem informação",
+   "I7": "Sem informação",
+   "I9": "Sem informação",
+   "I11": "Sem informação",
+   "I13": "Sem informação",
+   "I15": "Sem informação"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0196",
+  "key": "Chang2024Comparative",
+  "label": "Chang 2024",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Sim",
+   "I4": "Não",
+   "I7": "Não",
+   "I9": "Sim",
+   "I11": "Sim",
+   "I13": "Parcial",
+   "I15": "Parcial"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0199",
+  "key": "Yang2024Comparison",
+  "label": "Yang 2024",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0206",
+  "key": "Ghozloujeh2024Diuretic",
+  "label": "Ghozloujeh 2024",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Crítico",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0207",
+  "key": "Aleysae2024Do",
+  "label": "Aleysae 2024",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Baixo",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0214",
+  "key": "Malyala2024Establishing",
+  "label": "Malyala 2024",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0221",
+  "key": "Ahn2024Intraoperative",
+  "label": "Ahn 2024",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0233",
+  "key": "Imran2024Perioperative",
+  "label": "Imran 2024",
+  "tool": "AMSTAR-2",
+  "overall": "Baixa",
+  "domains": {
+   "I2": "Parcial",
+   "I4": "Parcial",
+   "I7": "Não",
+   "I9": "Sim",
+   "I11": "Sim",
+   "I13": "Parcial",
+   "I15": "Parcial"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0237",
+  "key": "Hashemian2024Predictors",
+  "label": "Hashemian 2024",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0240",
+  "key": "Levine2024Prospective",
+  "label": "Levine 2024",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Baixo",
+   "D6": "Grave"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0248",
+  "key": "Klonarakis2024The",
+  "label": "Klonarakis 2024",
+  "tool": "AMSTAR-2",
+  "overall": "Baixa",
+  "domains": {
+   "I2": "Parcial",
+   "I4": "Parcial",
+   "I7": "Não",
+   "I9": "Sim",
+   "I11": "Sim",
+   "I13": "Sim",
+   "I15": "Sim"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0257",
+  "key": "Medeiros2023A",
+  "label": "Medeiros 2023",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0260",
+  "key": "Choo2023A",
+  "label": "Choo 2023",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Parcial",
+   "I4": "Sem informação",
+   "I7": "Sem informação",
+   "I9": "Sem informação",
+   "I11": "Sem informação",
+   "I13": "Sim",
+   "I15": "Sem informação"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0268",
+  "key": "Collins2023Balanced",
+  "label": "Collins MG 2023",
+  "tool": "RoB 2",
+  "overall": "Baixo",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Baixo"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0280",
+  "key": "Fabes2023GoalDirected",
+  "label": "Fabes 2023",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0282",
+  "key": "Lin2023Intraoperative",
+  "label": "Lin 2023",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0287",
+  "key": "Bajraktari2023Mean",
+  "label": "Bajraktari 2023",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0291",
+  "key": "Szempruch2023Normal",
+  "label": "Szempruch 2023",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0294",
+  "key": "Wyatt2023Perioperative",
+  "label": "Wyatt 2023",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Grave",
+   "D3": "Baixo",
+   "D4": "Grave",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0309",
+  "key": "Bura2023The",
+  "label": "Bura 2023",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Grave",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0314",
+  "key": "Dupont2022A",
+  "label": "Dupont 2022",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Grave",
+   "D5": "Baixo",
+   "D6": "Grave"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0318",
+  "key": "Rajmohan2022Anesthetic",
+  "label": "Rajmohan 2022",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Moderado",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0329",
+  "key": "ALKouny2022Crystalloid",
+  "label": "ALKouny 2022",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0338",
+  "key": "doNascimentoJunior2022Effects",
+  "label": "do Nascimento Junior 2022",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0339",
+  "key": "Jung2022Effects",
+  "label": "Jung 2022",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0364",
+  "key": "Nishimura2022Relevance",
+  "label": "Nishimura 2022",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0379",
+  "key": "Kannan2022The",
+  "label": "Kannan 2022",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Alto",
+   "D3": "Alto",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0381",
+  "key": "Singh2022Timing",
+  "label": "Singh 2022",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Alto",
+   "D3": "Alto",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0386",
+  "key": "Goyal2021A",
+  "label": "Goyal 2021",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Alto",
+   "D3": "Baixo",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0396",
+  "key": "Jahangir2021Comparison",
+  "label": "Jahangir 2021",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Não",
+   "I4": "Não",
+   "I7": "Não",
+   "I9": "Parcial",
+   "I11": "Não",
+   "I13": "Não",
+   "I15": "Não"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0400",
+  "key": "Jia2021Early",
+  "label": "Jia 2021",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Grave",
+   "D3": "Moderado",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0402",
+  "key": "Laar2021Effect",
+  "label": "van de Laar 2021",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Sem informação",
+   "I4": "Sem informação",
+   "I7": "Sem informação",
+   "I9": "Sem informação",
+   "I11": "Sem informação",
+   "I13": "Sem informação",
+   "I15": "Sem informação"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0403",
+  "key": "Zhang2021Effectiveness",
+  "label": "Zhang 2021",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0411",
+  "key": "Gwon2021Excessive",
+  "label": "Gwon 2021",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Sem informação",
+   "D2": "Grave",
+   "D3": "Grave",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0415",
+  "key": "PornFeldman2021Fluid",
+  "label": "Porn-Feldman 2021",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Crítico",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0422",
+  "key": "Harbell2021Intraoperative",
+  "label": "Harbell 2021",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0429",
+  "key": "Saini2021Normal",
+  "label": "Saini 2021",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0431",
+  "key": "Kolodzie2021Perioperative",
+  "label": "Kolodzie 2021",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0452",
+  "key": "Teblick2020Does",
+  "label": "Téblick 2020",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0454",
+  "key": "DeCassai2020Pulse",
+  "label": "De Cassai 2020",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0464",
+  "key": "Nesseler2020Association",
+  "label": "Nesseler 2020",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Grave",
+   "D3": "Baixo",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0472",
+  "key": "Baar2020Early",
+  "label": "Baar 2020",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Grave",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0478",
+  "key": "Pourfakhr2020Half",
+  "label": "Pourfakhr 2020",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Algumas preocupações",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0484",
+  "key": "Efune2020Intravenous",
+  "label": "Efune 2020",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Baixo",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0487",
+  "key": "Reiterer2020Mannitol",
+  "label": "Reiterer 2020",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Baixo",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0490",
+  "key": "Kinoshita2020Optimizing",
+  "label": "Kinoshita 2020",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0508",
+  "key": "Kaur2020To",
+  "label": "Kaur 2020",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0522",
+  "key": "Mohammed2019Comparative",
+  "label": "Mohammed 2019",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0528",
+  "key": "Pourfakhr2019Effects",
+  "label": "Pourfakhr 2019",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0531",
+  "key": "Go2019Exposure",
+  "label": "Go 2019",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0533",
+  "key": "Udomkarnjananun2019Furosemide",
+  "label": "Udomkarnjananun 2019",
+  "tool": "QUADAS-2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Incerto",
+   "D2": "Alto",
+   "D3": "Incerto",
+   "D4": "Incerto"
+  },
+  "design": "acurácia prognóstica",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0537",
+  "key": "NieuwenhuijsMoeke2019Intraoperative",
+  "label": "Nieuwenhuijs-Moeke 2019",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0541",
+  "key": "Kaufmann2019Modifiable",
+  "label": "Kaufmann 2019",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0542",
+  "key": "Arslantas2019Normal",
+  "label": "Arslantas 2019",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Sem informação",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0548",
+  "key": "Cavaleri2019Perioperative",
+  "label": "Cavaleri 2019",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Moderado",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Grave"
+  },
+  "design": "antes-depois",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0561",
+  "key": "Smudla2019Systolic",
+  "label": "Smudla 2019",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Crítico",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0569",
+  "key": "Goh2018A",
+  "label": "Goh 2018",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0573",
+  "key": "Corbella2018Cardiac",
+  "label": "Corbella 2018",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Algumas preocupações",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0574",
+  "key": "Adelmann2018Central",
+  "label": "Adelmann 2018",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0594",
+  "key": "GonzalezCastro2018Influence",
+  "label": "González-Castro 2018",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0603",
+  "key": "Freitas2018Perioperative",
+  "label": "Freitas MHB 2018",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0612",
+  "key": "Sandal2018The",
+  "label": "Sandal 2018",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Não",
+   "I4": "Parcial",
+   "I7": "Não",
+   "I9": "Não",
+   "I11": "Não",
+   "I13": "Sim",
+   "I15": "Não"
+  },
+  "design": "revisão sistemática",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0615",
+  "key": "McMahon2018The",
+  "label": "McMahon 2018",
+  "tool": "QUADAS-2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Incerto",
+   "D2": "Alto",
+   "D3": "Incerto",
+   "D4": "Incerto"
+  },
+  "design": "acurácia prognóstica",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0620",
+  "key": "Pfortmueller2017Acetatebuffered",
+  "label": "Pfortmueller 2017",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Baixo",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0628",
+  "key": "Zomorrodi2017Bolus",
+  "label": "Zomorrodi 2017",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0636",
+  "key": "Kanithi2017Effect",
+  "label": "Kanithi 2017",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "R0637",
+  "key": "Weinberg2017Effects",
+  "label": "Weinberg L 2017",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Algumas preocupações",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0644",
+  "key": "Michelet2017Intraoperative",
+  "label": "Michelet 2017",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0646",
+  "key": "Schutt2017Living",
+  "label": "Schutt 2017",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0653",
+  "key": "Adwaney2017Perioperative",
+  "label": "Adwaney 2017",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Grave",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "antes-depois",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0664",
+  "key": "Etezadi2017The",
+  "label": "Etezadi F 2017",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Alto",
+   "D3": "Alto",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0665",
+  "key": "Mijovska2017The",
+  "label": "Mijovska (citation prints 'Mijovska, Maja Mojsova') 2017",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0679",
+  "key": "Taylor2016Intraoperative",
+  "label": "Taylor 2016",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Baixo",
+   "D4": "Grave",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_plus_secondary_review"
+ },
+ {
+  "rid": "R0680",
+  "key": "Collange2016Intraoperative",
+  "label": "Collange 2016",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Baixo",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Grave"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0687",
+  "key": "Wan2016Normal",
+  "label": "Wan 2016",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Parcial",
+   "I4": "Sem informação",
+   "I7": "Sem informação",
+   "I9": "Parcial",
+   "I11": "Sem informação",
+   "I13": "Sem informação",
+   "I15": "Sem informação"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0698",
+  "key": "Whiteley2016The",
+  "label": "Whiteley 2016",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0703",
+  "key": "Potura2015An",
+  "label": "Potura 2015",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0713",
+  "key": "Srivastava2015Effect",
+  "label": "Srivastava 2015",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Grave",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0720",
+  "key": "Aulakh2015Influence",
+  "label": "Aulakh 2015",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Baixo",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0722",
+  "key": "TrujilloZea2015Lactated",
+  "label": "Trujillo-Zea 2015",
+  "tool": "AMSTAR-2",
+  "overall": "Criticamente baixa",
+  "domains": {
+   "I2": "Sem informação",
+   "I4": "Sem informação",
+   "I7": "Sem informação",
+   "I9": "Sem informação",
+   "I11": "Sem informação",
+   "I13": "Sem informação",
+   "I15": "Sem informação"
+  },
+  "design": "revisão sistemática com metanálise",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0741",
+  "key": "Kim2015The",
+  "label": "Kim 2015",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0759",
+  "key": "Abdallah2014Comparison",
+  "label": "Abdallah 2014",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0764",
+  "key": "Shah2014Effect",
+  "label": "Shah 2014",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0818",
+  "key": "GingellLittlejohn2013Belowtarget",
+  "label": "Gingell-Littlejohn 2013",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Grave",
+   "D3": "Baixo",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0821",
+  "key": "Liu2013Comparison",
+  "label": "Liu 2013",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Sem informação",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0822",
+  "key": "Kim2013Comparison",
+  "label": "Kim SY 2013",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0862",
+  "key": "Campos2012Do",
+  "label": "Campos 2012",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Baixo",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0865",
+  "key": "Etezadi2012Effects",
+  "label": "Etezadi 2012",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Alto",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0876",
+  "key": "We2012Perioperative",
+  "label": "We 2012",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0910",
+  "key": "Ghorbani2011HalfSaline",
+  "label": "Ghorbani A 2011",
+  "tool": "RoB 2",
+  "overall": "Alto",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Alto",
+   "D3": "Alto",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0913",
+  "key": "Gueutin2011Hydration",
+  "label": "Gueutin 2011",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Grave",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0919",
+  "key": "Hokema2011Is",
+  "label": "Hokema 2011",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0922",
+  "key": "Hanif2011Outcome",
+  "label": "Hanif 2011",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Baixo",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0940",
+  "key": "Brauer2010Effect",
+  "label": "Brauer 2010",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Sem informação",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0941",
+  "key": "Wu2010Effects",
+  "label": "Wu 2010",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0960",
+  "key": "Othman2010The",
+  "label": "Othman 2010",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0961",
+  "key": "Bacchi2010The",
+  "label": "Bacchi 2010",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0974",
+  "key": "Kikic2009Effect",
+  "label": "Kikić 2009",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Baixo",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R0978",
+  "key": "Imamovic2009IMPACT",
+  "label": "Imamović 2009",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Crítico",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R0981",
+  "key": "Hirata2009Influence",
+  "label": "Hirata 2009",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1014",
+  "key": "Khajavi2008Effects",
+  "label": "Khajavi 2008",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R1027",
+  "key": "Liang2008Perioperative",
+  "label": "梁思敏 (Liang Simin; romanised by the extractor) 2008",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1034",
+  "key": "Hadimioglu2008The",
+  "label": "Hadimioglu 2008",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Baixo",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "fulltext"
+ },
+ {
+  "rid": "R1070",
+  "key": "Snoeijs2007Recipient",
+  "label": "Snoeijs 2007",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1079",
+  "key": "Liang2007Usage",
+  "label": "Liang 2007",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1110",
+  "key": "vanBiesen2006The",
+  "label": "van Biesen 2006",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1117",
+  "key": "OMalley2005A",
+  "label": "O'Malley 2005",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1120",
+  "key": "Zeng2005Analysis",
+  "label": "Zeng Li 2005",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1135",
+  "key": "Cho2005Fluid",
+  "label": "Cho 2005",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1139",
+  "key": "Fontana2005Impact",
+  "label": "Fontana 2005",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1160",
+  "key": "Razzaghi2004A",
+  "label": "Razzaghi 2004",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1209",
+  "key": "Ferris2003Early",
+  "label": "Ferris 2003",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Grave",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1305",
+  "key": "VanBiesen2000Peritoneal",
+  "label": "Van Biesen 2000",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1344",
+  "key": "Talbot1998Early",
+  "label": "Talbot 1998",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Baixo",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1346",
+  "key": "Toth1998Effect",
+  "label": "Tóth 1998",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Grave"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1355",
+  "key": "VanLoo1998Pretransplantation",
+  "label": "Van Loo 1998",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Sem informação"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1378",
+  "key": "Zheng1997Relationship",
+  "label": "郑克立 (Zheng Keli; romanisation by extractor) 1997",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Grave"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1380",
+  "key": "Koning1997Risk",
+  "label": "Koning, O H 1997",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Moderado",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1400",
+  "key": "Abramowicz1996Prevention",
+  "label": "Abramowicz 1996",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1407",
+  "key": "Gianello1995Effect",
+  "label": "Gianello 1995",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1441",
+  "key": "Dawidson1992Intraoperative",
+  "label": "Dawidson 1992",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1481",
+  "key": "Shackleton1988Effect",
+  "label": "Shackleton 1988",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Baixo",
+   "D3": "Baixo",
+   "D4": "Baixo",
+   "D5": "Moderado",
+   "D6": "Moderado"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1491",
+  "key": "Thomsen1987Influence",
+  "label": "Thomsen 1987",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1493",
+  "key": "Dawidson1987Intravascular",
+  "label": "Dawidson I 1987",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Baixo",
+   "D5": "Algumas preocupações"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1494",
+  "key": "vanValenberg1987Mannitol",
+  "label": "van Valenberg PL 1987",
+  "tool": "RoB 2",
+  "overall": "Algumas preocupações",
+  "domains": {
+   "D1": "Algumas preocupações",
+   "D2": "Algumas preocupações",
+   "D3": "Algumas preocupações",
+   "D4": "Algumas preocupações",
+   "D5": "Algumas preocupações"
+  },
+  "design": "acurácia prognóstica",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1501",
+  "key": "Carlier1986Anesthetic",
+  "label": "Carlier 1986",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1504",
+  "key": "Rajagopalan1986Prevention",
+  "label": "Rajagopalan 1986",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1510",
+  "key": "Tiggeler1985Prevention",
+  "label": "Tiggeler 1985",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "coorte prospectiva",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1514",
+  "key": "Blaha1985The",
+  "label": "Bláha 1985",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Sem informação",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "antes-depois",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1528",
+  "key": "Carlier1982Maximal",
+  "label": "Carlier 1982",
+  "tool": "ROBINS-I V2",
+  "overall": "Grave",
+  "domains": {
+   "D1": "Grave",
+   "D2": "Moderado",
+   "D3": "Sem informação",
+   "D4": "Sem informação",
+   "D5": "Sem informação",
+   "D6": "Sem informação"
+  },
+  "design": "ECR",
+  "text_basis": "abstract_only"
+ },
+ {
+  "rid": "R1550",
+  "key": "Bewick1975Shortterm",
+  "label": "Bewick 1975",
+  "tool": "ROBINS-I V2",
+  "overall": "Crítico",
+  "domains": {
+   "D1": "Crítico",
+   "D2": "Grave",
+   "D3": "Moderado",
+   "D4": "Sem informação",
+   "D5": "Moderado",
+   "D6": "Grave"
+  },
+  "design": "coorte retrospectiva",
+  "text_basis": "abstract_plus_secondary_review"
+ }
+]

@@ -1,0 +1,4 @@
+[
+ {"rid": "R0472",
+  "note": "extracao de revisor unico; a verificacao independente foi tentada duas vezes e nao concluiu (interrupcao por limite de uso na primeira tentativa; bloqueio automatico do provedor do modelo na segunda). Dados usados com essa ressalva e testados em analise de sensibilidade quando aplicavel."}
+]

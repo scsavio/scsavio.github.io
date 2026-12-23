@@ -1,0 +1,1564 @@
+{
+ "n_studies_extracted": 173,
+ "n_verified": 172,
+ "numeric_items_checked": 21510,
+ "corrections": 620,
+ "additions": 926,
+ "rob_changes": 76,
+ "studies_with_corrections": 157,
+ "studies_with_rob_changes": 40,
+ "verdicts": {
+  "corrected": 162,
+  "confirmed": 10
+ },
+ "per_study": [
+  {
+   "rid": "C001",
+   "numeric_items_checked": 37,
+   "corrections": 5,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C002",
+   "numeric_items_checked": 43,
+   "corrections": 2,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C004",
+   "numeric_items_checked": 30,
+   "corrections": 3,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C005",
+   "numeric_items_checked": 114,
+   "corrections": 3,
+   "additions": 0,
+   "rob_changes": 1,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C006",
+   "numeric_items_checked": 63,
+   "corrections": 5,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C008",
+   "numeric_items_checked": 85,
+   "corrections": 2,
+   "additions": 1,
+   "rob_changes": 1,
+   "unverifiable": 6,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C009",
+   "numeric_items_checked": 86,
+   "corrections": 4,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C011",
+   "numeric_items_checked": 34,
+   "corrections": 9,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C012",
+   "numeric_items_checked": 38,
+   "corrections": 2,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C013",
+   "numeric_items_checked": 58,
+   "corrections": 4,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "C014",
+   "numeric_items_checked": 90,
+   "corrections": 11,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0006",
+   "numeric_items_checked": 25,
+   "corrections": 4,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0014",
+   "numeric_items_checked": 124,
+   "corrections": 2,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0018",
+   "numeric_items_checked": 44,
+   "corrections": 1,
+   "additions": 10,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0019",
+   "numeric_items_checked": 116,
+   "corrections": 2,
+   "additions": 10,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0020",
+   "numeric_items_checked": 148,
+   "corrections": 1,
+   "additions": 12,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0024",
+   "numeric_items_checked": 36,
+   "corrections": 0,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R0035",
+   "numeric_items_checked": 186,
+   "corrections": 3,
+   "additions": 9,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0040",
+   "numeric_items_checked": 54,
+   "corrections": 0,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R0045",
+   "numeric_items_checked": 146,
+   "corrections": 2,
+   "additions": 12,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0048",
+   "numeric_items_checked": 51,
+   "corrections": 4,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0052",
+   "numeric_items_checked": 690,
+   "corrections": 1,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0053",
+   "numeric_items_checked": 41,
+   "corrections": 1,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0063",
+   "numeric_items_checked": 79,
+   "corrections": 1,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 13,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0069",
+   "numeric_items_checked": 164,
+   "corrections": 6,
+   "additions": 8,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0079",
+   "numeric_items_checked": 181,
+   "corrections": 2,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0080",
+   "numeric_items_checked": 142,
+   "corrections": 2,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0082",
+   "numeric_items_checked": 213,
+   "corrections": 2,
+   "additions": 11,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0086",
+   "numeric_items_checked": 109,
+   "corrections": 2,
+   "additions": 8,
+   "rob_changes": 0,
+   "unverifiable": 13,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0101",
+   "numeric_items_checked": 84,
+   "corrections": 1,
+   "additions": 9,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0110",
+   "numeric_items_checked": 34,
+   "corrections": 2,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0116",
+   "numeric_items_checked": 40,
+   "corrections": 0,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R0120",
+   "numeric_items_checked": 201,
+   "corrections": 2,
+   "additions": 11,
+   "rob_changes": 0,
+   "unverifiable": 13,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0128",
+   "numeric_items_checked": 45,
+   "corrections": 1,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0130",
+   "numeric_items_checked": 416,
+   "corrections": 1,
+   "additions": 3,
+   "rob_changes": 2,
+   "unverifiable": 6,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0134",
+   "numeric_items_checked": 83,
+   "corrections": 4,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0151",
+   "numeric_items_checked": 25,
+   "corrections": 2,
+   "additions": 2,
+   "rob_changes": 2,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0152",
+   "numeric_items_checked": 33,
+   "corrections": 4,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0156",
+   "numeric_items_checked": 1038,
+   "corrections": 5,
+   "additions": 8,
+   "rob_changes": 1,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0168",
+   "numeric_items_checked": 34,
+   "corrections": 0,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 13,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R0171",
+   "numeric_items_checked": 134,
+   "corrections": 5,
+   "additions": 13,
+   "rob_changes": 1,
+   "unverifiable": 13,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0181",
+   "numeric_items_checked": 962,
+   "corrections": 8,
+   "additions": 11,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0191",
+   "numeric_items_checked": 226,
+   "corrections": 1,
+   "additions": 2,
+   "rob_changes": 1,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0196",
+   "numeric_items_checked": 245,
+   "corrections": 2,
+   "additions": 9,
+   "rob_changes": 2,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0199",
+   "numeric_items_checked": 45,
+   "corrections": 0,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R0206",
+   "numeric_items_checked": 129,
+   "corrections": 2,
+   "additions": 10,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0207",
+   "numeric_items_checked": 70,
+   "corrections": 3,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0214",
+   "numeric_items_checked": 72,
+   "corrections": 1,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0221",
+   "numeric_items_checked": 139,
+   "corrections": 1,
+   "additions": 12,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0233",
+   "numeric_items_checked": 504,
+   "corrections": 4,
+   "additions": 10,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0237",
+   "numeric_items_checked": 40,
+   "corrections": 1,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0240",
+   "numeric_items_checked": 181,
+   "corrections": 1,
+   "additions": 9,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0248",
+   "numeric_items_checked": 313,
+   "corrections": 27,
+   "additions": 14,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0257",
+   "numeric_items_checked": 238,
+   "corrections": 4,
+   "additions": 11,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0260",
+   "numeric_items_checked": 35,
+   "corrections": 4,
+   "additions": 1,
+   "rob_changes": 2,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0268",
+   "numeric_items_checked": 1175,
+   "corrections": 5,
+   "additions": 8,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0280",
+   "numeric_items_checked": 54,
+   "corrections": 5,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0282",
+   "numeric_items_checked": 62,
+   "corrections": 2,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0287",
+   "numeric_items_checked": 51,
+   "corrections": 3,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0291",
+   "numeric_items_checked": 14,
+   "corrections": 5,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0294",
+   "numeric_items_checked": 430,
+   "corrections": 9,
+   "additions": 8,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0309",
+   "numeric_items_checked": 154,
+   "corrections": 6,
+   "additions": 9,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0314",
+   "numeric_items_checked": 125,
+   "corrections": 3,
+   "additions": 4,
+   "rob_changes": 2,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0318",
+   "numeric_items_checked": 301,
+   "corrections": 4,
+   "additions": 14,
+   "rob_changes": 0,
+   "unverifiable": 14,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0329",
+   "numeric_items_checked": 417,
+   "corrections": 1,
+   "additions": 10,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0338",
+   "numeric_items_checked": 227,
+   "corrections": 1,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0339",
+   "numeric_items_checked": 272,
+   "corrections": 3,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0364",
+   "numeric_items_checked": 47,
+   "corrections": 3,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0379",
+   "numeric_items_checked": 47,
+   "corrections": 1,
+   "additions": 5,
+   "rob_changes": 6,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0381",
+   "numeric_items_checked": 228,
+   "corrections": 4,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0386",
+   "numeric_items_checked": 153,
+   "corrections": 0,
+   "additions": 9,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R0396",
+   "numeric_items_checked": 151,
+   "corrections": 1,
+   "additions": 9,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0400",
+   "numeric_items_checked": 296,
+   "corrections": 1,
+   "additions": 11,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0402",
+   "numeric_items_checked": 27,
+   "corrections": 1,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0403",
+   "numeric_items_checked": 47,
+   "corrections": 3,
+   "additions": 10,
+   "rob_changes": 1,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0411",
+   "numeric_items_checked": 36,
+   "corrections": 5,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0415",
+   "numeric_items_checked": 86,
+   "corrections": 5,
+   "additions": 3,
+   "rob_changes": 3,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0422",
+   "numeric_items_checked": 20,
+   "corrections": 2,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0429",
+   "numeric_items_checked": 204,
+   "corrections": 0,
+   "additions": 6,
+   "rob_changes": 1,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0431",
+   "numeric_items_checked": 73,
+   "corrections": 2,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0452",
+   "numeric_items_checked": 26,
+   "corrections": 4,
+   "additions": 2,
+   "rob_changes": 2,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0454",
+   "numeric_items_checked": 196,
+   "corrections": 0,
+   "additions": 17,
+   "rob_changes": 0,
+   "unverifiable": 14,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R0464",
+   "numeric_items_checked": 30,
+   "corrections": 5,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0478",
+   "numeric_items_checked": 94,
+   "corrections": 6,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0484",
+   "numeric_items_checked": 58,
+   "corrections": 6,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0487",
+   "numeric_items_checked": 266,
+   "corrections": 6,
+   "additions": 12,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0490",
+   "numeric_items_checked": 27,
+   "corrections": 0,
+   "additions": 1,
+   "rob_changes": 3,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0508",
+   "numeric_items_checked": 167,
+   "corrections": 2,
+   "additions": 10,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0522",
+   "numeric_items_checked": 45,
+   "corrections": 5,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0528",
+   "numeric_items_checked": 75,
+   "corrections": 1,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0531",
+   "numeric_items_checked": 260,
+   "corrections": 4,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0533",
+   "numeric_items_checked": 31,
+   "corrections": 2,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0537",
+   "numeric_items_checked": 236,
+   "corrections": 2,
+   "additions": 11,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0541",
+   "numeric_items_checked": 39,
+   "corrections": 1,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0542",
+   "numeric_items_checked": 36,
+   "corrections": 1,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0548",
+   "numeric_items_checked": 219,
+   "corrections": 5,
+   "additions": 11,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0561",
+   "numeric_items_checked": 241,
+   "corrections": 7,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0569",
+   "numeric_items_checked": 30,
+   "corrections": 6,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0573",
+   "numeric_items_checked": 238,
+   "corrections": 3,
+   "additions": 8,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0574",
+   "numeric_items_checked": 63,
+   "corrections": 3,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0594",
+   "numeric_items_checked": 30,
+   "corrections": 5,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0603",
+   "numeric_items_checked": 126,
+   "corrections": 6,
+   "additions": 10,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0612",
+   "numeric_items_checked": 208,
+   "corrections": 5,
+   "additions": 7,
+   "rob_changes": 1,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0615",
+   "numeric_items_checked": 22,
+   "corrections": 4,
+   "additions": 5,
+   "rob_changes": 4,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0620",
+   "numeric_items_checked": 106,
+   "corrections": 1,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0628",
+   "numeric_items_checked": 22,
+   "corrections": 3,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0636",
+   "numeric_items_checked": 53,
+   "corrections": 3,
+   "additions": 2,
+   "rob_changes": 1,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0637",
+   "numeric_items_checked": 834,
+   "corrections": 6,
+   "additions": 8,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0644",
+   "numeric_items_checked": 45,
+   "corrections": 7,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0646",
+   "numeric_items_checked": 47,
+   "corrections": 0,
+   "additions": 1,
+   "rob_changes": 1,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0653",
+   "numeric_items_checked": 184,
+   "corrections": 5,
+   "additions": 11,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0664",
+   "numeric_items_checked": 216,
+   "corrections": 2,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0665",
+   "numeric_items_checked": 24,
+   "corrections": 1,
+   "additions": 1,
+   "rob_changes": 1,
+   "unverifiable": 6,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0679",
+   "numeric_items_checked": 50,
+   "corrections": 4,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0680",
+   "numeric_items_checked": 41,
+   "corrections": 3,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0687",
+   "numeric_items_checked": 62,
+   "corrections": 4,
+   "additions": 0,
+   "rob_changes": 1,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0698",
+   "numeric_items_checked": 36,
+   "corrections": 4,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0703",
+   "numeric_items_checked": 53,
+   "corrections": 3,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0713",
+   "numeric_items_checked": 106,
+   "corrections": 10,
+   "additions": 7,
+   "rob_changes": 1,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0720",
+   "numeric_items_checked": 77,
+   "corrections": 2,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0722",
+   "numeric_items_checked": 109,
+   "corrections": 4,
+   "additions": 3,
+   "rob_changes": 2,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0741",
+   "numeric_items_checked": 162,
+   "corrections": 7,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0759",
+   "numeric_items_checked": 27,
+   "corrections": 3,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0764",
+   "numeric_items_checked": 42,
+   "corrections": 3,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0818",
+   "numeric_items_checked": 50,
+   "corrections": 2,
+   "additions": 4,
+   "rob_changes": 2,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0821",
+   "numeric_items_checked": 98,
+   "corrections": 7,
+   "additions": 2,
+   "rob_changes": 4,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0822",
+   "numeric_items_checked": 138,
+   "corrections": 2,
+   "additions": 9,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0862",
+   "numeric_items_checked": 45,
+   "corrections": 4,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0865",
+   "numeric_items_checked": 148,
+   "corrections": 6,
+   "additions": 7,
+   "rob_changes": 1,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0876",
+   "numeric_items_checked": 70,
+   "corrections": 6,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0910",
+   "numeric_items_checked": 71,
+   "corrections": 3,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0913",
+   "numeric_items_checked": 28,
+   "corrections": 3,
+   "additions": 4,
+   "rob_changes": 4,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0919",
+   "numeric_items_checked": 32,
+   "corrections": 0,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R0922",
+   "numeric_items_checked": 33,
+   "corrections": 4,
+   "additions": 2,
+   "rob_changes": 1,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0940",
+   "numeric_items_checked": 35,
+   "corrections": 4,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 6,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0941",
+   "numeric_items_checked": 49,
+   "corrections": 3,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 13,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0960",
+   "numeric_items_checked": 112,
+   "corrections": 2,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 5,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0961",
+   "numeric_items_checked": 32,
+   "corrections": 8,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0974",
+   "numeric_items_checked": 279,
+   "corrections": 3,
+   "additions": 13,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0978",
+   "numeric_items_checked": 134,
+   "corrections": 7,
+   "additions": 3,
+   "rob_changes": 3,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R0981",
+   "numeric_items_checked": 59,
+   "corrections": 9,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1014",
+   "numeric_items_checked": 97,
+   "corrections": 9,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 5,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1027",
+   "numeric_items_checked": 31,
+   "corrections": 4,
+   "additions": 2,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1034",
+   "numeric_items_checked": 259,
+   "corrections": 5,
+   "additions": 6,
+   "rob_changes": 1,
+   "unverifiable": 6,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1070",
+   "numeric_items_checked": 134,
+   "corrections": 4,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1079",
+   "numeric_items_checked": 41,
+   "corrections": 9,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1110",
+   "numeric_items_checked": 55,
+   "corrections": 4,
+   "additions": 3,
+   "rob_changes": 3,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1117",
+   "numeric_items_checked": 33,
+   "corrections": 3,
+   "additions": 0,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1120",
+   "numeric_items_checked": 56,
+   "corrections": 5,
+   "additions": 8,
+   "rob_changes": 1,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1135",
+   "numeric_items_checked": 25,
+   "corrections": 4,
+   "additions": 3,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1139",
+   "numeric_items_checked": 41,
+   "corrections": 2,
+   "additions": 7,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1160",
+   "numeric_items_checked": 30,
+   "corrections": 4,
+   "additions": 2,
+   "rob_changes": 2,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1209",
+   "numeric_items_checked": 39,
+   "corrections": 5,
+   "additions": 6,
+   "rob_changes": 1,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1305",
+   "numeric_items_checked": 48,
+   "corrections": 8,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1344",
+   "numeric_items_checked": 20,
+   "corrections": 0,
+   "additions": 2,
+   "rob_changes": 4,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1346",
+   "numeric_items_checked": 25,
+   "corrections": 0,
+   "additions": 3,
+   "rob_changes": 2,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1355",
+   "numeric_items_checked": 21,
+   "corrections": 7,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1378",
+   "numeric_items_checked": 32,
+   "corrections": 10,
+   "additions": 7,
+   "rob_changes": 1,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1380",
+   "numeric_items_checked": 34,
+   "corrections": 2,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1400",
+   "numeric_items_checked": 32,
+   "corrections": 0,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 10,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R1407",
+   "numeric_items_checked": 60,
+   "corrections": 4,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1441",
+   "numeric_items_checked": 50,
+   "corrections": 4,
+   "additions": 3,
+   "rob_changes": 2,
+   "unverifiable": 8,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1481",
+   "numeric_items_checked": 25,
+   "corrections": 8,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1491",
+   "numeric_items_checked": 25,
+   "corrections": 5,
+   "additions": 4,
+   "rob_changes": 1,
+   "unverifiable": 10,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1493",
+   "numeric_items_checked": 27,
+   "corrections": 2,
+   "additions": 1,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1494",
+   "numeric_items_checked": 154,
+   "corrections": 3,
+   "additions": 13,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1501",
+   "numeric_items_checked": 29,
+   "corrections": 0,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 6,
+   "verdict": "confirmed"
+  },
+  {
+   "rid": "R1504",
+   "numeric_items_checked": 33,
+   "corrections": 4,
+   "additions": 5,
+   "rob_changes": 0,
+   "unverifiable": 9,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1510",
+   "numeric_items_checked": 126,
+   "corrections": 4,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1514",
+   "numeric_items_checked": 33,
+   "corrections": 2,
+   "additions": 0,
+   "rob_changes": 0,
+   "unverifiable": 7,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1528",
+   "numeric_items_checked": 88,
+   "corrections": 4,
+   "additions": 6,
+   "rob_changes": 0,
+   "unverifiable": 12,
+   "verdict": "corrected"
+  },
+  {
+   "rid": "R1550",
+   "numeric_items_checked": 45,
+   "corrections": 11,
+   "additions": 4,
+   "rob_changes": 0,
+   "unverifiable": 11,
+   "verdict": "corrected"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "rid": "R0191",
+  "doi": "10.1213/ane.0000000000006932",
+  "registration_agency": "Crossref",
+  "doi_org_resolves": true,
+  "crossref_http": 429
+ },
+ {
+  "rid": "R0569",
+  "doi": "10.1111/petr.13198",
+  "registration_agency": "Crossref",
+  "doi_org_resolves": true,
+  "crossref_http": 200
+ },
+ {
+  "rid": "R1027",
+  "doi": "10.3760/cma.j.issn.1674-6090.2008.01.013",
+  "registration_agency": "ISTIC",
+  "doi_org_resolves": true,
+  "crossref_http": 404
+ },
+ {
+  "rid": "R1120",
+  "doi": "10.3760/cma.j.issn.0254-1785.2005.11.008",
+  "registration_agency": "ISTIC",
+  "doi_org_resolves": true,
+  "crossref_http": 404
+ },
+ {
+  "rid": "R1160",
+  "doi": "10.22037/uj.v1i4.295",
+  "registration_agency": "mEDRA",
+  "doi_org_resolves": true,
+  "crossref_http": 404
+ },
+ {
+  "rid": "R1378",
+  "doi": "10.3760/cma.j.issn.0254-1785.1997.02.022",
+  "registration_agency": "ISTIC",
+  "doi_org_resolves": true,
+  "crossref_http": 429
+ }
+]

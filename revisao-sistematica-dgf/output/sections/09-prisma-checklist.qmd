@@ -10,20 +10,20 @@ Cada item do PRISMA 2020 e onde ele é atendido. Um item marcado como **não ate
 | 4 | Objetivos: pergunta(s) explícita(s). | Introdução | Atendido |
 | 5 | Critérios de inclusão e exclusão e agrupamento para a síntese. | Métodos — Critérios de elegibilidade | Atendido |
 | 6 | Todas as fontes, com a data da última busca. | Métodos — Fontes de informação | Atendido |
-| 7 | Estratégia de busca completa de cada base, com filtros. | Métodos — Busca | Parcial: a estratégia completa de cada base está em `data/search_strategy.md`, no repositório, e não impressa no manuscrito. |
+| 7 | Estratégia de busca completa de cada base, com filtros. | Métodos — Busca; Apêndice G | Atendido — Apêndice G |
 | 8 | Processo de triagem, número de revisores e se trabalharam de forma independente. | Métodos — Seleção | Atendido |
-| 9 | Processo de coleta de dados, número de revisores e automação. | Métodos — Extração | Atendido |
-| 10a | Desfechos buscados e como foram selecionados os resultados de cada estudo. | Métodos — Extração | Atendido |
-| 10b | Demais variáveis coletadas e suposições feitas. | Métodos — Extração | Atendido |
-| 11 | Métodos de avaliação do risco de viés, ferramentas e número de revisores. | Métodos — Risco de viés | Atendido |
-| 12 | Medida de efeito de cada desfecho. | Métodos — Medidas de efeito | Atendido |
+| 9 | Processo de coleta de dados, número de revisores e automação. | Métodos — Extração | Parcial: o processo, o número de revisores e a automação (modelo, prompts e esquemas) estão declarados, mas não houve contato com investigadores para obter ou confirmar dados. |
+| 10a | Desfechos buscados e como foram selecionados os resultados de cada estudo. | Métodos — Extração | Parcial: desfechos buscados e regras de seleção de resultados estão declarados, mas as escolhas estudo a estudo só constam do Apêndice E, e sobrevida e eventos cardiovasculares ficaram sem nenhum resultado. |
+| 10b | Demais variáveis coletadas e suposições feitas. | Métodos — Extração | Parcial: variáveis e suposições estão declaradas, mas financiamento e conflitos de interesse dos estudos incluídos não foram coletados. |
+| 11 | Métodos de avaliação do risco de viés, ferramentas e número de revisores. | Métodos — Risco de viés | Parcial: ferramentas, número de revisores e automação estão declarados, mas houve um único avaliador por relato, sem independência entre avaliadores. |
+| 12 | Medida de efeito de cada desfecho. | Métodos — Medidas de efeito | Parcial: as medidas estão especificadas para as sínteses e para os estudos não agrupados, mas nenhuma medida foi definida para os desfechos de tempo até o evento, sem dado utilizável. |
 | 13a | Processo de decisão sobre quais estudos entram em cada síntese. | Métodos — Síntese | Atendido |
 | 13b | Preparo dos dados para apresentação ou síntese. | Métodos — Síntese | Atendido |
-| 13c | Métodos de apresentação tabular ou gráfica. | Resultados; Apêndice E | Atendido |
+| 13c | Métodos de apresentação tabular ou gráfica. | Métodos — Síntese; Resultados; Apêndice E | Atendido |
 | 13d | Métodos de síntese, modelo, heterogeneidade e pacote usado. | Métodos — Síntese | Atendido |
 | 13e | Investigação de heterogeneidade (subgrupos, metarregressão). | Métodos — Síntese | Atendido |
 | 13f | Análises de sensibilidade. | Métodos — Síntese | Atendido |
-| 14 | Avaliação do risco de viés por omissão de resultados. | Métodos — Síntese | Não atendido: não houve avaliação formal de viés de publicação (funnel plot, teste de Egger), por número insuficiente de estudos em cada síntese. |
+| 14 | Avaliação do risco de viés por omissão de resultados. | Métodos — Viés por omissão de resultados | Não atendido quanto à avaliação formal: não houve funnel plot nem teste de Egger, por número insuficiente de estudos em cada síntese (k = 9, 4 e 2); o método qualitativo aplicado está declarado. |
 | 15 | Avaliação da certeza da evidência (GRADE). | Métodos — Certeza da evidência | Atendido |
 | 16a | Números de registros triados, avaliados e incluídos, com fluxograma. | Resultados — Seleção; Figura 1 | Atendido |
 | 16b | Estudos excluídos na elegibilidade, com o motivo. | Apêndice D | Atendido |
@@ -35,7 +35,7 @@ Cada item do PRISMA 2020 e onde ele é atendido. Um item marcado como **não ate
 | 20c | Investigações de heterogeneidade. | Resultados — subgrupos e sensibilidade | Atendido |
 | 20d | Análises de sensibilidade e robustez. | Resultados — sensibilidade | Atendido |
 | 21 | Risco de viés por omissão de resultados em cada síntese. | Discussão — Limitações da evidência | Atendido |
-| 22 | Certeza da evidência de cada desfecho. | Discussão — Certeza da evidência | Atendido |
+| 22 | Certeza da evidência de cada desfecho. | Discussão — Certeza da evidência | Parcial: certeza julgada apenas para a DGF; desfechos secundários sem GRADE |
 | 23a | Interpretação geral no contexto de outras evidências. | Discussão — Resumo dos achados | Atendido |
 | 23b | Limitações da evidência incluída. | Discussão — Limitações da evidência | Atendido |
 | 23c | Limitações do processo da revisão. | Discussão — Limitações desta revisão | Atendido |

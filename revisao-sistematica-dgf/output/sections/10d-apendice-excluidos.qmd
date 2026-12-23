@@ -1,110 +1,113 @@
 ## Apêndice D. Relatos excluídos na elegibilidade e aguardando classificação
 
-**Excluídos (101).** Motivo e relato, pela ordem do motivo.
+**Excluídos (102).** Motivo e relato, pela ordem do motivo. Cada relato traz o identificador persistente (DOI ou PMID; na falta deles, o identificador da base que forneceu o registro), de modo que qualquer uma destas exclusões possa ser conferida no original.
 
-| Relato | Ano | Motivo |
-|---|---|---|
-| Dutz | 1971 | população |
-| Inoue | 1998 | população |
-| 董力 | 2013 | população |
-| Vetten | 1970 | intervenção fora do escopo |
-| Kramer | 1972 | intervenção fora do escopo |
-| Calne | 1979 | intervenção fora do escopo |
-| Lum | 1982 | intervenção fora do escopo |
-| Calne | 1982 | intervenção fora do escopo |
-| Offner | 1987 | intervenção fora do escopo |
-| Halloran | 1988 | intervenção fora do escopo |
-| Nyberg | 1990 | intervenção fora do escopo |
-| Shackleton | 1991 | intervenção fora do escopo |
-| van Lieburg | 1995 | intervenção fora do escopo |
-| Plum | 1996 | intervenção fora do escopo |
-| Morita | 1998 | intervenção fora do escopo |
-| Salvatierra | 1998 | intervenção fora do escopo |
-| Norio | 2000 | intervenção fora do escopo |
-| Healey | 2000 | intervenção fora do escopo |
-| Della Rocca | 2001 | intervenção fora do escopo |
-| McCauley | 2002 | intervenção fora do escopo |
-| Xiong | 2003 | intervenção fora do escopo |
-| Coupe | 2005 | intervenção fora do escopo |
-| Ghazisaidi | 2005 | intervenção fora do escopo |
-| Lobbedez | 2005 | intervenção fora do escopo |
-| Lisik | 2007 | intervenção fora do escopo |
-| Shah | 2008 | intervenção fora do escopo |
-| Kolonko | 2014 | intervenção fora do escopo |
-| Rivera-González | 2014 | intervenção fora do escopo |
-| Kolonko | 2014 | intervenção fora do escopo |
-| Kim | 2016 | intervenção fora do escopo |
-| Zhou | 2017 | intervenção fora do escopo |
-| Halawa | 2018 | intervenção fora do escopo |
-| Lorenzo | 2019 | intervenção fora do escopo |
-| Calixto-Flores | 2020 | intervenção fora do escopo |
-| Haskin | 2020 | intervenção fora do escopo |
-| Germain | 2021 | intervenção fora do escopo |
-| Wazir | 2022 | intervenção fora do escopo |
-| Kim | 2023 | intervenção fora do escopo |
-| Mladenov | 2023 | intervenção fora do escopo |
-| Cheng | 2025 | intervenção fora do escopo |
-| Thomas | 2025 | intervenção fora do escopo |
-| Chen | 2026 | intervenção fora do escopo |
-| Charters | 1983 | sem grupo de comparação |
-| Lindgren | 1992 | sem grupo de comparação |
-| Ikeda | 1993 | sem grupo de comparação |
-| Issad | 1994 | sem grupo de comparação |
-| Salvatierra | 1997 | sem grupo de comparação |
-| Bugge | 1999 | sem grupo de comparação |
-| Chin | 2014 | sem grupo de comparação |
-| Abbas | 2015 | sem grupo de comparação |
-| Mottola | 2018 | sem grupo de comparação |
-| Hayes | 2019 | sem grupo de comparação |
-| Beldağlı | 2020 | sem grupo de comparação |
-| Collins | 2022 | sem grupo de comparação |
-| Williamson | 2022 | sem grupo de comparação |
-| Emir | 2023 | sem grupo de comparação |
-| Heer | 2018 | sem desfecho de interesse |
-| Kim | 2019 | sem desfecho de interesse |
-| Reiterer | 2021 | sem desfecho de interesse |
-| Kim | 2022 | sem desfecho de interesse |
-| Nimje | 2024 | sem desfecho de interesse |
-| Sanyoto | 2024 | sem desfecho de interesse |
-| Goyal | 2025 | sem desfecho de interesse |
-| Cutler | 2026 | sem desfecho de interesse |
-| Anderson | 1970 | tipo de publicação |
-| Woods | 1972 | tipo de publicação |
-| Trompeter | 1983 | tipo de publicação |
-| Rosenthal | 1990 | tipo de publicação |
-| Cochat | 1991 | tipo de publicação |
-| Beebe | 1991 | tipo de publicação |
-| Xin-hu | 2002 | tipo de publicação |
-| Pape | 2004 | tipo de publicação |
-| Rohan | 2006 | tipo de publicação |
-| Guo | 2007 | tipo de publicação |
-| Mills | 2007 | tipo de publicação |
-| Jain | 2009 | tipo de publicação |
-| Dai | 2011 | tipo de publicação |
-| Ricaurte | 2013 | tipo de publicação |
-| Khajavi | 2015 | tipo de publicação |
-| Pfortmueller | 2015 | tipo de publicação |
-| Sood | 2015 | tipo de publicação |
-| Salih | 2016 | tipo de publicação |
-| Goyal | 2019 | tipo de publicação |
-| Lee | 2019 | tipo de publicação |
-| Gueret | 2020 | tipo de publicação |
-| Tiwari | 2021 | tipo de publicação |
-| Goyal | 2022 | tipo de publicação |
-| Masone | 2023 | tipo de publicação |
-| Sharif | 2023 | tipo de publicação |
-| Baboolal | 2023 | tipo de publicação |
-| Knight | 2025 | tipo de publicação |
-| Sawasdichai | 2025 | tipo de publicação |
-| Tontu | 2025 | tipo de publicação |
-| Ye | 2026 | tipo de publicação |
-| Kumar | 2024 | momento fora do perioperatório |
-| McCabe | 1975 | intervenção no doador |
-| Kaplan | 1986 | intervenção no doador |
-| Kahan | 1987 | intervenção no doador |
-| Mertens zur Borg | 2007 | intervenção no doador |
-| Cavaleri | 2018 | duplicata |
-| — | 2022 | duplicata |
+Destes 102 relatos, 15 foram excluídos com texto integral em mãos e 87 foram excluídos apenas com resumo ou título, porque o texto completo não pôde ser obtido no ambiente de execução; essas exclusões são menos seguras e poderiam mudar se os artigos fossem recuperados.
+
+| Relato | Ano | Periódico | Base da decisão | Motivo |
+|---|---|---|---|---|
+| Dutz, W (PMID 4938906) | 1971 | Das Deutsche Gesundheitswesen | apenas título | população |
+| Inoue, A (PMID 9834595) | 1998 | Masui. The Japanese journal of anesthesiology | somente resumo | população |
+| 董力 (DOI 10.3760/cma.j.issn.1672-7088.2013.29.017) | 2013 | 中国实用护理杂志 | somente resumo | população |
+| Vetten, K B (PMID 4910311) | 1970 | South African medical journal = Suid-Afrikaanse… | apenas título | intervenção fora do escopo |
+| Kramer, Herbert J. (DOI 10.1016/0002-9343(72)90182-9) | 1972 | The American Journal of Medicine | apenas título | intervenção fora do escopo |
+| Calne, R Y (DOI 10.1016/s0140-6736(79)92440-1) | 1979 | Lancet (London, England) | somente resumo | intervenção fora do escopo |
+| Lum, Caliann T. (DOI 10.1097/00007890-198210000-00002) | 1982 | Transplantation | somente resumo | intervenção fora do escopo |
+| Calne, R Y (DOI 10.1097/00000658-198209000-00012) | 1982 | Annals of surgery | somente resumo | intervenção fora do escopo |
+| Offner, G (DOI 10.1007/bf00849281) | 1987 | Pediatric nephrology (Berlin, Germany) | somente resumo | intervenção fora do escopo |
+| Halloran, P F (DOI 10.1097/00007890-198808000-00007) | 1988 | Transplantation | somente resumo | intervenção fora do escopo |
+| Nyberg, G (DOI 10.1007/bf00366965) | 1990 | Transplant international : official journal of… | somente resumo | intervenção fora do escopo |
+| Shackleton, C R (DOI 10.1097/00007890-199112000-00014) | 1991 | Transplantation | somente resumo | intervenção fora do escopo |
+| van Lieburg, A F (DOI 10.1016/0022-3468(95)90144-2) | 1995 | Journal of pediatric surgery | somente resumo | intervenção fora do escopo |
+| Plum, J (DOI 10.1159/000185000) | 1996 | Hormone research | somente resumo | intervenção fora do escopo |
+| Morita, K (DOI 10.1007/bf02550558) | 1998 | International urology and nephrology | somente resumo | intervenção fora do escopo |
+| Salvatierra, Oscar (DOI 10.1097/00007890-199810150-00001) | 1998 | Transplantation | somente resumo | intervenção fora do escopo |
+| Norio, K (DOI 10.1046/j.1365-2346.2000.00760.x) | 2000 | European journal of anaesthesiology | somente resumo | intervenção fora do escopo |
+| Healey, P J (DOI 10.1001/archsurg.135.9.1035) | 2000 | Archives of surgery (Chicago, Ill. : 1960) | somente resumo | intervenção fora do escopo |
+| Della Rocca, G (DOI 10.1007/s003830000486) | 2001 | Pediatric surgery international | somente resumo | intervenção fora do escopo |
+| McCauley, Jerry (DOI 10.1159/000065225) | 2002 | American journal of nephrology | somente resumo | intervenção fora do escopo |
+| Xiong, Wu (OpenAlex W2385478176) | 2003 | Chongqing yixue | somente resumo | intervenção fora do escopo |
+| Coupe, Nick (DOI 10.1111/j.1460-9592.2005.01426.x) | 2005 | Paediatric anaesthesia | somente resumo | intervenção fora do escopo |
+| Ghazisaidi, K. (OpenAlex W2298675312) | 2005 | Majallah-i dānishkadah-i pizishkī.Dānishgāh-i ̒… | somente resumo | intervenção fora do escopo |
+| Lobbedez, Thierry (PMID 16686293) | 2005 | Advances in peritoneal dialysis. Conference on… | somente resumo | intervenção fora do escopo |
+| Lisik, W (DOI 10.1016/j.transproceed.2007.01.046) | 2007 | Transplantation proceedings | somente resumo | intervenção fora do escopo |
+| Shah, V R (DOI 10.1016/j.transproceed.2008.06.065) | 2008 | Transplantation proceedings | somente resumo | intervenção fora do escopo |
+| Kolonko, Aureliusz (DOI 10.1093/ndt/gfu124) | 2014 | Nephrology Dialysis Transplantation | somente resumo | intervenção fora do escopo |
+| Rivera-González, Sonia Catalina (DOI 10.1111/aor.12133) | 2014 | Artificial organs | somente resumo | intervenção fora do escopo |
+| Kolonko, Aureliusz (DOI 10.1515/cclm-2014-0135) | 2014 | Clinical chemistry and laboratory medicine | somente resumo | intervenção fora do escopo |
+| Kim, Eun Jung (DOI 10.7150/ijms.15745) | 2016 | International journal of medical sciences | texto integral | intervenção fora do escopo |
+| Zhou, Hua (DOI 10.3760/cma.j.issn.0254-1785.2017.09.007) | 2017 | Chineae Journal of Organ Transplantation | somente resumo | intervenção fora do escopo |
+| Halawa, Ahmed (DOI 10.6002/ect.2016.0304) | 2018 | Experimental and clinical transplantation : off… | somente resumo | intervenção fora do escopo |
+| Lorenzo, Armando J (DOI 10.1111/petr.13398) | 2019 | Pediatric transplantation | somente resumo | intervenção fora do escopo |
+| Calixto-Flores, Arnulfo (DOI 10.1016/j.transproceed.2020.02.011) | 2020 | Transplantation proceedings | somente resumo | intervenção fora do escopo |
+| Haskin, Orly (DOI 10.1007/s00467-020-04561-z) | 2020 | Pediatric nephrology (Berlin, Germany) | somente resumo | intervenção fora do escopo |
+| Germain, Michael J (DOI 10.1007/s40620-021-01029-7) | 2021 | Journal of nephrology | somente resumo | intervenção fora do escopo |
+| Wazir, Shoaib (DOI 10.1111/ctr.14776) | 2022 | Clinical transplantation | somente resumo | intervenção fora do escopo |
+| Kim, Jeayoun (DOI 10.1186/s12871-023-02208-8) | 2023 | BMC anesthesiology | texto integral | intervenção fora do escopo |
+| Mladenov, V. (DOI 10.7546/crabs.2023.07.14) | 2023 | Proceedings of the Bulgarian Academy of Sciences | somente resumo | intervenção fora do escopo |
+| Cheng, Ying (DOI 10.21203/rs.3.rs-5617823/v1) | 2025 | Research Square | somente resumo | intervenção fora do escopo |
+| Thomas, Rachel A. B. (DOI 10.3389/ti.2025.14238) | 2025 | Transplant International | texto integral | intervenção fora do escopo |
+| Chen, Shih-Yu (DOI 10.3390/jcm15082982) | 2026 | Journal of clinical medicine | texto integral | intervenção fora do escopo |
+| Charters, P (DOI 10.1111/j.1365-2044.1983.tb10454.x) | 1983 | Anaesthesia | somente resumo | sem grupo de comparação |
+| Lindgren, L (DOI 10.1007/bf00336605) | 1992 | Transplant international : official journal of… | somente resumo | sem grupo de comparação |
+| Ikeda, K (PMID 8320800) | 1993 | Masui. The Japanese journal of anesthesiology | somente resumo | sem grupo de comparação |
+| Issad, B (PMID 7999867) | 1994 | Advances in peritoneal dialysis. Conference on… | somente resumo | sem grupo de comparação |
+| Salvatierra, O (DOI 10.1001/archsurg.1997.01430320044006) | 1997 | Archives of surgery (Chicago, Ill. : 1960) | somente resumo | sem grupo de comparação |
+| Bugge, J F (DOI 10.1093/ndt/14.2.389) | 1999 | Nephrology, dialysis, transplantation : officia… | somente resumo | sem grupo de comparação |
+| Chin, J-H (DOI 10.1016/j.transproceed.2014.09.097) | 2014 | Transplantation proceedings | somente resumo | sem grupo de comparação |
+| Abbas, Tabatabaei Seid (OpenAlex W2302505742) | 2015 | Medical Journal of Tabriz University of Medical… | somente resumo | sem grupo de comparação |
+| Mottola, C (DOI 10.1016/j.transproceed.2018.03.007) | 2018 | Transplantation proceedings | somente resumo | sem grupo de comparação |
+| Hayes, Wesley (DOI 10.1111/petr.13411) | 2019 | Pediatric transplantation | somente resumo | sem grupo de comparação |
+| Beldağlı, Müzeyyen (DOI 10.22514/sv.2020.16.0078) | 2020 | Signa Vitae | somente resumo | sem grupo de comparação |
+| Collins, Michael G (DOI 10.1097/txd.0000000000001399) | 2022 | Transplantation direct | texto integral | sem grupo de comparação |
+| Williamson, Samantha J (DOI 10.1007/s00467-021-05373-5) | 2022 | Pediatric nephrology (Berlin, Germany) | somente resumo | sem grupo de comparação |
+| Emir, Nalan Saygı (DOI 10.54233/endouroloji.20231503-1345663) | 2023 | Endouroloji Bulteni | somente resumo | sem grupo de comparação |
+| Heer, Munish K (DOI 10.1111/ans.14343) | 2018 | ANZ journal of surgery | somente resumo | sem desfecho de interesse |
+| Kim, Eun Jung (DOI 10.3349/ymj.2019.60.3.291) | 2019 | Yonsei medical journal | texto integral | sem desfecho de interesse |
+| Reiterer, Christian (DOI 10.1111/aas.13713) | 2021 | Acta anaesthesiologica Scandinavica | texto integral | sem desfecho de interesse |
+| Kim, Kyung Mi (DOI 10.11622/smedj.2021221) | 2022 | Singapore medical journal | texto integral | sem desfecho de interesse |
+| Nimje, Ganesh Ramaji (DOI 10.4285/ctr.24.0025) | 2024 | Clinical transplantation and research | texto integral | sem desfecho de interesse |
+| Sanyoto, Arundina (DOI 10.32867/inakidney.v1i3.157) | 2024 | Indonesian Journal of Kidney and Hypertension | somente resumo | sem desfecho de interesse |
+| Goyal, Vipin Kumar (DOI 10.4103/ija.ija_927_24) | 2025 | Indian journal of anaesthesia | texto integral | sem desfecho de interesse |
+| Cutler, Jennifer (DOI 10.21203/rs.3.rs-10297348/v1) | 2026 | Research Square | somente resumo | sem desfecho de interesse |
+| Anderson, CF (PMID 4903929) | 1970 | Surgery | apenas título + revisão de origem | tipo de publicação |
+| Woods, John E. (DOI 10.1001/archsurg.1972.04180090032008) | 1972 | Archives of Surgery | somente resumo | tipo de publicação |
+| Trompeter, R S (DOI 10.1016/s0140-6736(83)91497-6) | 1983 | Lancet (London, England) | somente resumo | tipo de publicação |
+| Rosenthal, J T (DOI 10.1016/s0022-5347(17)39386-2) | 1990 | The Journal of urology | somente resumo | tipo de publicação |
+| Cochat, P (PMID 1667035) | 1991 | Pediatrie | somente resumo | tipo de publicação |
+| Beebe, D S (DOI 10.1213/00000539-199112000-00009) | 1991 | Anesthesia and analgesia | somente resumo | tipo de publicação |
+| Xin-hu, Peng (OpenAlex W2375915554) | 2002 | Shanghai Nursing | somente resumo | tipo de publicação |
+| Pape, L (DOI 10.1046/j.1397-3142.2003.00114.x) | 2004 | Pediatric transplantation | somente resumo | tipo de publicação |
+| Rohan, Denise (DOI 10.1097/00003643-200701000-00017) | 2006 | European Journal of Anaesthesiology | somente resumo | tipo de publicação |
+| Guo, Wu (OpenAlex W2391114827) | 2007 | Zhongguo xiandai yixue/Zhongguo xiandai yixue z… | somente resumo | tipo de publicação |
+| Mills, Gary H. (DOI 10.1093/bja/ael359) | 2007 | British Journal of Anaesthesia | apenas título | tipo de publicação |
+| Jain, Anand (PMID 20640138) | 2009 | Indian journal of anaesthesia | texto integral | tipo de publicação |
+| Dai, Minhui (DOI 10.3760/cma.j.issn.1674-2907.2011.28.016) | 2011 | Zhonghua xiandai huli zazhi | somente resumo | tipo de publicação |
+| Ricaurte, L (DOI 10.1016/j.transproceed.2012.12.014) | 2013 | Transplantation proceedings | somente resumo | tipo de publicação |
+| Khajavi, Mohammad Reza (DOI 10.5812/thrita.29441) | 2015 | Thrita | somente resumo | tipo de publicação |
+| Pfortmueller, Carmen Andrea (DOI 10.1186/2197-425x-3-s1-a18) | 2015 | Intensive Care Medicine Experimental | somente resumo | tipo de publicação |
+| Sood, Akshay (DOI 10.1097/tp.0000000000000590) | 2015 | Transplantation | somente resumo | tipo de publicação |
+| Salih, Ahmed (DOI 10.15406/jaccoa.2016.06.00212) | 2016 | Journal of Anesthesia & Critical Care: Open Acc… | somente resumo | tipo de publicação |
+| Goyal, Vipin Kumar (DOI 10.1016/j.bjan.2019.06.002) | 2019 | Brazilian journal of anesthesiology (Elsevier) | texto integral | tipo de publicação |
+| Lee, Eliza (DOI 10.1111/petr.13553) | 2019 | Pediatric transplantation | somente resumo | tipo de publicação |
+| Gueret, Gildas (DOI 10.1007/s12630-020-01701-9) | 2020 | Canadian journal of anaesthesia = Journal canad… | apenas título | tipo de publicação |
+| Tiwari, Pradeep (DOI 10.18231/j.ijca.2021.036) | 2021 | Indian Journal of Clinical Anaesthesia | somente resumo | tipo de publicação |
+| Goyal, Vipin Kumar (DOI 10.4103/mjdrdypu.mjdrdypu_563_21) | 2022 | Medical Journal of Dr D Y Patil Vidyapeeth | somente resumo | tipo de publicação |
+| Masone, Maria Chiara (DOI 10.1038/s41585-023-00797-0) | 2023 | Nature Reviews Urology | apenas título | tipo de publicação |
+| Sharif, Adnan (DOI 10.1016/s0140-6736(23)00770-5) | 2023 | The Lancet | apenas título | tipo de publicação |
+| Baboolal, Hemanth A (DOI 10.1111/petr.14545) | 2023 | Pediatric transplantation | somente resumo | tipo de publicação |
+| Knight, Stephen R (DOI 10.1016/j.bja.2024.10.038) | 2025 | British journal of anaesthesia | apenas título | tipo de publicação |
+| Sawasdichai, Kornrawee (DOI 10.1681/asn.2025qr1k9fd4) | 2025 | Journal of the American Society of Nephrology | somente resumo | tipo de publicação |
+| Tontu, Furkan (DOI 10.4274/tjar.2025.251963) | 2025 | Turkish journal of anaesthesiology and reanimat… | texto integral | tipo de publicação |
+| Ye, Gong-Jie (DOI 10.1097/md.0000000000051712) | 2026 | Medicine | texto integral | tipo de publicação |
+| Kumar, Dhiren (DOI 10.1097/txd.0000000000001640) | 2024 | Transplantation direct | texto integral | momento fora do perioperatório |
+| McCabe, R (DOI 10.1016/0002-9610(75)90232-9) | 1975 | American journal of surgery | somente resumo | intervenção no doador |
+| Kaplan, MP (sem DOI/PMID; vol./p. 18, 504-505) | 1986 | Transplantation Proceedings | apenas título + revisão de origem | intervenção no doador |
+| Kahan, B D (DOI 10.1097/00007890-198701000-00015) | 1987 | Transplantation | somente resumo | intervenção no doador |
+| Mertens zur Borg, Ingrid R A M (DOI 10.1089/end.2007.0026) | 2007 | Journal of endourology | somente resumo | intervenção no doador |
+| Cavaleri, Marco (DOI 10.20944/preprints201811.0454.v1) | 2018 | Preprints.org | somente resumo | duplicata |
+| Errata não assinada, corrige Kolodzie 2021 [@Kolodzie2021Perioperative] (DOI 10.1097/aln.0000000000004075) | 2022 | Anesthesiology | apenas título | duplicata |
+| Liang Simin (Europe PMC CBA:646945) | — | — | somente resumo | duplicata — identificada na extração; duplica Liang 2007 [@Liang2007Usage] |
 
 **Aguardando classificação (34).** Nestes relatos não foi possível decidir com o material disponível, quase sempre por ausência de texto integral e de detalhe suficiente no resumo. Eles não entram em nenhuma síntese; se fossem recuperados, poderiam alterar os resultados.
 

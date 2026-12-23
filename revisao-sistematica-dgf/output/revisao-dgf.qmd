@@ -72,18 +72,39 @@ número que pretenda citar.**
 {{< include sections/10c-apendice-proveniencia.qmd >}}
 {{< include sections/10d-apendice-excluidos.qmd >}}
 {{< include sections/10e-apendice-metanalise.qmd >}}
+{{< include sections/10f-apendice-busca.qmd >}}
 
 
 # Financiamento e conflitos de interesse {.unnumbered}
 
-Esta revisão não recebeu financiamento. Não há conflitos de interesse a declarar.
+Esta revisão não recebeu financiamento de nenhuma fonte. Como apoio não financeiro, o solicitante forneceu um corpus
+de referência (arquivos em Google Drive) que foi usado como fonte complementar de registros, sem participação na
+triagem, na elegibilidade, na extração, na análise ou na redação; a execução usou infraestrutura de agentes de modelo
+de linguagem e as interfaces públicas de programação do PubMed (E-utilities), do Europe PMC, do OpenAlex e do CrossRef.
+Nenhum financiador ou patrocinador teve papel no desenho, na condução, na análise ou na decisão de publicar. Não há
+conflitos de interesse a declarar.
 
 # Disponibilidade dos dados e do código {.unnumbered}
 
-Todos os dados estruturados (registros avaliados, decisões de triagem e elegibilidade, extrações, julgamentos de risco
-de viés, GRADE e entradas das metanálises) e todo o código que produziu as figuras, as tabelas e este documento estão
-no repositório da revisão, no diretório `revisao-sistematica-dgf/`. Textos integrais, resumos de editoras e citações
-literais longas dos artigos não são distribuídos, por direitos autorais.
+Todos os dados estruturados e todo o código que produziu as figuras, as tabelas e este documento estão em
+<https://github.com/scsavio/scsavio.github.io/tree/main/revisao-sistematica-dgf>, no diretório
+`revisao-sistematica-dgf/`: os registros recuperados nas bases (`data/records.json`) e na busca por citações
+(`data/records_citation_search.json`), as decisões de triagem (`data/screening_title_abstract.json`) e de
+elegibilidade (`data/eligibility.json`), as extrações (`data/extraction.json`) e a verificação item a item
+(`data/verification_stats.json`), os julgamentos de risco de viés (`data/rob_domains.json`), o GRADE de cada
+comparação (`data/grade/`), as entradas e os resultados das metanálises (`data/meta_input.json`,
+`data/meta_results.json`), a estratégia de busca completa (`data/search_strategy.md`, reproduzida no Apêndice G) e o
+protocolo, acessível em
+<https://github.com/scsavio/scsavio.github.io/blob/main/revisao-sistematica-dgf/data/protocolo.md>
+(commit `cb78aea`, consultado em 23 de dezembro de 2026). Os demais materiais da revisão também estão versionados: as instruções aos revisores,
+nas quais os critérios de elegibilidade foram fixados, e os formulários de triagem, elegibilidade, extração,
+verificação e adjudicação estão em `scripts/workflows/`.
+
+Textos integrais, resumos de editoras e citações literais longas dos artigos não são distribuídos, por direitos
+autorais. Por esse motivo, os arquivos de registros brutos que carregam os resumos das editoras
+(`data/records_dedup.json` e `data/records_assessed.json`) ficam fora do repositório: o conjunto de registros tal como
+foi avaliado não é redistribuído, e sim reproduzível a partir das strings do Apêndice G com `scripts/run_search.py`.
+Quem quiser auditar uma decisão de triagem contra o resumo precisa recuperar o resumo na base de origem.
 
 # Referências {.unnumbered}
 

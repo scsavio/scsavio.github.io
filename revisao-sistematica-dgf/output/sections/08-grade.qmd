@@ -1,8 +1,27 @@
 # Certeza da evidência (GRADE)
 
-A tabela reúne a certeza da evidência de cada comparação, julgada pelo método GRADE com cinco domínios (risco de viés, inconsistência, evidência indireta, imprecisão e viés de publicação). As comparações com síntese quantitativa trazem a estimativa agrupada; as demais trazem o número de estudos que relatam a função tardia do enxerto (DGF) para aquela comparação.
+A tabela reúne a certeza da evidência de cada comparação, julgada pelo método GRADE com cinco domínios (risco de viés, inconsistência, evidência indireta, imprecisão e viés de publicação). As comparações com síntese quantitativa trazem a estimativa agrupada. As demais trazem a contagem de relatos elegíveis para a pergunta que informam a função tardia do enxerto (DGF), que é maior que o número de estudos a fornecer o contraste — veja a ressalva abaixo.
+
+A certeza foi julgada apenas para o desfecho primário — função tardia do enxerto. Os desfechos secundários pré-especificados (função lenta do enxerto, não função primária, creatinina e TFG precoces, débito urinário, hipercalemia, acidose e cloro, sobrecarga hídrica, eventos cardiovasculares, internação e sobrevida) são relatados nas seções de resultados sem julgamento GRADE, porque são relatados de forma esparsa e incompleta pelos estudos incluídos; a certeza para esses desfechos permanece não avaliada e nenhuma afirmação sobre eles tem respaldo de certeza.
 
 Nenhuma comparação chegou a certeza alta ou moderada. A consequência prática é direta: **este material não sustenta recomendação de conduta**; sustenta, no máximo, a leitura crítica da literatura e o desenho de estudos futuros.
+
+::: {.callout-warning title="Limitação conhecida das colunas de contagem desta tabela"}
+As colunas *Estudos* e *Participantes* das linhas **sem metanálise** contam os relatos elegíveis para aquela
+pergunta que informam DGF em qualquer análise. Isso **não** é o mesmo que o número de estudos que fornecem o
+contraste da comparação, e nas comparações narrativas é maior do que ele — às vezes muito maior. O caso extremo
+é a correção da acidose: a tabela conta 9 relatos e 2.227 participantes porque vários ensaios de tipo de fluido
+são elegíveis para a pergunta e informam DGF, mas **o contraste "corrigir a acidose *versus* não corrigir" repousa
+sobre um único ensaio, com 73 participantes e 13 eventos de DGF**, como diz a subseção *Equilíbrio ácido-base e
+bicarbonato* e a Discussão. Pela mesma razão, as contagens desta tabela divergem das que aparecem no texto das
+seções e no resumo dos achados da Discussão, que seguem a contagem usada no julgamento GRADE de cada comparação.
+
+Onde as duas contagens divergirem, **vale a do texto da seção correspondente**, que é a que descreve o contraste.
+A correção desta tabela, para que cada linha conte apenas os estudos que fornecem o próprio contraste, está
+identificada e pendente; nenhuma conclusão da revisão depende dela, porque a certeza de todas as comparações
+narrativas já é *muito baixa* e nenhuma sustenta recomendação. O defeito é do script que gera a tabela
+(`scripts/build_sof.py`), não dos dados de extração.
+:::
 
 | Comparação | Estudos (randomizados) | Participantes | Efeito sobre DGF | Certeza | Principais rebaixamentos |
 |---|---|---|---|---|---|
@@ -16,7 +35,7 @@ Nenhuma comparação chegou a certeza alta ou moderada. A consequência prática
 | Manitol vs. nenhum diurético ou outro | 7 (0 randomizados) | 1.933 | sem síntese quantitativa; síntese narrativa | **Muito baixa** | risco de viés (muito grave); inconsistência (grave); evidência indireta (grave); imprecisão (grave); viés de publicação (grave) |
 | Teste de estresse com furosemida (prognóstico) | 3 (1 randomizado) | 191 | sem síntese quantitativa; síntese narrativa | **Muito baixa** | risco de viés (muito grave); inconsistência (grave); evidência indireta (grave); imprecisão (muito grave); viés de publicação (grave) |
 
-As contagens desta tabela foram recalculadas a partir dos dados de extração, e não copiadas dos julgamentos GRADE: em duas comparações os julgadores somaram participantes de forma inconsistente com os dados extraídos, e prevaleceu o dado. A coluna *Estudos* conta apenas os relatos que informam DGF para aquela comparação, de modo que é menor que o número total de estudos elegíveis para a pergunta.
+As contagens desta tabela são calculadas por script a partir dos dados de extração, e não copiadas dos julgamentos GRADE. Elas divergem dos julgamentos em várias comparações, pela razão explicada na ressalva acima: o script conta os relatos elegíveis para a pergunta que informam DGF, enquanto o julgamento GRADE e o texto de cada seção contam os estudos que fornecem o contraste. A coluna *Estudos* é, portanto, um limite superior, e não a base da evidência de cada comparação.
 
 **Cristaloide balanceado vs. salina 0,9%.** Evidência de certeza baixa sugere que o cristaloide balanceado, comparado com a salina 0,9% no perioperatório, pode reduzir a função tardia do enxerto no transplante renal (RR 0,80; IC 95% 0,68-0,94), mas o benefício absoluto permanece incerto.
 

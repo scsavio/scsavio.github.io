@@ -115,39 +115,61 @@ def main() -> None:
     (sec / "09-prisma-checklist.qmd").write_text("\n".join(L) + "\n")
 
     # ---- documento principal
-    figs = [("fig-prisma", "figures/prisma_2020.pdf",
-             "Fluxograma PRISMA 2020. De {} registros identificados nas bases e {} relatos da busca por citações, "
-             "{} estudos ({} relatos) foram incluídos.".format(
-                 f"{c['identified_db']:,}".replace(",", "."), c["cs_identified"],
-                 c["studies_included"], c["reports_included"]))]
-    figs.append(("fig-rob", "figures/risco_de_vies.pdf",
-                 "Risco de viés por domínio nos relatos incluídos, com a ferramenta própria de cada desenho: "
-                 "RoB 2 para ensaios randomizados, ROBINS-I V2 para estudos não randomizados, QUADAS-2 para "
-                 "acurácia prognóstica e AMSTAR-2 para revisões sistemáticas."))
-    titulos = {"F1_cristaloide_balanceado_dgf": "Cristaloide balanceado versus soro fisiológico 0,9%, para função tardia do enxerto",
-               "F2_terapia_guiada_metas_dgf": "Terapia hemodinâmica guiada por metas versus conduta convencional, para função tardia do enxerto",
-               "D1_diuretico_alca_dgf": "Diurético de alça versus ausência de diurético, para função tardia do enxerto"}
-    for cid, v in meta.items():
-        p = v.get("primary") or {}
-        if not p:
-            continue
-        d2 = lambda x: f"{x:.2f}".replace(".", ",")   # decimal com virgula, so nos numeros
-        figs.append((f"fig-{cid.split('_')[0].lower()}", f"figures/forest_{cid}.pdf",
-                     f"{titulos.get(cid, v['title'])}. Metanálise exploratória de efeitos aleatórios: "
-                     f"{v['k']} estudos, RR {d2(p['est'])} (IC 95% {d2(p['ci_low'])} a {d2(p['ci_high'])}), "
-                     f"I² = {v['I2']:.0f}%."))
+    TIT_FIG = {
+        "F1_cristaloide_balanceado_dgf":
+            "Cristaloide balanceado versus soro fisiológico 0,9%, para função tardia do enxerto",
+        "F2_terapia_guiada_metas_dgf":
+            "Terapia hemodinâmica guiada por metas versus conduta convencional, para função tardia do enxerto",
+        "D1_diuretico_alca_dgf":
+            "Diurético de alça perioperatório versus ausência de diurético, para função tardia do enxerto",
+    }
+
+    def d2(x):
+        return f"{x:.2f}".replace(".", ",")
+
+    def cap_meta(cid):
+        v = meta[cid]
+        p = v["primary"]
+        return (f"{TIT_FIG[cid]}. Metanálise exploratória de efeitos aleatórios: {v['k']} estudos, "
+                f"RR {d2(p['est'])} (IC 95% {d2(p['ci_low'])} a {d2(p['ci_high'])}), I² = {v['I2']:.0f}%.")
+
+    # A ORDEM IMPORTA: o texto das secoes ja cita "Figura 1" a "Figura 5" nesta sequencia.
+    FIG = {
+      "prisma": ("figures/prisma_2020.pdf",
+                 "Fluxograma PRISMA 2020. De {} registros identificados nas bases e {} relatos da busca por "
+                 "citações, {} estudos ({} relatos) foram incluídos.".format(
+                     f"{c['identified_db']:,}".replace(",", "."), c["cs_identified"],
+                     c["studies_included"], c["reports_included"])),
+      "f1": ("figures/forest_F1_cristaloide_balanceado_dgf.pdf", cap_meta("F1_cristaloide_balanceado_dgf")),
+      "f2": ("figures/forest_F2_terapia_guiada_metas_dgf.pdf", cap_meta("F2_terapia_guiada_metas_dgf")),
+      "d1": ("figures/forest_D1_diuretico_alca_dgf.pdf", cap_meta("D1_diuretico_alca_dgf")),
+      "rob": ("figures/risco_de_vies.pdf",
+              "Risco de viés por domínio nos relatos incluídos, com a ferramenta própria de cada desenho: RoB 2 "
+              "para ensaios randomizados, ROBINS-I V2 para estudos não randomizados, QUADAS-2 para acurácia "
+              "prognóstica e AMSTAR-2 para revisões sistemáticas."),
+    }
+
+    # cada figura vem logo depois da secao que a cita, na ordem em que o texto a numera
+    APOS = {
+        "03-resultados-gerais.qmd": ["prisma"],
+        "04b-tipo-de-cristaloide.qmd": ["f1"],
+        "04c-volume-metas-hemodinamicas.qmd": ["f2"],
+        "05a-diureticos-de-alca.qmd": ["d1"],
+        "10b-apendice-risco-de-vies.qmd": ["rob"],
+    }
     body = []
     for head, f in SECOES:
         if head:
             body.append(head + "\n")
+            continue
+        if (sec / f).exists():
+            body.append("{{< include sections/" + f + " >}}\n")
         else:
-            if (sec / f).exists():
-                body.append("{{< include sections/" + f + " >}}\n")
-            else:
-                body.append(f"<!-- secao ausente: {f} -->\n")
-    figblock = ["\n# Figuras {.unnumbered}\n"]
-    for i, (lab, path, cap) in enumerate(figs, 1):
-        figblock.append(f"![{cap}]({path}){{#{lab} width=100%}}\n")
+            body.append(f"<!-- secao ausente: {f} -->\n")
+        for lab in APOS.get(f, []):
+            caminho, cap = FIG[lab]
+            body.append(f"![{cap}]({caminho}){{#fig-{lab} width=100%}}\n")
+
     qmd = f"""---
 title: "Fluidoterapia e diureticoterapia perioperatórias no transplante renal para prevenção da função tardia do enxerto"
 subtitle: "Revisão sistemática — material de uso exclusivamente educacional"
@@ -195,7 +217,6 @@ número que pretenda citar.**
 :::
 
 {''.join(body)}
-{''.join(figblock)}
 
 # Financiamento e conflitos de interesse {{.unnumbered}}
 

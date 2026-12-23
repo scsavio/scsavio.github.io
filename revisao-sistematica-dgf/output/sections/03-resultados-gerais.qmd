@@ -1,0 +1,49 @@
+# Resultados
+
+## Seleção dos estudos
+
+As buscas recuperaram 2.929 registros (PubMed 904, Europe PMC 745, OpenAlex 1.280) e nenhum veio de plataformas de registro de ensaios. Após a remoção de 1.357 duplicatas, 1.572 registros foram triados por título e resumo e 1.277 foram excluídos, sobretudo por intervenção fora do escopo (E2, n = 597), desenho inelegível (E4, n = 357) e população inelegível (E1, n = 246); os demais motivos foram doador fora do escopo (E6, n = 48), momento da intervenção (E5, n = 22) e desfecho (E3, n = 7). Buscou-se o texto completo de 295 relatos, mas ele não pôde ser obtido para 220; a elegibilidade foi então julgada com texto integral em 75 relatos, com resumo em 192 e apenas com título em 28, sendo que em 3 casos a descrição do estudo em outra revisão sistemática foi usada como fonte complementar. Nessa etapa, 98 relatos foram excluídos (intervenção, n = 39; tipo de publicação, n = 29; ausência de comparação, n = 14; desfecho, n = 8; população, n = 3; doador, n = 2; duplicata, n = 2; momento, n = 1), 34 permaneceram **aguardando classificação** por informação insuficiente e 1 foi excluído tardiamente como duplicata, restando 162 relatos. A busca por citações identificou mais 14 relatos, dos quais 9 não tiveram texto integral recuperado e 3 foram excluídos (doador, n = 2; tipo de publicação, n = 1), somando 11 relatos. O total incluído é de **173 relatos correspondentes a 170 estudos** (3 são publicações adicionais de estudos já representados) (Figura 1). Entre eles, 101 informam DGF, 12 informam função lenta do enxerto (SGF) e 10 informam não função primária (PNF): as três entidades não são intercambiáveis nem igualmente cobertas.
+
+## Características dos estudos incluídos
+
+Predominam estudos observacionais: dos 170 estudos, 100 são não randomizados (NRSI), 54 randomizados, 13 revisões sistemáticas e 3 estudos de acurácia prognóstica. No nível de relato, os 55 ensaios e o único quase-randomizado convivem com 64 coortes retrospectivas, 24 prospectivas e 13 estudos antes-depois. Os tamanhos amostrais variam de dezenas a milhares de participantes: o maior ensaio é o BEST-Fluids (n = 808 randomizados, 807 analisados), que comparou Plasma-Lyte 148 com soro fisiológico 0,9% em transplante de doador falecido [@Collins2023Balanced], e a maior coorte não randomizada reúne 1.966 transplantes consecutivos (a fonte conta transplantes, não receptores individuais). Os dois estudos do teste de estresse com furosemida usaram esquemas distintos: furosemida 1,5 mg/kg intravenosa 3 h após a reperfusão, com volume urinário de 4 h < 350 mL predizendo DGF com sensibilidade de 87,5% e especificidade de 82,9% em 59 receptores de doador falecido (24 com DGF) [@Udomkarnjananun2019Furosemide], e furosemida 100 mg intravenosa após a anastomose vascular, com diurese < 600 mL em 6 h predizendo DGF com área sob a curva de 0,85, sensibilidade de 83% e especificidade de 74% [@McMahon2018The]; ambos os pontos de corte foram escolhidos na própria amostra, o que tende a superestimar o desempenho.
+
+A definição de DGF foi explicitada em apenas 53 dos 173 relatos. Entre essas, 50 ancoram-se na necessidade de diálise ou terapia renal substitutiva na primeira semana pós-transplante (24 dizendo expressamente "7 dias" e outras 24 falando em "primeira semana"), com variações relevantes: o BEST-Fluids classifica como DGF o paciente que morre ou perde o enxerto antes do 7.º dia [@Collins2023Balanced], e alguns protocolos excluem diálises motivadas apenas por hipercalemia ou hipervolemia. As exceções usam critérios cinéticos — meia-vida da creatinina sérica superior a 3 dias [@Fontana2005Impact] e início de função nos 3 primeiros dias de pós-operatório [@Thomsen1987Influence] — e uma metanálise não declara a definição operacional adotada nem as definições dos ensaios que agregou [@Chang2025Plasmalyte]. Essa heterogeneidade precede qualquer problema estatístico e limita a comparabilidade entre estudos.
+
+| Característica | Categoria | Relatos (n = 173) | % |
+|---|---|---:|---:|
+| Desenho | Coorte retrospectiva | 64 | 37,0 |
+| | Ensaio clínico randomizado | 55 | 31,8 |
+| | Coorte prospectiva | 24 | 13,9 |
+| | Antes-depois | 13 | 7,5 |
+| | Revisão sistemática com metanálise | 12 | 6,9 |
+| | Acurácia prognóstica | 3 | 1,7 |
+| | Quase-randomizado | 1 | 0,6 |
+| | Revisão sistemática sem metanálise | 1 | 0,6 |
+| Tipo de doador | Falecido | 61 | 35,3 |
+| | Vivo | 44 | 25,4 |
+| | Misto (vivo e falecido) | 21 | 12,1 |
+| | Não relatado ou não classificável | 47 | 27,2 |
+| Década de publicação | 1970–1979 | 3 | 1,7 |
+| | 1980–1989 | 12 | 6,9 |
+| | 1990–1999 | 9 | 5,2 |
+| | 2000–2009 | 17 | 9,8 |
+| | 2010–2019 | 54 | 31,2 |
+| | 2020–2026 | 78 | 45,1 |
+| Base da extração | Texto integral | 60 | 34,7 |
+| | Somente resumo | 102 | 59,0 |
+| | Resumo + fonte secundária | 11 | 6,4 |
+
+O tipo de doador foi classificado a partir do campo de extração em texto livre e permaneceu indeterminado em 47 relatos. Quase metade dos relatos é de 2020 em diante, mas 24 são anteriores a 2000 e descrevem práticas de reposição volêmica e imunossupressão que provavelmente já não correspondem ao cuidado atual. O dado mais importante da tabela é a última linha: **102 dos 173 relatos (59,0%) foram extraídos apenas do resumo** e **11 (6,4%) tiveram parte dos dados obtida da descrição do estudo em outra revisão sistemática** (campo `secondary_source`); apenas 60 (34,7%) foram lidos integralmente.
+
+## Risco de viés
+
+Cada relato foi avaliado com a ferramenta adequada ao seu desenho: RoB 2 em 55 relatos (53 ensaios randomizados, 1 quase-randomizado e 1 estudo de acurácia com braços aleatorizados), ROBINS-I V2 em 103 (101 NRSI e 2 estudos randomizados cuja análise efetiva foi não randomizada), QUADAS-2 em 2 e AMSTAR-2 em 13 revisões sistemáticas. Entre os ensaios avaliados com RoB 2, **apenas 1 alcançou baixo risco de viés** — o BEST-Fluids [@Collins2023Balanced] —, 42 ficaram em "algumas preocupações" e 12 em alto risco; o domínio mais problemático foi a seleção do resultado relatado (D5: 51/55 em "algumas preocupações"), seguido dos desvios da intervenção pretendida (D2: 10 em alto risco). Entre os 103 relatos avaliados pelo ROBINS-I V2, **81 têm risco grave e 22 risco crítico — nenhum em risco baixo ou moderado**. O domínio dominante é o confundimento (D1: 78 graves e 20 críticos), coerente com desenhos em que a escolha do fluido, do diurético ou da meta hemodinâmica acompanha a gravidade do receptor e a qualidade do enxerto. As 13 revisões sistemáticas foram julgadas de confiança criticamente baixa em 11 casos e baixa em 2 [@Imran2024Perioperative; @Klonarakis2024The], e os 2 estudos de acurácia ficaram em alto risco pelo QUADAS-2, pelo domínio do teste índice.
+
+Essa classificação precisa ser lida com uma ressalva estrutural. Julgar risco de viés a partir de um resumo tende a piorar o resultado, porque a ausência de descrição é registrada como ausência de controle: entre os 103 relatos avaliados pelo ROBINS-I V2, o julgamento de domínio foi "sem informação" em 72/103 no domínio 4 (desvios das intervenções pretendidas), 56/103 no domínio 3 (seleção dos participantes), 52/103 no domínio 6 (mensuração do desfecho) e 43/103 no domínio 5 (dados faltantes). Nenhum relato extraído apenas do resumo atingiu baixo risco em qualquer ferramenta. Portanto, **parte substancial do risco "grave" reflete falta de informação acessível aos revisores, e não falha metodológica comprovada** — o que impede tanto absolver quanto condenar esses estudos.
+
+## Verificação da extração
+
+Dos 173 relatos extraídos, 172 passaram por verificação independente contra a fonte: foram conferidos 21.510 itens numéricos (média de 125 por relato verificado), com 620 correções numéricas, 926 acréscimos de dados antes omitidos e 76 mudanças de julgamento de risco de viés. A verificação alterou pelo menos um número em 157 dos 172 relatos verificados (91,3%) e alterou o risco de viés em 40 (23,3%); o veredito final foi "corrigido" em 162 e "confirmado" em 10. Um relato não teve verificação independente concluída [@Baar2020Early], após duas tentativas interrompidas, e seus dados foram usados com essa ressalva.
+
+A leitura desses números é dupla. A taxa de erro por item numérico foi baixa (620/21.510, ou 2,9%), mas a taxa de relatos com pelo menos um erro foi alta: uma extração feita por inteligência artificial sem conferência não deve ser tratada como confiável no nível do estudo. Além disso, triagem, extração, avaliação de risco de viés e verificação foram executadas por agentes do mesmo modelo, sem conferência humana, de modo que erros sistemáticos compartilhados entre os agentes não seriam detectados por esse desenho. Esta revisão é educacional e não constitui protocolo assistencial.

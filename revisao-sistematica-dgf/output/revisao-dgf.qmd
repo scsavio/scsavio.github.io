@@ -45,36 +45,33 @@ número que pretenda citar.**
 :::
 
 # Resumo {.unnumbered}
-<!-- secao ausente: 00-resumo.qmd -->
-<!-- secao ausente: 01-introducao.qmd -->
+{{< include sections/00-resumo.qmd >}}
+{{< include sections/01-introducao.qmd >}}
 {{< include sections/02-metodos.qmd >}}
-<!-- secao ausente: 03-resultados-gerais.qmd -->
+{{< include sections/03-resultados-gerais.qmd >}}
+![Fluxograma PRISMA 2020. De 2.929 registros identificados nas bases e 14 relatos da busca por citações, 170 estudos (173 relatos) foram incluídos.](figures/prisma_2020.pdf){#fig-prisma width=100%}
 ## Fluidoterapia
 {{< include sections/04a-volemia-pre-operatoria.qmd >}}
-<!-- secao ausente: 04b-tipo-de-cristaloide.qmd -->
-<!-- secao ausente: 04c-volume-metas-hemodinamicas.qmd -->
-<!-- secao ausente: 04d-pos-operatorio-coloides-acidobase.qmd -->
+{{< include sections/04b-tipo-de-cristaloide.qmd >}}
+![Cristaloide balanceado versus soro fisiológico 0,9%, para função tardia do enxerto. Metanálise exploratória de efeitos aleatórios: 9 estudos, RR 0,80 (IC 95% 0,68 a 0,94), I² = 0%.](figures/forest_F1_cristaloide_balanceado_dgf.pdf){#fig-f1 width=100%}
+{{< include sections/04c-volume-metas-hemodinamicas.qmd >}}
+![Terapia hemodinâmica guiada por metas versus conduta convencional, para função tardia do enxerto. Metanálise exploratória de efeitos aleatórios: 4 estudos, RR 0,93 (IC 95% 0,62 a 1,40), I² = 0%.](figures/forest_F2_terapia_guiada_metas_dgf.pdf){#fig-f2 width=100%}
+{{< include sections/04d-pos-operatorio-coloides-acidobase.qmd >}}
 ## Diureticoterapia
-<!-- secao ausente: 05a-diureticos-de-alca.qmd -->
-<!-- secao ausente: 05b-manitol-fst-outros.qmd -->
-<!-- secao ausente: 06-integracao.qmd -->
+{{< include sections/05a-diureticos-de-alca.qmd >}}
+![Diurético de alça perioperatório versus ausência de diurético, para função tardia do enxerto. Metanálise exploratória de efeitos aleatórios: 2 estudos, RR 1,02 (IC 95% 0,75 a 1,40), I² = 0%.](figures/forest_D1_diuretico_alca_dgf.pdf){#fig-d1 width=100%}
+{{< include sections/05b-manitol-fst-outros.qmd >}}
+{{< include sections/06-integracao.qmd >}}
 {{< include sections/08-grade.qmd >}}
-<!-- secao ausente: 07-discussao.qmd -->
+{{< include sections/07-discussao.qmd >}}
 # Apêndices {.unnumbered}
 {{< include sections/09-prisma-checklist.qmd >}}
 {{< include sections/10a-apendice-caracteristicas.qmd >}}
 {{< include sections/10b-apendice-risco-de-vies.qmd >}}
+![Risco de viés por domínio nos relatos incluídos, com a ferramenta própria de cada desenho: RoB 2 para ensaios randomizados, ROBINS-I V2 para estudos não randomizados, QUADAS-2 para acurácia prognóstica e AMSTAR-2 para revisões sistemáticas.](figures/risco_de_vies.pdf){#fig-rob width=100%}
 {{< include sections/10c-apendice-proveniencia.qmd >}}
 {{< include sections/10d-apendice-excluidos.qmd >}}
 {{< include sections/10e-apendice-metanalise.qmd >}}
-
-
-# Figuras {.unnumbered}
-![Fluxograma PRISMA 2020. De 2.929 registros identificados nas bases e 14 relatos da busca por citações, 170 estudos (173 relatos) foram incluídos.](figures/prisma_2020.pdf){#fig-prisma width=100%}
-![Risco de viés por domínio nos relatos incluídos, com a ferramenta própria de cada desenho: RoB 2 para ensaios randomizados, ROBINS-I V2 para estudos não randomizados, QUADAS-2 para acurácia prognóstica e AMSTAR-2 para revisões sistemáticas.](figures/risco_de_vies.pdf){#fig-rob width=100%}
-![Cristaloide balanceado versus soro fisiológico 0,9%, para função tardia do enxerto. Metanálise exploratória de efeitos aleatórios: 9 estudos, RR 0,80 (IC 95% 0,68 a 0,94), I² = 0%.](figures/forest_F1_cristaloide_balanceado_dgf.pdf){#fig-f1 width=100%}
-![Terapia hemodinâmica guiada por metas versus conduta convencional, para função tardia do enxerto. Metanálise exploratória de efeitos aleatórios: 4 estudos, RR 0,93 (IC 95% 0,62 a 1,40), I² = 0%.](figures/forest_F2_terapia_guiada_metas_dgf.pdf){#fig-f2 width=100%}
-![Diurético de alça versus ausência de diurético, para função tardia do enxerto. Metanálise exploratória de efeitos aleatórios: 2 estudos, RR 1,02 (IC 95% 0,75 a 1,40), I² = 0%.](figures/forest_D1_diuretico_alca_dgf.pdf){#fig-d1 width=100%}
 
 
 # Financiamento e conflitos de interesse {.unnumbered}

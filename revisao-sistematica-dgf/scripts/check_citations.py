@@ -26,7 +26,8 @@ def main() -> None:
     usadas, por_secao, invalidas = Counter(), {}, {}
     for f in sorted((out / "sections").glob("*.qmd")):
         txt = CODE.sub(" ", f.read_text())
-        ks = CITE.findall(txt)
+        # pandoc nao inclui pontuacao final na chave: "[@Chave]." cita "Chave"
+        ks = [k.rstrip(".:,;-") for k in CITE.findall(txt)]
         por_secao[f.name] = len(ks)
         usadas.update(k for k in ks if not XREF.match(k))
         # @fig-, @tbl-, @sec-, @eq- sao referencias cruzadas do Quarto, nao citacoes

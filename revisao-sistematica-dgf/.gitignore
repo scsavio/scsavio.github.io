@@ -1,0 +1,9 @@
+# registros completos com resumos (texto de editoras): reproduzíveis com scripts/run_search.py
+data/records_dedup.json
+data/records_assessed.json
+# artefatos de renderização
+output/*_files/
+output/.quarto/
+*.aux
+*.log
+__pycache__/

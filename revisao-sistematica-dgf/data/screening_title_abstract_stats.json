@@ -1,0 +1,29 @@
+{
+  "n_screened": 1572,
+  "both_advance": 276,
+  "both_exclude": 1277,
+  "discordant": 19,
+  "raw_agreement": 0.9879,
+  "cohen_kappa": 0.959,
+  "status": {
+    "excluido": 1277,
+    "avanca": 295
+  },
+  "how": {
+    "consenso": 1553,
+    "discordante_avanca": 19
+  },
+  "exclusion_reasons_consensus_or_adjudicated": {
+    "E2_intervention": 597,
+    "E4_design": 357,
+    "E1_population": 246,
+    "E6_donor": 48,
+    "E5_timing": 22,
+    "E3_outcome": 7
+  },
+  "context_flagged_excluded": 67,
+  "advance_by_gate": {
+    "Q3/Q4": 108,
+    "Q1/Q2 ou sem metrica": 187
+  }
+}

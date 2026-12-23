@@ -1,0 +1,22 @@
+{
+  "after_dedup": 1572,
+  "quartile_distribution": {
+    "Q1": 657,
+    "Q2": 368,
+    "Q3": 366,
+    "Q4": 158,
+    "Unknown": 23
+  },
+  "quartile_source": {
+    "scimago2024": 624,
+    "openalex_estimado": 925,
+    "sem_metrica": 23
+  },
+  "quality_gate_pass": 1048,
+  "quality_gate_fail_Q3_Q4": 524,
+  "doi_present": 1404,
+  "doi_valid": 1404,
+  "doi_invalid_reasons": {},
+  "no_doi": 168,
+  "gate_pass_with_invalid_doi": 0
+}

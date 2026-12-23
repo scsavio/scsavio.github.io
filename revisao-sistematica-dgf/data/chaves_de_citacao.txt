@@ -1,0 +1,221 @@
+Chaves validas para [@chave]. NAO invente chaves fora desta lista.
+
+ALKouny2022Crystalloid | ALKouny 2022 | coorte retrospectiva | n=138 | ROBINS-I V2: Grave | base: fulltext
+Abdallah2014Comparison | Abdallah 2014 | ECR | n=44 | RoB 2: Algumas preocupações | base: abstract_only
+Abramowicz1996Prevention | Abramowicz 1996 | antes-depois | n=345 | ROBINS-I V2: Grave | base: abstract_only
+Adelmann2018Central | Adelmann 2018 | coorte retrospectiva | n=290 | ROBINS-I V2: Grave | base: abstract_only
+Aditya2026Comparison | Aditya 2026 | ECR | n=82 | RoB 2: Alto | base: fulltext
+Adwaney2017Perioperative | Adwaney 2017 | antes-depois | n=95 | ROBINS-I V2: Grave | base: fulltext
+Ahn2024Intraoperative | Ahn 2024 | coorte retrospectiva | n=202 | ROBINS-I V2: Grave | base: fulltext
+AlAlawyat2026Impact | Al Alawyat 2026 | coorte retrospectiva | n=113 | ROBINS-I V2: Grave | base: abstract_only
+Aleysae2024Do | Aleysae 2024 | coorte retrospectiva | n=78 | ROBINS-I V2: Grave | base: abstract_only
+Arslantas2019Normal | Arslantas 2019 | coorte prospectiva | n=60 | ROBINS-I V2: Grave | base: abstract_only
+Aulakh2015Influence | Aulakh 2015 | coorte retrospectiva | n=98 | ROBINS-I V2: Grave | base: fulltext
+Baar2020Early | Baar 2020 | coorte retrospectiva | n=445 | ROBINS-I V2: Crítico | base: fulltext
+Bacchi2010The | Bacchi 2010 | coorte retrospectiva | n=155 | ROBINS-I V2: Grave | base: abstract_only
+Bajraktari2023Mean | Bajraktari 2023 | coorte retrospectiva | n=None | ROBINS-I V2: Grave | base: abstract_only
+Baquero1987Dopamine | Baquero A 1987 | coorte prospectiva | n=None | ROBINS-I V2: Grave | base: abstract_plus_secondary_review
+Barry1980Failure | Barry JM 1980 | coorte prospectiva | n=None | ROBINS-I V2: Grave | base: abstract_plus_secondary_review
+Beltramino2025The | Beltramino 2025 | coorte prospectiva | n=30 | ROBINS-I V2: Crítico | base: fulltext
+Bewick1975Shortterm | Bewick 1975 | coorte retrospectiva | n=200 | ROBINS-I V2: Crítico | base: abstract_plus_secondary_review
+Bhandari2004Early | Bhandari S 2004 | coorte retrospectiva | n=Group A (LD) 57; Group B (no LD) 42 (secondary: Sandal 2018 Table 2, 'n' column; total not printed; not stated whether these are enrolled or analysed numbers) | ROBINS-I V2: Crítico | base: abstract_plus_secondary_review
+Blaha1985The | Bláha 1985 | antes-depois | n=None | ROBINS-I V2: Grave | base: abstract_only
+Botea2025Pediatric | Botea LM 2025 | coorte retrospectiva | n=47 | ROBINS-I V2: Grave | base: abstract_only
+Brauer2010Effect | Brauer 2010 | coorte retrospectiva | n=None | ROBINS-I V2: Grave | base: abstract_only
+Bura2023The | Bura 2023 | coorte prospectiva | n=98 | ROBINS-I V2: Grave | base: fulltext
+Campos2012Do | Campos 2012 | coorte retrospectiva | n=1966 | ROBINS-I V2: Grave | base: abstract_only
+Carlier1982Maximal | Carlier 1982 | ECR | n=120 | ROBINS-I V2: Grave | base: abstract_only
+Carlier1986Anesthetic | Carlier 1986 | antes-depois | n=1362 | ROBINS-I V2: Crítico | base: abstract_only
+CarvalhoPereira2024Balanced | Carvalho Pereira 2024 | revisão sistemática com metanálise | n=1668 | AMSTAR-2: Criticamente baixa | base: abstract_only
+Cavaleri2019Perioperative | Cavaleri 2019 | antes-depois | n=66 | ROBINS-I V2: Grave | base: fulltext
+Chang2024Comparative | Chang 2024 | revisão sistemática com metanálise | n=1717 | AMSTAR-2: Criticamente baixa | base: fulltext
+Chang2025Plasmalyte | Chang 2025 | revisão sistemática com metanálise | n=1197 | AMSTAR-2: Criticamente baixa | base: fulltext
+Chang2026Intraoperative | Chang 2026 | revisão sistemática com metanálise | n=None | AMSTAR-2: Criticamente baixa | base: abstract_only
+Chen2026PeriReperfusion | Chen 2026 | coorte retrospectiva | n=246 | ROBINS-I V2: Grave | base: abstract_only
+Cho2005Fluid | Cho 2005 | coorte prospectiva | n=79 | ROBINS-I V2: Grave | base: abstract_only
+Choo2023A | Choo 2023 | revisão sistemática com metanálise | n=607 | AMSTAR-2: Criticamente baixa | base: abstract_only
+Collange2016Intraoperative | Collange 2016 | coorte prospectiva | n=40 | ROBINS-I V2: Grave | base: abstract_only
+Collins2023Balanced | Collins MG 2023 | ECR | n=807 | RoB 2: Baixo | base: fulltext
+Corbella2018Cardiac | Corbella 2018 | ECR | n=50 | RoB 2: Algumas preocupações | base: fulltext
+Dawidson1987Intravascular | Dawidson I 1987 | ECR | n=17 | RoB 2: Algumas preocupações | base: abstract_only
+Dawidson1992Intraoperative | Dawidson 1992 | coorte prospectiva | n=438 | ROBINS-I V2: Grave | base: abstract_only
+DeCassai2020Pulse | De Cassai 2020 | ECR | n=39 | RoB 2: Algumas preocupações | base: fulltext
+DeRosa2026Acute | DeRosa 2026 | coorte retrospectiva | n=200 | ROBINS-I V2: Crítico | base: abstract_only
+Diderich1978Effect | Diderich PNM 1978 | ECR | n=None | RoB 2: Alto | base: abstract_plus_secondary_review
+Donmez2026Do | Donmez 2026 | coorte retrospectiva | n=97 | ROBINS-I V2: Grave | base: abstract_only
+Dupont2022A | Dupont 2022 | coorte prospectiva | n=55 | ROBINS-I V2: Grave | base: fulltext
+Efune2020Intravenous | Efune 2020 | coorte prospectiva | n=180 | ROBINS-I V2: Grave | base: abstract_only
+Etezadi2012Effects | Etezadi 2012 | ECR | n=108 | RoB 2: Alto | base: fulltext
+Etezadi2017The | Etezadi F 2017 | ECR | n=106 | RoB 2: Alto | base: fulltext
+Fabes2023GoalDirected | Fabes 2023 | coorte retrospectiva | n=56 | ROBINS-I V2: Grave | base: abstract_only
+Fahmy2025Extravascular | Fahmy 2025 | ECR | n=32 | RoB 2: Algumas preocupações | base: abstract_only
+Fathi2018Treatment | Fathi 2018 | ECR | n=40 | RoB 2: Algumas preocupações | base: abstract_only
+Fernandes2026Timing | Fernandes 2026 | coorte retrospectiva | n=289 | ROBINS-I V2: Grave | base: fulltext
+Ferris2003Early | Ferris 2003 | coorte retrospectiva | n=77 | ROBINS-I V2: Grave | base: abstract_only
+Fontana2005Impact | Fontana 2005 | coorte retrospectiva | n=174 | ROBINS-I V2: Crítico | base: abstract_only
+Freitas2018Perioperative | Freitas MHB 2018 | coorte retrospectiva | n=310 | ROBINS-I V2: Grave | base: fulltext
+Ghorbani2011HalfSaline | Ghorbani A 2011 | ECR | n=70 | RoB 2: Alto | base: fulltext
+Ghozloujeh2024Diuretic | Ghozloujeh 2024 | coorte retrospectiva | n=330 | ROBINS-I V2: Crítico | base: fulltext
+Gianello1995Effect | Gianello 1995 | ECR | n=40 | RoB 2: Algumas preocupações | base: abstract_only
+GingellLittlejohn2013Belowtarget | Gingell-Littlejohn 2013 | coorte prospectiva | n=149 | ROBINS-I V2: Grave | base: abstract_only
+Girerd2026Eplerenone | Girerd 2026 | ECR | n=132 | RoB 2: Algumas preocupações | base: fulltext
+Go2019Exposure | Go 2019 | coorte retrospectiva | n=200 | ROBINS-I V2: Grave | base: fulltext
+Goh2018A | Goh 2018 | coorte retrospectiva | n=73 | ROBINS-I V2: Grave | base: abstract_only
+GonzalezCastro2018Influence | González-Castro 2018 | coorte retrospectiva | n=None | ROBINS-I V2: Grave | base: abstract_only
+Goyal2021A | Goyal 2021 | ECR | n=75 | RoB 2: Alto | base: fulltext
+Gueutin2011Hydration | Gueutin 2011 | coorte prospectiva | n=50 | ROBINS-I V2: Crítico | base: abstract_only
+Gupta2026Pulse | Gupta 2026 | ECR | n=50 | RoB 2: Algumas preocupações | base: fulltext
+Gwon2021Excessive | Gwon 2021 | coorte retrospectiva | n=178 | ROBINS-I V2: Grave | base: abstract_only
+Hadimioglu2008The | Hadimioglu 2008 | ECR | n=90 | RoB 2: Algumas preocupações | base: fulltext
+Hanif2011Outcome | Hanif 2011 | antes-depois | n=149 | ROBINS-I V2: Grave | base: abstract_only
+Harbell2021Intraoperative | Harbell 2021 | coorte retrospectiva | n=1171 | ROBINS-I V2: Grave | base: abstract_only
+Hashemian2024Predictors | Hashemian 2024 | coorte retrospectiva | n=97 | ROBINS-I V2: Grave | base: abstract_only
+Hayes2024A | Hayes 2024 | ECR | n=137 | RoB 2: Algumas preocupações | base: fulltext
+Hirata2009Influence | Hirata 2009 | coorte retrospectiva | n=92 | ROBINS-I V2: Grave | base: abstract_only
+Hokema2011Is | Hokema 2011 | coorte retrospectiva | n=113 | ROBINS-I V2: Grave | base: abstract_only
+Imamovic2009IMPACT | Imamović 2009 | coorte prospectiva | n=74 | ROBINS-I V2: Crítico | base: abstract_only
+Imran2024Perioperative | Imran 2024 | revisão sistemática com metanálise | n=1634 | AMSTAR-2: Baixa | base: fulltext
+Jahangir2021Comparison | Jahangir 2021 | revisão sistemática com metanálise | n=726 | AMSTAR-2: Criticamente baixa | base: fulltext
+Jia2021Early | Jia 2021 | coorte retrospectiva | n=852 | ROBINS-I V2: Crítico | base: fulltext
+Jorgensen1992MinnesotaALG | Jørgensen KA 1992 | antes-depois | n=Era 1: 91; Era 2: 32 (secondary: Sandal 2018 Table 2, 'n' column; total not printed; not stated whether these are enrolled or analysed numbers) | ROBINS-I V2: Crítico | base: abstract_plus_secondary_review
+Jung2022Effects | Jung 2022 | coorte retrospectiva | n=282 | ROBINS-I V2: Grave | base: fulltext
+Kanithi2017Effect | Kanithi 2017 | ECR | n=30 | RoB 2: Algumas preocupações | base: abstract_plus_secondary_review
+Kannan2022The | Kannan 2022 | ECR | n=70 | RoB 2: Alto | base: abstract_only
+Kaufmann2019Modifiable | Kaufmann 2019 | coorte retrospectiva | n=380 | ROBINS-I V2: Grave | base: abstract_only
+Kaur2020To | Kaur 2020 | ECR | n=60 | RoB 2: Algumas preocupações | base: fulltext
+Khajavi2008Effects | Khajavi 2008 | ECR | n=52 | RoB 2: Algumas preocupações | base: fulltext
+Kikic2009Effect | Kikić 2009 | ECR | n=220 | RoB 2: Algumas preocupações | base: fulltext
+Kim2013Comparison | Kim SY 2013 | ECR | n=60 | RoB 2: Algumas preocupações | base: fulltext
+Kim2015The | Kim 2015 | coorte retrospectiva | n=103 | ROBINS-I V2: Grave | base: abstract_only
+Kinoshita2020Optimizing | Kinoshita 2020 | coorte retrospectiva | n=106 | ROBINS-I V2: Crítico | base: abstract_only
+Klonarakis2024The | Klonarakis 2024 | revisão sistemática com metanálise | n=205 | AMSTAR-2: Baixa | base: fulltext
+Kolodzie2021Perioperative | Kolodzie 2021 | coorte retrospectiva | n=2515 | ROBINS-I V2: Grave | base: abstract_only
+Koning1997Risk | Koning, O H 1997 | coorte prospectiva | n=547 | ROBINS-I V2: Crítico | base: abstract_only
+Kreis1977Biologic | Kreis H 1977 | coorte retrospectiva | n=225 | ROBINS-I V2: Grave | base: abstract_plus_secondary_review
+Kumar2026Comparison | Kumar 2026 | ECR | n=111 | RoB 2: Alto | base: fulltext
+Kumar2026Comparisonb | Kumar 2026 | ECR | n=111 | RoB 2: Algumas preocupações | base: abstract_only
+Kurniawaty2025Association | Kurniawaty 2025 | coorte retrospectiva | n=65 | ROBINS-I V2: Grave | base: abstract_only
+Laar2021Effect | van de Laar 2021 | revisão sistemática com metanálise | n=1143 | AMSTAR-2: Criticamente baixa | base: abstract_only
+Lachance1985Effect | Lachance, Steven L. 1985 | quase-randomizado | n=50 | RoB 2: Alto | base: abstract_only
+Lahsaee2012Effects | Lahsaee M 2012 | ECR | n=None | RoB 2: Alto | base: abstract_plus_secondary_review
+Laici2026Impact | Laici 2026 | ECR | n=181 | RoB 2: Algumas preocupações | base: fulltext
+Le2026Pulse | Le 2026 | coorte prospectiva | n=80 | ROBINS-I V2: Grave | base: fulltext
+Levine2024Prospective | Levine 2024 | coorte prospectiva | n=162 | ROBINS-I V2: Grave | base: fulltext
+Liang2007Usage | Liang 2007 | ECR | n=52 | RoB 2: Algumas preocupações | base: abstract_only
+Liang2008Perioperative | 梁思敏 (Liang Simin; romanised by the extractor) 2008 | coorte prospectiva | n=52 | ROBINS-I V2: Grave | base: abstract_only
+Lin2023Intraoperative | Lin 2023 | coorte retrospectiva | n=42 | ROBINS-I V2: Grave | base: abstract_only
+Liu2013Comparison | Liu 2013 | coorte prospectiva | n=71 | ROBINS-I V2: Grave | base: abstract_only
+Malyala2024Establishing | Malyala 2024 | coorte retrospectiva | n=545 | ROBINS-I V2: Grave | base: abstract_only
+Manfro2026Ringer | Manfro 2026 | antes-depois | n=257 | ROBINS-I V2: Grave | base: fulltext
+Masri2025The | Masri 2025 | coorte retrospectiva | n=179 | ROBINS-I V2: Grave | base: abstract_only
+McMahon2018The | McMahon 2018 | acurácia prognóstica | n=None | QUADAS-2: Alto | base: abstract_only
+Medeiros2023A | Medeiros 2023 | ECR | n=53 | RoB 2: Algumas preocupações | base: fulltext
+Michelet2017Intraoperative | Michelet 2017 | coorte retrospectiva | n=102 | ROBINS-I V2: Grave | base: abstract_only
+Mijovska2017The | Mijovska (citation prints 'Mijovska, Maja Mojsova') 2017 | coorte prospectiva | n=60 | ROBINS-I V2: Grave | base: abstract_only
+Modi2012A | Modi MP 2012 | ECR | n=74 | RoB 2: Algumas preocupações | base: abstract_plus_secondary_review
+Mohammed2019Comparative | Mohammed 2019 | coorte prospectiva | n=120 | ROBINS-I V2: Grave | base: abstract_only
+Nesseler2020Association | Nesseler 2020 | coorte retrospectiva | n=359 | ROBINS-I V2: Grave | base: abstract_only
+NieuwenhuijsMoeke2019Intraoperative | Nieuwenhuijs-Moeke 2019 | coorte retrospectiva | n=275 | ROBINS-I V2: Grave | base: fulltext
+Nishimura2022Relevance | Nishimura 2022 | coorte retrospectiva | n=88 | ROBINS-I V2: Grave | base: abstract_only
+Nuraei2010The | Nuraei, Navid 2010 | ECR | n=108 | RoB 2: Algumas preocupações | base: abstract_only
+OMalley2005A | O'Malley 2005 | ECR | n=51 | RoB 2: Algumas preocupações | base: abstract_only
+Othman2010The | Othman 2010 | ECR | n=40 | RoB 2: Algumas preocupações | base: fulltext
+Pfortmueller2017Acetatebuffered | Pfortmueller 2017 | ECR | n=150 | RoB 2: Algumas preocupações | base: fulltext
+PornFeldman2021Fluid | Porn-Feldman 2021 | coorte retrospectiva | n=81 | ROBINS-I V2: Crítico | base: abstract_only
+Potura2015An | Potura 2015 | ECR | n=150 | RoB 2: Algumas preocupações | base: abstract_only
+Pourfakhr2019Effects | Pourfakhr 2019 | ECR | n=100 | RoB 2: Algumas preocupações | base: abstract_only
+Pourfakhr2020Half | Pourfakhr 2020 | ECR | n=100 | RoB 2: Algumas preocupações | base: fulltext
+Pulver2025Outcomes | Pulver 2025 | coorte retrospectiva | n=None | ROBINS-I V2: Crítico | base: abstract_only
+Rajagopalan1986Prevention | Rajagopalan 1986 | coorte retrospectiva | n=100 | ROBINS-I V2: Grave | base: abstract_only
+Rajmohan2022Anesthetic | Rajmohan 2022 | coorte retrospectiva | n=100 | ROBINS-I V2: Crítico | base: fulltext
+Razzaghi2004A | Razzaghi 2004 | ECR | n=100 | RoB 2: Algumas preocupações | base: abstract_only
+Reiterer2020Mannitol | Reiterer 2020 | ECR | n=32 | RoB 2: Algumas preocupações | base: fulltext
+Saini2021Normal | Saini 2021 | ECR | n=180 | RoB 2: Algumas preocupações | base: fulltext
+Sandal2018The | Sandal 2018 | revisão sistemática | n=None | AMSTAR-2: Criticamente baixa | base: fulltext
+Sawasdichai2026Randomized | Sawasdichai 2026 | ECR | n=134 | RoB 2: Alto | base: fulltext
+Schutt2017Living | Schutt 2017 | coorte retrospectiva | n=111 | ROBINS-I V2: Grave | base: abstract_only
+Shackleton1988Effect | Shackleton 1988 | coorte retrospectiva | n=22 grafts per group for poor initial function ('None of the 22 grafts in group I'; '9 of their 22' in group II); not stated for the other outcomes | ROBINS-I V2: Grave | base: abstract_only
+Shah2014Effect | Shah 2014 | ECR | n=80 | RoB 2: Algumas preocupações | base: abstract_only
+Singh2022Timing | Singh 2022 | ECR | n=40 | RoB 2: Alto | base: fulltext
+Smudla2019Systolic | Smudla 2019 | coorte retrospectiva | n=122 | ROBINS-I V2: Crítico | base: abstract_only
+Snoeijs2007Recipient | Snoeijs 2007 | coorte retrospectiva | n=177 | ROBINS-I V2: Grave | base: abstract_only
+SosaBarrios2026PointofCare | Sosa Barrios 2026 | antes-depois | n=71 | ROBINS-I V2: Crítico | base: fulltext
+Srivastava2015Effect | Srivastava 2015 | antes-depois | n=214 | ROBINS-I V2: Grave | base: abstract_only
+Szempruch2023Normal | Szempruch 2023 | coorte retrospectiva | n=507 | ROBINS-I V2: Grave | base: abstract_only
+Talbot1998Early | Talbot 1998 | coorte retrospectiva | n=59 | ROBINS-I V2: Crítico | base: abstract_only
+Taylor2016Intraoperative | Taylor 2016 | coorte retrospectiva | n=156 | ROBINS-I V2: Grave | base: abstract_plus_secondary_review
+Teblick2020Does | Téblick 2020 | antes-depois | n=72 | ROBINS-I V2: Grave | base: abstract_only
+Thomsen1987Influence | Thomsen 1987 | antes-depois | n=61 | ROBINS-I V2: Grave | base: abstract_only
+Tiggeler1985Prevention | Tiggeler 1985 | coorte prospectiva | n=61 | ROBINS-I V2: Grave | base: abstract_only
+Toshniwal2025A | Toshniwal 2025 | ECR | n=70 | RoB 2: Algumas preocupações | base: abstract_only
+Toth1998Effect | Tóth 1998 | coorte prospectiva | n=121 | ROBINS-I V2: Crítico | base: abstract_only
+TrujilloZea2015Lactated | Trujillo-Zea 2015 | revisão sistemática com metanálise | n=237 | AMSTAR-2: Criticamente baixa | base: abstract_only
+Udomkarnjananun2019Furosemide | Udomkarnjananun 2019 | acurácia prognóstica | n=59 | QUADAS-2: Alto | base: abstract_only
+VanBiesen2000Peritoneal | Van Biesen 2000 | coorte retrospectiva | n=119 | ROBINS-I V2: Grave | base: abstract_only
+VanLoo1998Pretransplantation | Van Loo 1998 | ECR | n=57 | ROBINS-I V2: Grave | base: abstract_only
+Varga2026BaselineReferenced | Varga 2026 | coorte retrospectiva | n=60 | ROBINS-I V2: Grave | base: fulltext
+Vu2026GoalDirected | Vu 2026 | ECR | n=40 | RoB 2: Algumas preocupações | base: abstract_only
+Wan2016Normal | Wan 2016 | revisão sistemática com metanálise | n=477 | AMSTAR-2: Criticamente baixa | base: abstract_only
+Wan2025Balanced | Wan 2025 | revisão sistemática com metanálise | n=1306 | AMSTAR-2: Criticamente baixa | base: fulltext
+We2012Perioperative | We 2012 | ECR | n=45 | RoB 2: Algumas preocupações | base: abstract_only
+Weinberg2017Effects | Weinberg L 2017 | ECR | n=49 | RoB 2: Algumas preocupações | base: fulltext
+Whiteley2016The | Whiteley 2016 | coorte prospectiva | n=20 | ROBINS-I V2: Grave | base: abstract_only
+Wu2010Effects | Wu 2010 | ECR | n=80 | RoB 2: Algumas preocupações | base: abstract_only
+Wyatt2023Perioperative | Wyatt 2023 | coorte retrospectiva | n=102 | ROBINS-I V2: Crítico | base: fulltext
+Yang2024Comparison | Yang 2024 | ECR | n=60 | RoB 2: Algumas preocupações | base: abstract_only
+Yousif2025Effect | Yousif 2025 | ECR | n=38 | RoB 2: Algumas preocupações | base: abstract_only
+Zeng2005Analysis | Zeng Li 2005 | coorte retrospectiva | n=None | ROBINS-I V2: Grave | base: abstract_only
+Zhang2021Effectiveness | Zhang 2021 | coorte retrospectiva | n=97 | ROBINS-I V2: Grave | base: abstract_only
+Zhang2025Effect | Zhang 2025 | coorte retrospectiva | n=39 | ROBINS-I V2: Grave | base: fulltext
+Zhang2026Intraoperative | Zhang Y 2026 | coorte retrospectiva | n=525 | ROBINS-I V2: Grave | base: fulltext
+Zheng1997Relationship | 郑克立 (Zheng Keli; romanisation by extractor) 1997 | coorte prospectiva | n=30 | ROBINS-I V2: Grave | base: abstract_only
+Zomorrodi2017Bolus | Zomorrodi 2017 | ECR | n=50 | RoB 2: Algumas preocupações | base: abstract_only
+doNascimentoJunior2022Effects | do Nascimento Junior 2022 | ECR | n=101 | RoB 2: Algumas preocupações | base: fulltext
+vanBiesen2006The | van Biesen 2006 | antes-depois | n=None | ROBINS-I V2: Grave | base: abstract_only
+vanValenberg1987Mannitol | van Valenberg PL 1987 | acurácia prognóstica | n=131 | RoB 2: Algumas preocupações | base: abstract_only
+Adelmann2026Practice | referencia de metodo ou contexto (nao e estudo incluido)
+Bouchard2009Fluid | referencia de metodo ou contexto (nao e estudo incluido)
+Breda2026EAU | referencia de metodo ou contexto (nao e estudo incluido)
+CARI2024Intravenous | referencia de metodo ou contexto (nao e estudo incluido)
+Calder2026Randomised | referencia de metodo ou contexto (nao e estudo incluido)
+CalixtoFernandes2018Perioperative | referencia de metodo ou contexto (nao e estudo incluido)
+Campbell2020Synthesis | referencia de metodo ou contexto (nao e estudo incluido)
+Chawla2013Development | referencia de metodo ou contexto (nao e estudo incluido)
+Collins2020Study | referencia de metodo ou contexto (nao e estudo incluido)
+DerSimonian1986Metaanalysis | referencia de metodo ou contexto (nao e estudo incluido)
+Girerd2018EPURE | referencia de metodo ou contexto (nao e estudo incluido)
+Goyal2026Perioperative | referencia de metodo ou contexto (nao e estudo incluido)
+Guyatt2008GRADE | referencia de metodo ou contexto (nao e estudo incluido)
+Guyatt2011GRADE | referencia de metodo ou contexto (nao e estudo incluido)
+Hayes2022Multicentre | referencia de metodo ou contexto (nao e estudo incluido)
+Higgins2003Measuring | referencia de metodo ou contexto (nao e estudo incluido)
+IntHout2014The | referencia de metodo ou contexto (nao e estudo incluido)
+KDIGO2012KDIGO | referencia de metodo ou contexto (nao e estudo incluido)
+Landis1977The | referencia de metodo ou contexto (nao e estudo incluido)
+Levine2020Canadian | referencia de metodo ou contexto (nao e estudo incluido)
+Mallon2013Defining | referencia de metodo ou contexto (nao e estudo incluido)
+McGinn2026Perioperative | referencia de metodo ou contexto (nao e estudo incluido)
+McGinn2026Preventing | referencia de metodo ou contexto (nao e estudo incluido)
+Menon2025Perioperative | referencia de metodo ou contexto (nao e estudo incluido)
+Mohebbi2023Sodium | referencia de metodo ou contexto (nao e estudo incluido)
+Morkane2019Perioperative | referencia de metodo ou contexto (nao e estudo incluido)
+OReilly2025CARI | referencia de metodo ou contexto (nao e estudo incluido)
+Page2021The | referencia de metodo ou contexto (nao e estudo incluido)
+Perico2004Delayed | referencia de metodo ou contexto (nao e estudo incluido)
+ROBINSIV22025 | referencia de metodo ou contexto (nao e estudo incluido)
+Rethlefsen2021PRISMAS | referencia de metodo ou contexto (nao e estudo incluido)
+Schnuelle2006Perioperative | referencia de metodo ou contexto (nao e estudo incluido)
+Shea2017AMSTAR | referencia de metodo ou contexto (nao e estudo incluido)
+Shi2026The | referencia de metodo ou contexto (nao e estudo incluido)
+Siedlecki2011Delayed | referencia de metodo ou contexto (nao e estudo incluido)
+Sterne2016ROBINSI | referencia de metodo ou contexto (nao e estudo incluido)
+Sterne2019RoB | referencia de metodo ou contexto (nao e estudo incluido)
+Tonshoff2026Perioperative | referencia de metodo ou contexto (nao e estudo incluido)
+Voet2024Anesthesia | referencia de metodo ou contexto (nao e estudo incluido)
+Voet2026Anaesthesiological | referencia de metodo ou contexto (nao e estudo incluido)
+Wagener2021Fluid | referencia de metodo ou contexto (nao e estudo incluido)
+Whiting2011QUADAS | referencia de metodo ou contexto (nao e estudo incluido)
+Wijeysundera2021Normal | referencia de metodo ou contexto (nao e estudo incluido)
+Yarlagadda2008Association | referencia de metodo ou contexto (nao e estudo incluido)
+Yarlagadda2008Marked | referencia de metodo ou contexto (nao e estudo incluido)
+Zhu2024Perioperative | referencia de metodo ou contexto (nao e estudo incluido)

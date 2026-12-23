@@ -201,6 +201,7 @@ def fmt(x: float, nd: int = 2) -> str:
 
 
 def forest(res: dict, spec: dict, path: Path) -> None:
+    """Grafico de floresta. As colunas de texto sao dimensionadas pelo conteudo, em polegadas, para nao se sobrepor."""
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -209,9 +210,7 @@ def forest(res: dict, spec: dict, path: Path) -> None:
 
     md = res["measure"] == "MD"
     rows = res["studies"]
-    nd = 2
-    if md and max(abs(r["est"]) for r in rows) < 0.5:
-        nd = 3
+    nd = 3 if (md and max(abs(r["est"]) for r in rows) < 0.5) else 2
     groups: dict[str, list[dict]] = {}
     for r in rows:
         groups.setdefault(r.get("subgroup") or "", []).append(r)
@@ -229,7 +228,36 @@ def forest(res: dict, spec: dict, path: Path) -> None:
     if any(r.get("source") for r in rows):
         lines.append(("note", "* dados de fonte secundária (revisão sistemática incluída); ver tabela de proveniência"))
     n = len(lines)
-    fig, ax = plt.subplots(figsize=(11.5, 0.40 * n + 1.9))
+
+    def arm_txt(r, i):
+        if md:
+            return f"{fmt(r[f'm{i}'], nd)} ({fmt(r[f'sd{i}'], nd)}); {int(r[f'n{i}'])}"
+        return f"{int(r[f'e{i}'])}/{int(r[f'n{i}'])}"
+
+    def pool_txt(d, i):
+        return f"{d['events' + str(i)]}/{d['n' + str(i)]}" if not md else f"{d['n' + str(i)]}"
+
+    def ef_txt(est, lo_, hi_):
+        return f"{fmt(est, nd)} ({fmt(lo_, nd)} a {fmt(hi_, nd)})"
+
+    pools = [ln[2] if ln[0] == "sub" else ln[1] for ln in lines if ln[0] in ("sub", "total")]
+    CH, PAD = 0.072, 0.26  # largura media por caractere a 9 pt, e folga entre colunas
+    tot_lab = f"Total, efeitos aleatórios (I² = {fmt(res['I2'], 0)}%)"
+    eff_h = f"DM, {spec.get('unit', '')} (IC 95%)" if md else "RR (IC 95%)"
+    w = lambda ss: max(len(x) for x in ss) * CH + PAD
+    w_lab = w([r["label"] + (" *" if r.get("source") else "") for r in rows] + [tot_lab] + [g for g in groups if g])
+    w_a1 = w([arm_txt(r, 1) for r in rows] + [pool_txt(d, 1) for d in pools] + [spec["arm1"], "eventos/total"])
+    w_a2 = w([arm_txt(r, 2) for r in rows] + [pool_txt(d, 2) for d in pools] + [spec["arm2"], "eventos/total"])
+    w_eff = w([ef_txt(r["est"], r["ci_low"], r["ci_high"]) for r in rows] + [eff_h])
+    w_w, w_plot, M = 0.80, 3.7, 0.28
+    W = M + w_lab + w_a1 + w_a2 + 0.25 + w_plot + 0.25 + w_eff + w_w + M
+    n_note = sum(1 for ln in lines if ln[0] == "note")
+    H = 0.40 * n + 1.9 + 0.18 * n_note
+    bot = (0.16 if n < 14 else 0.11) * (10.0 / H) * (H / 10.0)
+    bot = 1.6 / H
+    fig = plt.figure(figsize=(W, H))
+    ax_l, ax_w = (M + w_lab + w_a1 + w_a2 + 0.25) / W, w_plot / W
+    ax = fig.add_axes([ax_l, bot, ax_w, 0.95 - bot])
     ink, blue, accent = "#1f2933", "#2f6f8f", "#b5532a"
     xs = [r["ci_low"] for r in rows] + [r["ci_high"] for r in rows]
     if md:
@@ -242,12 +270,12 @@ def forest(res: dict, spec: dict, path: Path) -> None:
     ax.set_xlim(lo, hi)
     ax.axvline(ref, color="#555", lw=0.8)
     T = ax.get_yaxis_transform()
-    c_lab, c_a1, c_a2, c_eff, c_w = -0.70, -0.33, -0.13, 1.03, 1.40
-
-    def arm_txt(r, i):
-        if md:
-            return f"{fmt(r[f'm{i}'], nd)} ({fmt(r[f'sd{i}'], nd)}); {int(r[f'n{i}'])}"
-        return f"{int(r[f'e{i}'])}/{int(r[f'n{i}'])}"
+    to_ax = lambda x_in: (x_in / W - ax_l) / ax_w   # polegadas desde a borda esquerda -> coordenada do eixo
+    c_lab = to_ax(M)
+    c_a1 = to_ax(M + w_lab + w_a1 - PAD)
+    c_a2 = to_ax(M + w_lab + w_a1 + w_a2 - PAD)
+    c_eff = to_ax(M + w_lab + w_a1 + w_a2 + 0.25 + w_plot + 0.25)
+    c_w = to_ax(W - M)
 
     for i, ln in enumerate(lines):
         yy = n - i
@@ -259,46 +287,37 @@ def forest(res: dict, spec: dict, path: Path) -> None:
             r = ln[1]
             ax.plot([max(r["ci_low"], lo), min(r["ci_high"], hi)], [yy, yy], color=ink, lw=1.1)
             ax.plot(r["est"], yy, "s", color=blue, ms=3.5 + 0.15 * r.get("weight_pct", 5))
-            lab = r["label"] + (" *" if r.get("source") else "")
-            ax.text(c_lab, yy, lab, transform=T, fontsize=9, va="center", color=ink)
+            ax.text(c_lab, yy, r["label"] + (" *" if r.get("source") else ""), transform=T, fontsize=9, va="center", color=ink)
             ax.text(c_a1, yy, arm_txt(r, 1), transform=T, fontsize=8.6, va="center", ha="right", color=ink)
             ax.text(c_a2, yy, arm_txt(r, 2), transform=T, fontsize=8.6, va="center", ha="right", color=ink)
-            ax.text(c_eff, yy, f"{fmt(r['est'], nd)} ({fmt(r['ci_low'], nd)} a {fmt(r['ci_high'], nd)})", transform=T,
-                    fontsize=9, va="center", color=ink)
+            ax.text(c_eff, yy, ef_txt(r["est"], r["ci_low"], r["ci_high"]), transform=T, fontsize=9, va="center", color=ink)
             ax.text(c_w, yy, fmt(r.get("weight_pct", 0), 1), transform=T, fontsize=9, va="center", ha="right", color=ink)
         else:
             d = ln[2] if ln[0] == "sub" else ln[1]
             x = d.get("random_reml")
             if not x:
                 continue
-            if d["k"] >= 3 and x.get("hksj"):
-                lo_, hi_ = x["hksj"]["ci_low"], x["hksj"]["ci_high"]
-            else:
-                lo_, hi_ = x["ci_low"], x["ci_high"]
+            lo_, hi_ = (x["hksj"]["ci_low"], x["hksj"]["ci_high"]) if (d["k"] >= 3 and x.get("hksj")) else (x["ci_low"], x["ci_high"])
             ax.fill([lo_, x["est"], hi_, x["est"]], [yy, yy + 0.28, yy, yy - 0.28],
                     color=accent if ln[0] == "total" else "#8a8f98")
             if ln[0] == "total" and x.get("prediction_interval") and d["k"] >= 3:
                 pi = x["prediction_interval"]
                 ax.plot([max(pi[0], lo), min(pi[1], hi)], [yy - 0.42, yy - 0.42], color=accent, lw=0.9)
-            lab = (f"Subtotal (I² = {fmt(d['I2'], 0)}%)" if ln[0] == "sub" else f"Total, efeitos aleatórios (I² = {fmt(d['I2'], 0)}%)")
-            ax.text(c_lab, yy, lab, transform=T, fontsize=9, fontweight="bold", va="center", color=ink)
-            t1 = f"{d['events1']}/{d['n1']}" if not md else f"{d['n1']}"
-            t2 = f"{d['events2']}/{d['n2']}" if not md else f"{d['n2']}"
-            ax.text(c_a1, yy, t1, transform=T, fontsize=8.6, va="center", ha="right", fontweight="bold", color=ink)
-            ax.text(c_a2, yy, t2, transform=T, fontsize=8.6, va="center", ha="right", fontweight="bold", color=ink)
-            ax.text(c_eff, yy, f"{fmt(x['est'], nd)} ({fmt(lo_, nd)} a {fmt(hi_, nd)})", transform=T, fontsize=9,
-                    va="center", fontweight="bold", color=ink)
+            ax.text(c_lab, yy, (f"Subtotal (I² = {fmt(d['I2'], 0)}%)" if ln[0] == "sub" else tot_lab), transform=T,
+                    fontsize=9, fontweight="bold", va="center", color=ink)
+            ax.text(c_a1, yy, pool_txt(d, 1), transform=T, fontsize=8.6, va="center", ha="right", fontweight="bold", color=ink)
+            ax.text(c_a2, yy, pool_txt(d, 2), transform=T, fontsize=8.6, va="center", ha="right", fontweight="bold", color=ink)
+            ax.text(c_eff, yy, ef_txt(x["est"], lo_, hi_), transform=T, fontsize=9, va="center", fontweight="bold", color=ink)
     top = n + 1
     h1 = spec["arm1"] + ("\nmédia (DP); n" if md else "\neventos/total")
     h2 = spec["arm2"] + ("\nmédia (DP); n" if md else "\neventos/total")
-    eff_h = f"DM, {spec.get('unit', '')} (IC 95%)" if md else "RR (IC 95%)"
     for xx, t, ha in ((c_lab, "Estudo", "left"), (c_a1, h1, "right"), (c_a2, h2, "right"), (c_eff, eff_h, "left"),
                       (c_w, "Peso %", "right")):
         ax.text(xx, top, t, transform=T, fontsize=8.6, fontweight="bold", va="center", ha=ha, color=ink, linespacing=1.1)
     ax.set_ylim(0.3, top + 0.8)
     ax.set_yticks([])
-    for s in ("left", "right", "top"):
-        ax.spines[s].set_visible(False)
+    for sp in ("left", "right", "top"):
+        ax.spines[sp].set_visible(False)
     if not md:
         ticks = [t for t in (0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100) if lo <= t <= hi]
         ax.set_xticks(ticks)
@@ -312,10 +331,14 @@ def forest(res: dict, spec: dict, path: Path) -> None:
         fav1 = spec.get("favours1", f"menor com {spec['arm1'].lower()}")
         fav2 = spec.get("favours2", f"maior com {spec['arm1'].lower()}")
     ax.set_xlabel("Razão de riscos" if not md else f"Diferença de médias ({spec.get('unit', '')})", fontsize=9, color=ink)
-    yl = -0.13 if n < 14 else -0.09
-    ax.text(0.0, yl, f"← {fav1}", transform=ax.transAxes, fontsize=8, color="#55606e", ha="left")
-    ax.text(1.0, yl, f"{fav2} →", transform=ax.transAxes, fontsize=8, color="#55606e", ha="right")
-    fig.subplots_adjust(left=0.42, right=0.70, top=0.95, bottom=0.16 if n < 14 else 0.11)
+    ax.text(0.0, -0.9 / (H * (0.95 - bot)), f"← {fav1}", transform=ax.transAxes, fontsize=8, color="#55606e", ha="left")
+    ax.text(1.0, -0.9 / (H * (0.95 - bot)), f"{fav2} →", transform=ax.transAxes, fontsize=8, color="#55606e", ha="right")
+    fig.canvas.draw()
+    rend = fig.canvas.get_renderer()
+    over = [t.get_text()[:38] for t in ax.texts
+            if t.get_window_extent(rend).x0 / fig.dpi < 0.03 or t.get_window_extent(rend).x1 / fig.dpi > W - 0.03]
+    if over:
+        print("AVISO, texto fora da figura:", over[:5])
     for ext in ("png", "pdf"):
         fig.savefig(path.with_suffix(f".{ext}"), dpi=220 if ext == "png" else None)
     plt.close(fig)

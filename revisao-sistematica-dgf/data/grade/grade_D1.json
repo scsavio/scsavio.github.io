@@ -1,0 +1,75 @@
+{
+ "pico_id": "D1",
+ "starting_level": "HIGH",
+ "effect_direction": "Nulo / sem efeito demonstravel: RR 1,02 (IC 95% 0,75-1,40) para DGF/NTA/necessidade de dialise com diuretico de alca versus ausencia de diuretico (REML + Wald, k=2); diferenca de risco +1,3% (IC 95% -17,8% a +20,4%). A analise de sensibilidade acrescentando os observacionais (k=5) mantem o nulo: RR 0,97 (IC 95% 0,69-1,37; HKSJ), intervalo de predicao 0,65-1,44. Os maiores estudos observacionais apontam na direcao oposta (dano aparente: Baar 2020 OR 2,92 para furosemida; Ghozloujeh 2024 DGF 44,4% vs 4,3%; DeRosa 2026 39,0% vs 6,3%), mas com confundimento por indicacao (o diuretico e dado a quem ja esta oligurico), enquanto Levine 2024 e Kreis 1977 apontam beneficio aparente - ou seja, a literatura observacional e bidirecional e nao resolve a incerteza.",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "evidence_refs": [
+    "meta_results.json#D1_diuretico_alca_dgf.studies[0] (Diderich 1978: rob \"Alto\", source \"Sandal 2018\")",
+    "meta_results.json#D1_diuretico_alca_dgf.studies[1] (Lachance 1985: rob \"Alto\")",
+    "Q3a_loop_diuretic.compact.json#Diderich1978Effect (text_basis \"abstract_plus_secondary_review\", secondary_source \"Sandal 2018, Tabela 2\", rob \"RoB 2: Alto\")",
+    "Q3a_loop_diuretic.compact.json#Lachance1985Effect (design \"quase-randomizado\", text_basis \"abstract_only\", rob \"RoB 2: Alto\")",
+    "Q3a_loop_diuretic.compact.json#Sandal2018The (rob \"AMSTAR-2: Criticamente baixa\")"
+   ],
+   "justification": "Os dois estudos que sustentam a estimativa principal estao ambos em ALTO risco de vies pelo RoB 2, e as limitacoes vao alem dos estudos: sao limitacoes do PROCESSO desta revisao. (1) Diderich 1978 nao tem texto integral nem resumo proprio utilizavel: 100% dos dados (desenho, tamanhos de braco, dose de 80 mg de furosemida e os desfechos 32% vs 31%) vieram de fonte secundaria - a Tabela 2 de Sandal 2018, revisao narrativa cuja propria qualidade metodologica foi julgada criticamente baixa pelo AMSTAR-2. As contagens de eventos (6/19 e 5/16) foram RECONSTRUIDAS a partir de percentuais arredondados impressos em uma tabela de terceiros, sem numeros brutos, sem definicao do desfecho (a revisao chama de 'NTA', nao de DGF), sem timepoint e sem teste estatistico; o grupo-controle nunca foi descrito (nao se sabe se houve placebo). (2) Lachance 1985 foi extraido apenas do resumo (abstract_only), e quase-randomizado por alocacao alternada ('alternate cadaver kidney transplant recipients'), isto e, sem sigilo de alocacao e com sequencia previsivel; nao ha cegamento descrito, nao ha teste estatistico reportado e as contagens (18/24 e 19/26) tambem foram reconstruidas de percentuais (75% vs 73%). (3) Em nenhum dos dois ha protocolo, registro ou relato de desfecho primario pre-especificado, o que impede julgar relato seletivo; nem financiamento, nem perdas. Verificacao independente da extracao nao esta documentada para esses dois registros. Esse acumulo - risco alto em ambos, extracao de resumo, dados de segunda mao vindos de uma revisao de qualidade criticamente baixa e desfechos reconstruidos aritmeticamente - justifica rebaixamento de dois niveis, nao de um."
+  },
+  {
+   "name": "inconsistency",
+   "rating": "not_serious",
+   "downgrade": 0,
+   "evidence_refs": [
+    "meta_results.json#D1_diuretico_alca_dgf: I2 = 0,0; Q = 0,00086; Q_df = 1; Q_p = 0,977; tau2_reml = 0",
+    "meta_results.json#D1_diuretico_alca_dgf.studies: RR 1,01 (0,38-2,70) e RR 1,03 (0,74-1,43)",
+    "meta_results.json#D1_diuretico_alca_dgf.sensitivity.s1_com_observacionais: I2 = 0,0; Q_p = 0,986; intervalo de predicao 0,65-1,44"
+   ],
+   "justification": "Nao rebaixado. As duas estimativas pontuais sao praticamente identicas (RR 1,01 e 1,03), os intervalos de confianca se sobrepoem quase por completo, I2 = 0% e Q_p = 0,98; a concordancia se mantem quando os cinco estudos (incluindo observacionais) sao agrupados na sensibilidade (I2 = 0%, intervalo de predicao 0,65-1,44, que nao atravessa limiares de efeito clinicamente relevante em direcoes opostas). Registra-se, porem, que com k = 2 o I2 tem poder praticamente nulo para detectar heterogeneidade real, de modo que a ausencia de inconsistencia estatistica aqui e pouco informativa: nao se rebaixa por inconsistencia, mas a incerteza correspondente ja esta contabilizada nos dominios de imprecisao e de evidencia indireta."
+  },
+  {
+   "name": "indirectness",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "Q3a_loop_diuretic.compact.json#Diderich1978Effect.outcomes[0] (\"ATN... not defined, and neither text calls it DGF\")",
+    "Q3a_loop_diuretic.compact.json#Lachance1985Effect.co_interventions (\"All recipients: infusions of mannitol during the hour before renal revascularization\")",
+    "Q3a_loop_diuretic.compact.json#Diderich1978Effect.co_interventions (\"25% mannitol\")",
+    "Q3a_loop_diuretic.compact.json#Lachance1985Effect.donor_type (doadores falecidos, 100%; preservacao com solucoes de eletrolito intracelular)",
+    "meta_results.json#D1_diuretico_alca_dgf.studies (doses: furosemida 80 mg vs 200-400 mg)"
+   ],
+   "justification": "Rebaixado em um nivel. (1) Desfecho indireto em metade do corpo de evidencia: Diderich 1978 nao mediu DGF, e sim 'NTA' nao definida, que nem a fonte secundaria chama de DGF; so Lachance 1985 usou necessidade de dialise na primeira semana. (2) Intervencao heterogenea e nao representativa de uma pergunta unica: 80 mg de furosemida (Diderich) versus infusao de 200-400 mg ajustada por idade imediatamente antes da reperfusao (Lachance) - cinco vezes de diferenca de dose, com via, momento e numero de doses nao relatados. (3) O comparador nao e 'ausencia de diuretico' em sentido estrito: em Lachance TODOS os receptores receberam manitol na hora anterior a revascularizacao e em Diderich o manitol 25% consta como cointervencao (o proprio titulo do estudo e 'Effect of mannitol and furosemide'), de modo que o contraste real e diuretico de alca acrescentado a manitol versus manitol isolado. (4) Indireta quanto ao contexto: ambos sao de 1978 e 1985, em era de imunossupressao, criterios de doador, preservacao (solucao de Collins/eletrolito intracelular) e incidencia basal de DGF (risco no controle de 52-57%) radicalmente distintas da pratica atual, com DGF hoje tipicamente de 20-30% - a transportabilidade para o transplante renal contemporaneo e limitada."
+  },
+  {
+   "name": "imprecision",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "evidence_refs": [
+    "meta_results.json#D1_diuretico_alca_dgf.primary: RR 1,025 (IC 95% 0,751-1,399); p = 0,878",
+    "meta_results.json#D1_diuretico_alca_dgf: events1 = 24/43; events2 = 24/42 (total 85 participantes, 48 eventos)",
+    "meta_results.json#D1_diuretico_alca_dgf.risk_difference_dl_all_studies: DR +1,3% (IC 95% -17,8% a +20,4%)",
+    "meta_results.json#D1_diuretico_alca_dgf.random_reml.hksj: IC 95% 0,136-7,72 (ajuste de Hartung-Knapp para k pequeno)"
+   ],
+   "justification": "Rebaixado em dois niveis. (1) Tamanho otimo de informacao (OIS) claramente nao atingido: apenas 85 participantes e 48 eventos ao todo. Para um risco de controle de ~52% e uma reducao relativa de risco plausivelmente importante de 25% (alfa 0,05, poder 80%), seriam necessarios aproximadamente 300-350 participantes por braco - cerca de 600-700 no total, isto e, mais de sete vezes o que existe. (2) O IC 95% cruza 1,0 e inclui tanto beneficio importante (RR 0,75, equivalente a cerca de 13 DGF evitadas por 100 transplantes com risco basal de 52%) quanto dano importante (RR 1,40, cerca de 21 DGF adicionais por 100), ou seja, abrange decisoes clinicas opostas. A diferenca de risco absoluta (-17,8% a +20,4%) explicita essa amplitude. (3) Com k = 2, a estimativa de tau2 e indistinguivel de zero por artefato, e o IC corrigido por Hartung-Knapp-Sidik-Jonkman, apropriado para numero tao pequeno de estudos, se abre para 0,14-7,72 - compativel com reducao de 86% ou aumento de quase oito vezes do risco de DGF. A informacao disponivel nao permite excluir nem beneficio relevante nem dano relevante."
+  },
+  {
+   "name": "publication_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "Q3a_loop_diuretic.compact.json#Diderich1978Effect.notes (sem resumo nem texto integral; dado so existe via Sandal 2018)",
+    "Q3a_loop_diuretic.compact.json: 13 de 23 registros com text_basis \"abstract_only\" ou \"abstract_plus_secondary_review\"",
+    "Q3a_loop_diuretic.compact.json#Kreis1977Biologic.outcomes[0] (DGF 21,4% vs 52,9% e 19,6% vs 57,7%, sem teste estatistico)",
+    "Q3a_loop_diuretic.compact.json#Bewick1975Shortterm.outcomes[0] (39% de funcao imediata com diuretico vs nenhum sem diuretico, sem n por grupo)",
+    "meta_results.json#D1_diuretico_alca_dgf: k = 2 (teste de assimetria de funil impossivel)"
+   ],
+   "justification": "Rebaixado em um nivel (suspeita forte, nao verificavel). Com k = 2 nao existe qualquer possibilidade de avaliar assimetria de funil, teste de Egger ou analise de efeitos de estudos pequenos. Ha, porem, indicios concretos: 13 dos 23 registros desta pergunta so existem como resumo de congresso ou como linha de tabela de outra revisao, varios deles antigos e nunca publicados integralmente (Diderich 1978, Lahsaee 2012, Barry 1980, Baquero 1987, Bhandari 2004, Jorgensen 1992, Bewick 1975), o que e padrao classico de literatura parcialmente nao recuperavel; os estudos pequenos e antigos que relatam beneficio espetacular do diuretico aparecem justamente nesse estrato de pior relato (Kreis 1977: DGF 21,4% vs 52,9%, sem teste; Bewick 1975: 39% de funcao imediata com diuretico contra nenhum sem diuretico, sem n por grupo), enquanto nenhum estudo registrado prospectivamente, com protocolo publico, sustenta beneficio. Tambem nao ha registro em plataforma de ensaios para nenhum dos dois estudos agrupados. Como a certeza ja se encontra no piso (Muito baixa), este rebaixamento e documentado mas nao reduz ainda mais a classificacao final."
+  }
+ ],
+ "final_certainty": "Very low",
+ "n_studies": 2,
+ "n_rct": 1,
+ "n_participants": 85,
+ "summary": "PERGUNTA D1 - diuretico de alca perioperatorio vs ausencia de diuretico para prevenir DGF. Nivel inicial HIGH: a analise principal foi deliberadamente restrita aos dois estudos com alocacao prospectiva (Diderich 1978, braco randomizado duplo-cego; Lachance 1985, quase-randomizado por alocacao alternada), de modo que o corpo de evidencia que sustenta a estimativa e predominantemente de alocacao experimental; os demais 21 registros da pergunta sao observacionais e entram apenas como sensibilidade, porque a indicacao do diuretico e confundida pela diurese inicial (confundimento por indicacao / causalidade reversa).\n\nESTIMATIVA: RR 1,02 (IC 95% 0,75-1,40; p = 0,88; REML + Wald), com 24/43 eventos no braco diuretico e 24/42 no controle; I2 = 0% (Q_p = 0,98), tau2 = 0. Diferenca de risco +1,3% (IC 95% -17,8% a +20,4%). Com correcao HKSJ, apropriada para k = 2, o IC se abre para 0,14-7,72. A sensibilidade com os observacionais (k = 5: + Bhandari 2004, Hanif 2011, Barry 1980) mantem o nulo: RR 0,97 (IC 95% 0,69-1,37), intervalo de predicao 0,65-1,44, 189 vs 175 participantes.\n\nCONTAGENS: n_studies = 2 e n_rct = 1 referem-se estritamente aos estudos que sustentam o desfecho primario (DGF) na analise principal. Diderich 1978 e o unico com randomizacao verdadeira (braco Design 2, duplo-cego); Lachance 1985 e QUASE-randomizado (alocacao alternada) e por isso nao foi contado como ECR, embora a alocacao prospectiva por desenho seja o que justifica o nivel inicial HIGH. n_participants = 85 (43 com diuretico + 42 sem), soma exata dos dois estudos agrupados; a pergunta como um todo reune 23 registros e a sensibilidade, 364 participantes.\n\nREBAIXAMENTOS: risco de vies -2 (ambos em risco ALTO; Diderich existe apenas como linha da Tabela 2 de Sandal 2018 - revisao de qualidade AMSTAR-2 criticamente baixa - sem resumo nem texto integral proprios, e Lachance so como resumo; em ambos as contagens de eventos foram reconstruidas de percentuais arredondados: limitacao do processo desta revisao, nao so dos estudos); evidencia indireta -1 (Diderich mediu 'NTA' nao definida e nao DGF; manitol em todos os pacientes nos dois estudos, de modo que o comparador real e manitol isolado; doses de furosemida entre 80 mg e 400 mg; estudos de 1978-1985, com risco basal de DGF de 52-57%, pouco transportaveis para a pratica atual); imprecisao -2 (85 participantes e 48 eventos contra um OIS de aproximadamente 600-700; o IC inclui beneficio importante, RR 0,75, e dano importante, RR 1,40); vies de publicacao -1 (nao testavel com k = 2, mas 13 dos 23 registros so existem como resumo de congresso ou linha de tabela de terceiros, e e nesse estrato que se concentram os pequenos estudos com beneficio espetacular). Inconsistencia nao rebaixada (I2 = 0%, estimativas quase identicas), com a ressalva de que k = 2 torna o I2 pouco informativo.\n\nCERTEZA FINAL: HIGH (4) - 2 - 1 - 2 = piso, Muito baixa; o rebaixamento adicional por vies de publicacao fica documentado sem reduzir ainda mais. Sem elevacao por gradiente dose-resposta: nao ha dado claro nesse sentido (Zomorrodi 2017 comparou bolus vs infusao e so relatou tempo ate a diurese; DeRosa 2026 comparou duracao de uso e e observacional e confundido).\n\nLEITURA CLINICA: nao ha evidencia confiavel de que o diurético de alça perioperatório previna DGF, e os maiores estudos observacionais contemporaneos com desfecho de DGF (Baar 2020 OR 2,92; Ghozloujeh 2024 44,4% vs 4,3%; DeRosa 2026 39,0% vs 6,3%) associam o seu uso a MAIS DGF - associacao quase certamente explicada por confundimento por indicacao, mas que, somada a ausencia de beneficio nos estudos com alocacao prospectiva, nao sustenta o uso do diuretico com intencao de prevenir DGF. O uso permanece justificavel para tratar hipercalemia ou sobrecarga de volume, e nao como profilaxia de DGF.",
+ "plain_summary_ptbr": "Evidência de certeza muito baixa não permite determinar se o diurético de alça perioperatório previne a função tardia do enxerto em comparação com a ausência de diurético."
+}

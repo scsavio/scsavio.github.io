@@ -1,0 +1,67 @@
+{
+ "pico_id": "D3",
+ "starting_level": "LOW",
+ "effect_direction": "Acurácia prognóstica moderada a alta relatada (AUC 0,85; sensibilidade 83-87,5%; especificidade 74-82,9%) para prever DGF/necessidade de diálise, mas em direção de superestimação sistemática; nenhum dado sobre impacto clínico do teste.",
+ "n_participants": 59,
+ "n_rct": 2,
+ "n_studies": 4,
+ "final_certainty": "Very low",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "justification": "Os dois unicos estudos que de fato respondem a pergunta (Udomkarnjananun 2019, R0533; McMahon 2018, R0615) foram classificados como QUADAS-2 Alto risco de vies, e a direcao esperada do vies e explicitamente de SUPERESTIMACAO da acuracia: em ambos o ponto de corte foi escolhido como o valor 'otimo/melhor' dentro da mesma coorte, sem derivacao previa nem validacao externa (otimismo de sobreajuste). Ha ainda risco de circularidade/incorporacao: o debito urinario pos-furosemida pode ter influenciado a propria decisao de dialisar, ou seja, o teste indice pode integrar o padrao de referencia (DGF definida como necessidade de dialise na primeira semana) - risco nao avaliavel a partir do resumo. LIMITACAO DO PROCESSO DESTA REVISAO, nao apenas dos estudos: ambos os estudos foram extraidos APENAS do resumo (text_basis = abstract_only), de modo que cegamento dos avaliadores, inscricao consecutiva, fluxo e tempo entre teste indice e desfecho, perdas, financiamento e conflitos sao desconhecidos; McMahon 2018 nao informa sequer o tamanho amostral, a definicao de DGF, o pais ou se o desenho foi prospectivo ou retrospectivo. Alem disso, um dos quatro registros do corpo (Lahsaee 2012, C014) nao tem texto integral nem resumo proprio e teve os dados obtidos de FONTE SECUNDARIA (Sandal 2018, Tabela 2 - campo secondary_source), tendo sido julgado RoB 2 Alto; ele sequer reporta DGF. Assim, a avaliacao de risco de vies desta pergunta repousa sobre informacao de segunda mao e incompleta, o que por si so impede julgamento confiavel.",
+   "evidence_refs": [
+    "R0533 Udomkarnjananun 2019 (QUADAS-2 Alto; abstract_only; corte <350 mL em 4 h escolhido como melhor na propria coorte)",
+    "R0615 McMahon 2018 (QUADAS-2 Alto; abstract_only; corte <600 mL em 6 h escolhido como otimo na propria coorte; n nao reportado)",
+    "C014 Lahsaee 2012 (RoB 2 Alto; secondary_source: Sandal 2018 Tabela 2; sem DGF reportada)",
+    "R0035 Girerd 2026 (RoB 2 Algumas preocupacoes; fulltext; ECR de eplerenona, nao avalia o FST)"
+   ]
+  },
+  {
+   "name": "inconsistency",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Nao ha metanalise nem possibilidade de avalia-la: apenas dois estudos de acuracia, com protocolos de teste nao comparaveis - furosemida 1,5 mg/kg administrada 3 h apos a reperfusao com corte de volume urinario <350 mL em 4 h (Udomkarnjananun 2019) versus dose fixa de 100 mg intraoperatoria apos a anastomose vascular com corte <600 mL em 6 h (McMahon 2018). Dose, momento da administracao, janela de medida e limiar diferem em todos os aspectos, de modo que os limiares nao sao transferiveis entre os estudos nem para a pratica. Nenhum dos dois reporta intervalos de confianca, tabelas 2x2 ou numero de pacientes acima/abaixo do corte, o que torna impossivel verificar se a concordancia aparente dos valores pontuais (sensibilidade 83-87,5%) e real ou fortuita. A consistencia, portanto, e indeterminada e nao pode ser assumida como adequada.",
+   "evidence_refs": [
+    "R0533 (1,5 mg/kg, 3 h pos-reperfusao, corte 4 h <350 mL)",
+    "R0615 (100 mg intraoperatoria, corte 6 h <600 mL, AUC 0,85)"
+   ]
+  },
+  {
+   "name": "indirectness",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Evidencia indireta em duas dimensoes. Primeira, do corpo de evidencia da pergunta: dos quatro registros, dois (Girerd 2026, ECR de eplerenona perioperatoria; Lahsaee 2012, regimes de furosemida/manitol/dopamina/aminofilina) sao estudos de INTERVENCAO diuretica e nao avaliam o teste de estresse com furosemida como preditor - nao respondem a pergunta D3 e so entram aqui por rotulagem tematica. Segunda, da natureza da pergunta: ambos os estudos de acuracia fornecem apenas desempenho discriminativo bruto, sem qualquer evidencia ligada (linked evidence) de que o resultado do FST altere condutas ou melhore desfechos centrados no paciente; nao ha estudo de impacto clinico, nem valores preditivos aplicaveis a prevalencias distintas (DGF em 24/59, ~41%, bem acima de muitos cenarios). As populacoes sao restritas a receptores de doador falecido, com subtipos (DBD, DCD, criterio expandido), tempo de isquemia fria, imunossupressao e manejo volemico nao reportados, e a populacao de McMahon 2018 e integralmente desconhecida, impedindo julgar aplicabilidade. A propria definicao de DGF difere ou e ausente (Udomkarnjananun: dialise na primeira semana; McMahon: nao reportada).",
+   "evidence_refs": [
+    "R0035 e C014 nao avaliam o FST como teste preditor",
+    "R0533 DGF = necessidade de dialise na primeira semana; prevalencia 24/59",
+    "R0615 definicao de DGF nao reportada no resumo"
+   ]
+  },
+  {
+   "name": "imprecision",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "justification": "Imprecisao grave e nao quantificavel. Udomkarnjananun 2019 tem apenas 59 participantes e 24 eventos de DGF, muito abaixo de qualquer tamanho otimo de informacao para estimativas de sensibilidade e especificidade (com 24 doentes com DGF, um IC 95% em torno de 87,5% de sensibilidade se estende aproximadamente de 68% a 97%, ou seja, compativel desde desempenho mediocre ate quase perfeito); McMahon 2018 nao reporta sequer o tamanho amostral ou o numero de eventos, de modo que sua AUC de 0,85 nao tem precisao estimavel. NENHUMA das estimativas de acuracia dos dois estudos vem acompanhada de intervalo de confianca. A unica medida de associacao com IC, a OR de 0,993 (0,986-0,999) por mL de volume urinario em 4 h, cruza praticamente o valor nulo de 1,0 - o limite superior (0,999) e clinicamente indistinguivel de ausencia de associacao, e a unidade de volume nem sequer e declarada. Soma-se a isso uma incoerencia aritmetica interna sinalizada na propria extracao: a acuracia impressa de 82,5% e incompativel com sensibilidade de 87,5% e especificidade de 82,9% provenientes de uma mesma tabela 2x2, o que indica erro de relato nao resolvivel sem o texto integral. Traduzido em decisao clinica, as estimativas sao compativeis tanto com um teste util quanto com um teste de desempenho insuficiente para orientar conduta (beneficio e dano importantes ambos incluidos).",
+   "evidence_refs": [
+    "R0533 n=59, 24 eventos de DGF; sens 87,5%, esp 82,9%, acuracia 82,5% sem IC; OR 0,993 (0,986-0,999)",
+    "R0615 n nao reportado; AUC 0,85, sens 83%, esp 74% sem IC"
+   ]
+  },
+  {
+   "name": "publication_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Forte suspeita de vies de publicacao e de relato. Os DOIS estudos que respondem a pergunta existem apenas como resumo (abstract_only), sem publicacao em texto integral localizavel - padrao tipico de resumos de congresso positivos que nunca chegam a publicacao plena, e que tende a inflar a acuracia agregada. Nenhum protocolo registrado, limiar pre-especificado ou analise de fluxo esta disponivel, configurando tambem relato seletivo de limiar (apenas o corte 'otimo' foi publicado). Ha ainda vies de disponibilidade no corpo mais amplo: um estudo antigo (Lahsaee 2012) so pode ser recuperado por meio de outra revisao sistematica (Sandal 2018), sinal de literatura de diureticos no transplante renal dominada por pequenos estudos positivos e de dificil rastreamento. Com apenas dois estudos, grafico em funil e testes de assimetria sao inaplicaveis, de modo que o vies nao pode ser descartado nem quantificado.",
+   "evidence_refs": [
+    "R0533 abstract_only",
+    "R0615 abstract_only",
+    "C014 abstract_plus_secondary_review (Sandal 2018)"
+   ]
+  }
+ ],
+ "summary": "PERGUNTA D3 - O teste de estresse com furosemida (FST) prediz DGF ou necessidade de dialise? Dos 4 registros arquivados nesta pergunta, apenas 2 respondem de fato a ela: Udomkarnjananun 2019 (R0533, Tailandia, n=59 receptores de doador falecido, 24 com DGF; furosemida IV 1,5 mg/kg 3 h apos a reperfusao; corte de volume urinario <350 mL em 4 h: sensibilidade 87,5%, especificidade 82,9%, acuracia 82,5%, sem IC; OR 0,993 [0,986-0,999] por mL em regressao logistica multipla) e McMahon 2018 (R0615, n NAO reportado; furosemida 100 mg IV intraoperatoria apos anastomose vascular; corte <600 mL em 6 h: AUC 0,85, sensibilidade 83%, especificidade 74%, sem IC; tambem relatado como preditor da necessidade de TRS em regressao ajustada, sem estimativas). Os outros 2 registros sao ECR de INTERVENCAO diuretica e nao testam o FST como preditor: Girerd 2026 (R0035, eplerenona perioperatoria vs placebo em doador de criterio expandido, n=132, DGF 21/69 [30%] vs 19/63 [30%], RR 1,01 [0,60-1,69]) e Lahsaee 2012 (C014, 4 bracos x 35, dados apenas de fonte secundaria Sandal 2018 Tabela 2, sem DGF reportada). NIVEL INICIAL: LOW - os dois estudos que respondem a D3 sao de acuracia prognostica (nao randomizados); os 2 ECR do arquivo nao enderecam a pergunta (por isso n_rct=2 refere-se ao arquivo, mas 0 ECR informam o desfecho de predicao). N_PARTICIPANTS = 59: soma apenas os participantes do unico estudo com tamanho amostral informado para o desfecho primario (DGF); McMahon 2018 nao reporta n no resumo, de modo que o total verdadeiro e maior e desconhecido - a soma e, portanto, um piso. REBAIXAMENTOS: risco de vies -2 (ambos QUADAS-2 Alto, corte escolhido post hoc na propria coorte, possivel circularidade entre teste indice e padrao de referencia [dialise], e - limitacao do PROCESSO desta revisao - extracao somente de resumo nos dois estudos, alem de um terceiro registro dependente de fonte secundaria); inconsistencia -1 (dose, momento e limiar totalmente diferentes, sem metanalise nem dados para verificar concordancia); evidencia indireta -1 (metade do corpo nao avalia o teste; nenhuma evidencia de impacto clinico ou de que o FST mude conduta ou desfechos; populacoes e definicoes de DGF incompletas); imprecisao -2 (59 participantes/24 eventos, nenhum IC para acuracia, OR praticamente tocando 1,0 e incoerencia aritmetica entre sensibilidade/especificidade e acuracia relatadas); vies de publicacao -1 (ambos apenas resumos de congresso, limiar otimo relatado seletivamente, literatura de diureticos dominada por pequenos estudos positivos). LOW menos 7 niveis -> piso de GRADE. CERTEZA FINAL: Muito baixa. Nao ha gradiente dose-resposta nem magnitude de efeito que justifique elevacao. CONCLUSAO PARA O TEXTO: o FST nao pode ser recomendado como ferramenta prognostica na pratica clinica com base nesta evidencia; os valores de acuracia relatados devem ser lidos como hipotese a ser testada em coorte prospectiva com limiar pre-especificado, verificacao cega e analise de impacto clinico.",
+ "plain_summary_ptbr": "Evidência de certeza muito baixa sugere que o teste de estresse com furosemida pode predizer a função tardia do enxerto ou a necessidade de diálise após o transplante renal, mas a acurácia relatada é muito incerta e provavelmente superestimada, de modo que o teste não deve orientar decisões clínicas."
+}

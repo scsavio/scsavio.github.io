@@ -1,0 +1,339 @@
+{
+ "_fonte": "Contagens das extrações verificadas (data/extraction.json). Cada estudo traz 'note' com a origem exata do número. 'source' marca dados de fonte secundária (descrição do estudo em revisão sistemática incluída), que saem na análise de sensibilidade.",
+ "_aviso": "Metanálise exploratória. A maioria dos estudos tem risco de viés grave ou crítico e vários foram extraídos apenas do resumo; os intervalos não devem ser lidos como estimativa definitiva de efeito.",
+ "F1_cristaloide_balanceado_dgf": {
+  "title": "Cristaloide balanceado versus soro fisiológico 0,9%",
+  "outcome": "Função tardia do enxerto (DGF) ou necessidade de diálise no pós-operatório",
+  "measure": "RR",
+  "arm1": "Balanceado",
+  "arm2": "Salina 0,9%",
+  "question": "Q2a_fluid_type",
+  "role": "principal",
+  "note": "Desfecho conforme definido em cada estudo; a janela varia (48 h a 7 dias ou não declarada), o que é fonte de heterogeneidade clínica.",
+  "studies": [
+   {
+    "key": "OMalley2005A",
+    "label": "O'Malley 2005",
+    "e1": 1,
+    "n1": 25,
+    "e2": 2,
+    "n2": 26,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "source": "Chang 2024",
+    "note": "O resumo do ensaio não traz DGF; contagens extraídas da tabela de Chang 2024."
+   },
+   {
+    "key": "Hadimioglu2008The",
+    "label": "Hadimioglu 2008",
+    "e1": 3,
+    "n1": 60,
+    "e2": 3,
+    "n2": 30,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "Diálise pos-operatoria (Tabela 4); dois braços balanceados somados (Ringer lactato 2/30 + Plasmalyte 1/30). Sem janela declarada."
+   },
+   {
+    "key": "Kim2013Comparison",
+    "label": "Kim 2013",
+    "e1": 3,
+    "n1": 30,
+    "e2": 1,
+    "n2": 30,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "Perda de função do enxerto com necessidade de diálise nos primeiros 7 dias."
+   },
+   {
+    "key": "Pfortmueller2017Acetatebuffered",
+    "label": "Pfortmueller 2017",
+    "e1": 19,
+    "n1": 74,
+    "e2": 19,
+    "n2": 76,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "Necessidade de hemodiálise pos-operatoria, sem janela declarada. Mesmo ensaio de Potura 2015 (relato adicional)."
+   },
+   {
+    "key": "Weinberg2017Effects",
+    "label": "Weinberg 2017",
+    "e1": 17,
+    "n1": 24,
+    "e2": 17,
+    "n2": 25,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "Hemodiálise em 7 dias. Em 48 h: 12/24 versus 16/25."
+   },
+   {
+    "key": "Medeiros2023A",
+    "label": "Medeiros 2023",
+    "e1": 10,
+    "n1": 34,
+    "e2": 10,
+    "n2": 19,
+    "subgroup": "Doador falecido",
+    "rob": "Alto",
+    "note": "DGF em menos de 72 h; braços balanceados somados (Ringer lactato 5/19 + Plasmalyte 5/15). Cerca de 90% doador falecido."
+   },
+   {
+    "key": "doNascimentoJunior2022Effects",
+    "label": "do Nascimento Jr 2022",
+    "e1": 30,
+    "n1": 50,
+    "e2": 38,
+    "n2": 51,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "DGF em 7 dias; população analisada (50 e 51 de 52 por braço)."
+   },
+   {
+    "key": "Collins2023Balanced",
+    "label": "Collins 2023 (BEST-Fluids)",
+    "e1": 121,
+    "n1": 404,
+    "e2": 160,
+    "n2": 403,
+    "subgroup": "Doador falecido",
+    "rob": "Baixo",
+    "note": "DGF em 7 dias, desfecho primário. RR publicado 0,74 (0,66-0,84)."
+   },
+   {
+    "key": "Kumar2026Comparison",
+    "label": "Kumar 2026",
+    "e1": 0,
+    "n1": 56,
+    "e2": 2,
+    "n2": 55,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "DGF em 7 dias; denominadores da população analisada."
+   },
+   {
+    "key": "Saini2021Normal",
+    "label": "Saini 2021",
+    "e1": 0,
+    "n1": 120,
+    "e2": 0,
+    "n2": 60,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "Nenhum receptor necessitou de hemodiálise até a alta; braços balanceados somados (Ringer lactato 0/60 + Plasmalyte 0/60). Sem eventos nos dois braços."
+   }
+  ],
+  "sensitivity": [
+   {
+    "id": "s1_sem_fonte_secundaria",
+    "label": "Sem dados de fonte secundária (exclui O'Malley 2005)",
+    "exclude": [
+     "OMalley2005A"
+    ]
+   },
+   {
+    "id": "s2_so_janela_7_dias",
+    "label": "Somente estudos com DGF definida em ate 7 dias",
+    "exclude": [
+     "OMalley2005A",
+     "Hadimioglu2008The",
+     "Pfortmueller2017Acetatebuffered",
+     "Medeiros2023A",
+     "Saini2021Normal"
+    ]
+   },
+   {
+    "id": "s3_com_sawasdichai",
+    "label": "Acrescenta Sawasdichai 2026 (hidratação pos-operatoria, comparador salina com glicose)",
+    "add": [
+     {
+      "key": "Sawasdichai2026Randomized",
+      "label": "Sawasdichai 2026",
+      "e1": 2,
+      "n1": 67,
+      "e2": 6,
+      "n2": 67,
+      "subgroup": "Doador falecido",
+      "rob": "Algumas preocupações",
+      "note": "DGF em 7 dias; Ringer lactato versus salina com glicose a 5% no pós-operatório."
+     }
+    ]
+   },
+   {
+    "id": "s4_sem_alto_risco",
+    "label": "Exclui o estudo de alto risco de viés (Medeiros 2023)",
+    "exclude": [
+     "Medeiros2023A"
+    ]
+   },
+   {
+    "id": "s5_so_grandes",
+    "label": "Somente ensaios com 100 ou mais participantes",
+    "exclude": [
+     "OMalley2005A",
+     "Hadimioglu2008The",
+     "Kim2013Comparison",
+     "Weinberg2017Effects",
+     "Medeiros2023A",
+     "doNascimentoJunior2022Effects"
+    ]
+   }
+  ]
+ },
+ "F2_terapia_guiada_metas_dgf": {
+  "title": "Terapia hemodinamica guiada por metas versus conduta convencional",
+  "outcome": "Função tardia do enxerto (DGF) ou necessidade de diálise no pós-operatório",
+  "measure": "RR",
+  "arm1": "Guiada por metas",
+  "arm2": "Convencional",
+  "question": "Q2b_volume_hemodynamic_targets",
+  "role": "principal",
+  "note": "Monitorização e metas diferem entre ensaios (Doppler esofágico, contorno de pulso, variação de pressão de pulso), o que limita a interpretação do agrupamento.",
+  "studies": [
+   {
+    "key": "Corbella2018Cardiac",
+    "label": "Corbella 2018",
+    "e1": 11,
+    "n1": 26,
+    "e2": 8,
+    "n2": 24,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "DGF na primeira semana; otimização de volume sistólico por Doppler esofágico."
+   },
+   {
+    "key": "Laici2026Impact",
+    "label": "Laici 2026",
+    "e1": 46,
+    "n1": 91,
+    "e2": 50,
+    "n2": 90,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "DGF em 7 dias; contorno de pulso não invasivo. Maior ensaio da comparação."
+   },
+   {
+    "key": "Goyal2021A",
+    "label": "Goyal 2021",
+    "e1": 0,
+    "n1": 35,
+    "e2": 1,
+    "n2": 40,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "DGF em 7 dias; variação de pressão de pulso versus pressão venosa central."
+   },
+   {
+    "key": "DeCassai2020Pulse",
+    "label": "De Cassai 2020",
+    "e1": 3,
+    "n1": 19,
+    "e2": 5,
+    "n2": 20,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "Necessidade de diálise pos-operatoria, sem janela declarada; comparador foi regime liberal de 10 mL/kg/h."
+   }
+  ],
+  "sensitivity": [
+   {
+    "id": "s1_com_whiteley",
+    "label": "Acrescenta Whiteley 2016 (denominadores inferidos da revisão de origem)",
+    "add": [
+     {
+      "key": "Whiteley2016The",
+      "label": "Whiteley 2016",
+      "e1": 6,
+      "n1": 10,
+      "e2": 2,
+      "n2": 10,
+      "subgroup": "Doador falecido",
+      "rob": "Algumas preocupações",
+      "source": "Klonarakis 2024",
+      "note": "O resumo traz 6 versus 2 eventos sem os tamanhos de grupo; denominadores inferidos do total de 20 e da figura de Klonarakis 2024."
+     }
+    ]
+   },
+   {
+    "id": "s2_so_deceased",
+    "label": "Somente receptores de doador falecido",
+    "exclude": [
+     "Goyal2021A"
+    ]
+   }
+  ]
+ },
+ "D1_diuretico_alca_dgf": {
+  "title": "Diurético de alça perioperatório versus ausência de diurético",
+  "outcome": "Função tardia do enxerto, necrose tubular aguda ou necessidade de diálise",
+  "measure": "RR",
+  "arm1": "Diurético de alça",
+  "arm2": "Sem diurético",
+  "question": "Q3a_loop_diuretic",
+  "role": "principal",
+  "note": "Análise principal restrita aos dois estudos com alocação randomizada ou quase-randomizada. Os demais sao observacionais, com indicação do diurético confundida pela diurese inicial, e entram apenas como sensibilidade.",
+  "studies": [
+   {
+    "key": "Diderich1978Effect",
+    "label": "Diderich 1978",
+    "e1": 6,
+    "n1": 19,
+    "e2": 5,
+    "n2": 16,
+    "rob": "Alto",
+    "source": "Sandal 2018",
+    "note": "Braco randomizado do estudo (furosemida 80 mg); necrose tubular aguda 32% versus 31%. Contagens reconstruídas dos percentuais da revisão de origem; publicado como resumo de congresso."
+   },
+   {
+    "key": "Lachance1985Effect",
+    "label": "Lachance 1985",
+    "e1": 18,
+    "n1": 24,
+    "e2": 19,
+    "n2": 26,
+    "rob": "Alto",
+    "note": "Necessidade de diálise; 75% versus 73%. Contagens reconstruídas dos percentuais e dos tamanhos de grupo."
+   }
+  ],
+  "sensitivity": [
+   {
+    "id": "s1_com_observacionais",
+    "label": "Acrescenta os estudos observacionais",
+    "add": [
+     {
+      "key": "Bhandari2004Early",
+      "label": "Bhandari 2004",
+      "e1": 14,
+      "n1": 57,
+      "e2": 12,
+      "n2": 42,
+      "rob": "Grave",
+      "source": "Sandal 2018",
+      "note": "DGF 24,5% versus 28,6%; diurético intraoperatório por indicação do cirurgião."
+     },
+     {
+      "key": "Hanif2011Outcome",
+      "label": "Hanif 2011",
+      "e1": 16,
+      "n1": 69,
+      "e2": 21,
+      "n2": 80,
+      "rob": "Grave",
+      "note": "DGF 23% versus 26%; grupos de períodos diferentes (controle histórico)."
+     },
+     {
+      "key": "Barry1980Failure",
+      "label": "Barry 1980",
+      "e1": 7,
+      "n1": 20,
+      "e2": 4,
+      "n2": 11,
+      "rob": "Grave",
+      "source": "Sandal 2018",
+      "note": "DGF 35% versus 40%; 40% de 11 não e inteiro, logo a contagem do grupo controle e aproximada. Equipes cirúrgicas diferentes entre os grupos."
+     }
+    ]
+   }
+  ]
+ }
+}

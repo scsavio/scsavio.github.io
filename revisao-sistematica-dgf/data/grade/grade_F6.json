@@ -1,0 +1,88 @@
+{
+ "pico_id": "F6",
+ "starting_level": "HIGH",
+ "final_certainty": "Very low",
+ "n_studies": 28,
+ "n_rct": 15,
+ "n_participants": 73,
+ "effect_direction": "Incerto. O unico ensaio que mediu DGF sob correcao ativa da acidose (Etezadi 2017: bicarbonato 3/37 = 8,1% vs controle com salina 10/36 = 27,8%) aponta numericamente para reducao da DGF, mas o proprio teste dos autores entre os tres grupos foi nao significativo (p=0,07) e o RR pareado calculado por nos e extremo e fragil (RR 0,29; IC 95% 0,09 a 0,97; diferenca absoluta -197/1000, IC -367 a -26; apenas 13 eventos; indice de fragilidade de 1 evento). O efeito do bicarbonato sobre desfechos substitutos e consistente (pH, bicarbonato e base excess maiores; creatinina de dias 1-3/7 menor em Etezadi 2012, Etezadi 2017, Pourfakhr 2020, Fathi 2018 e Chang 2026), mas nao ha ligacao demonstrada entre corrigir a acidose e reduzir a DGF. O corpo de solucoes tamponadas versus salina 0,9% (BEST-Fluids / Collins 2023, RR 0,74; metanalises RR 0,78-0,82) mostra beneficio sobre DGF, porem nesses ensaios o tampao varia junto com a carga de cloro, sodio, potassio e tonicidade, e a coorte de Nesseler 2020 nao encontrou associacao entre acidose hipercloremica pos-operatoria e DGF: ou seja, o beneficio nao pode ser atribuido a correcao do equilibrio acido-base.",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "evidence_refs": [
+    "R0664 Etezadi 2017 (RoB 2: Alto)",
+    "R0865 Etezadi 2012 (RoB 2: Alto)",
+    "R0478 Pourfakhr 2020 (RoB 2: Algumas preocupacoes)",
+    "C001 Fathi 2018 (abstract_only)",
+    "C014 Lahsaee 2012 (abstract_plus_secondary_review; Sandal 2018 Tabela 2)",
+    "R0053 Chang 2026 (AMSTAR-2: criticamente baixa)",
+    "R0636 Kanithi 2017 (abstract_plus_secondary_review)",
+    "C006 Modi 2012 (abstract_plus_secondary_review)"
+   ],
+   "justification": "O unico estudo que sustenta o desfecho DGF (Etezadi 2017) tem RoB 2 global ALTO: 14 de 120 randomizados foram excluidos apos a randomizacao, e as exclusoes estao ligadas a propria intervencao e ao desfecho (acidose grave em 5/40 da salina hipertonica e 2/40 do controle, versus 0/40 do bicarbonato), com exclusao adicional por trombose de veia renal e obito; nao houve analise por intencao de tratar; nao houve mascaramento do anestesista que titulava o bicarbonato; e nao existe comparacao pareada bicarbonato-versus-controle nem intervalo de confianca no relato - os autores publicaram apenas um p=0,07 para o teste dos tres grupos. Os numeros de eventos de DGF por braco so existem como rotulos de barra da Figura 2, isto e, foram lidos de uma imagem, sem tabela numerica que os confirme. Os demais ensaios de correcao da acidose nao mediram DGF: Etezadi 2012 (RoB alto) relata somente creatinina, e Pourfakhr 2020 define DGF apenas na Introducao e nunca a mede, apesar de ter desenho e seguimento para faze-lo - omissao seletiva do desfecho primario desta revisao em um ensaio que estava posicionado para relata-lo, e cuja direcao de vies prevista favorece o fluido experimental. LIMITACAO DO PROCESSO DESTA REVISAO, e nao so dos estudos: parte deste corpo foi extraida sem texto integral. Fathi 2018 (C001) foi extraido apenas do resumo, que afirma beneficio sobre 'funcao renal' e 'biomarcadores inflamatorios' sem qualquer numero; Chang 2026 (R0053), que fornece a unica estimativa agrupada de bicarbonato versus salina, tambem e abstract_only e tem AMSTAR-2 criticamente baixa. Pior: Lahsaee 2012 (C014) nao tem texto integral nem resumo e existe nesta revisao apenas como UMA LINHA da Tabela 2 de outra revisao sistematica (Sandal 2018) - o mesmo vale para Kanithi 2017 (campo secondary_source: tabela de caracteristicas de Chang 2024) e Modi 2012 (Jahangir 2021 e Imran 2024). Nesses casos, nem o desenho, nem a dose de bicarbonato, nem o risco de vies puderam ser verificados na fonte primaria: as proprias avaliacoes de RoB sao, em parte, de segunda mao e nao verificaveis. Isso impede excluir erro de extracao e vies de relato nao detectado, e justifica rebaixamento de dois niveis."
+  },
+  {
+   "name": "inconsistency",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "R0664 Etezadi 2017 (DGF: unico estudo)",
+    "R0396 Jahangir 2021 (OR 0,98; IC 0,56-1,69)",
+    "R0687 Wan 2016 (RR 1,03; IC 0,62-1,70)",
+    "R0196 Chang 2024 (RR 0,82; IC 0,69-0,98)",
+    "R0233 Imran 2024 (RR 0,78; IC 0,68-0,91)",
+    "R0268 Collins 2023 BEST-Fluids (RR 0,74; IC 0,66-0,84)",
+    "R0464 Nesseler 2020 (acidose hiperclorema nao associada a DGF)",
+    "R0822 Kim 2013 (3/30 vs 1/30)",
+    "R0086 Manfro 2026 (RR 0,92; IC 0,72-1,17)"
+   ],
+   "justification": "Para a intervencao especifica - correcao ativa da acidose com bicarbonato - ha um unico estudo com dados de DGF, de modo que a inconsistencia estatistica e inavaliavel (sem I2, sem teste de heterogeneidade). O rebaixamento nao se apoia nessa inavaliabilidade, e sim em discordancia real dentro do corpo que embasa a pergunta. Primeiro, as metanalises de solucoes tamponadas mudaram de direcao no tempo: Wan 2016 (RR 1,03; IC 0,62-1,70) e Jahangir 2021 (OR 0,98; IC 0,56-1,69) nao encontraram efeito sobre DGF, enquanto as sinteses posteriores (Imran 2024 RR 0,78; Chang 2024, Carvalho Pereira 2024, Wan 2025 e Chang 2026 RR 0,82) encontram beneficio - e essa mudanca e explicada quase inteiramente pela entrada de um unico ensaio dominante (Collins 2023, RR 0,74), nao por replicacao independente. Segundo, o elo mecanistico e discordante: Chang 2024 documenta diferencas de pH (certeza alta) e bicarbonato (certeza moderada) entre tamponado e salina, mas a coorte de Nesseler 2020 relata explicitamente que hipercloremia e acidose hiperclorema nas primeiras 24 h pos-operatorias NAO se associaram a DGF, o que contraria a hipotese de que corrigir a acidose e o que altera o desfecho. Terceiro, os ensaios pequenos divergem entre si na direcao (Kim 2013: 3/30 com plasmalyte versus 1/30 com salina, a favor da salina; Sawasdichai 2026 e Kumar 2026 numericamente a favor do tamponado; Manfro 2026 RR 0,92, IC 0,72-1,17, nulo). Essa discordancia entre substitutos, desenho e desfecho clinico e entre sinteses sucessivas justifica um nivel."
+  },
+  {
+   "name": "indirectness",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "R0664 Etezadi 2017 (centro unico, Teera; furosemida 5 mg/kg de rotina; PVC 10-15 cmH2O)",
+    "R0865 Etezadi 2012 (doador vivo; so creatinina)",
+    "R0478 Pourfakhr 2020 (so creatinina, cloro e base excess)",
+    "C001 Fathi 2018 (so pH, HCO3, BE)",
+    "R0053 Chang 2026 (bicarbonato vs salina: so creatinina do dia 7)",
+    "R0268 Collins 2023 / R0196 Chang 2024 (tamponado vs salina: tampao confundido com cloro, sodio, potassio e tonicidade)"
+   ],
+   "justification": "Ha desvio em intervencao e em desfecho, e o rebaixamento e limitrofe com muito grave. Quanto a INTERVENCAO: a maior parte dos dados de DGF deste conjunto vem de solucoes tamponadas versus salina 0,9%, nas quais o tampao (lactato, acetato, gluconato) varia simultaneamente com carga de cloro, sodio, potassio, osmolaridade e, em varios ensaios, com a duracao da infusao pos-operatoria - nenhum ensaio isolou o componente acido-base, nenhuma analise de mediacao foi feita, e a meta-regressao disponivel em Chang 2024 trata de tipo de doador, nao de pH ou bicarbonato. Logo, esses dados respondem 'qual fluido' e nao 'corrigir a acidose altera a DGF'. Quanto ao DESFECHO: dos cinco relatos em que a correcao da acidose e de fato a intervencao randomizada (Etezadi 2012, Etezadi 2017, Pourfakhr 2020, Fathi 2018, Lahsaee 2012), quatro nao relatam DGF e oferecem apenas substitutos - pH, base excess, bicarbonato serico e creatinina de dias 1-7 -, e a unica estimativa agrupada de bicarbonato versus salina (Chang 2026) tambem e de creatinina do dia 7 (MD -0,21; IC -0,41 a -0,01), nao de DGF. Quanto a APLICABILIDADE: o unico ensaio com DGF e de centro unico, com cointervencao nao randomizada de furosemida 5 mg/kg em todos os pacientes apos o desclampeamento, meta de PVC 10-15 cmH2O e inducao com tiopental - um pacote perioperatorio que nao corresponde a pratica contemporanea -, e em Etezadi 2012 a populacao e de doador vivo, cuja incidencia basal de DGF e muito baixa e cujo mecanismo de lesao difere do doador falecido, em especial do doador em morte circulatoria, onde o efeito dos fluidos tamponados foi maior (Collins 2023: DCD RR 0,65 vs DBD 0,88)."
+  },
+  {
+   "name": "imprecision",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "evidence_refs": [
+    "R0664 Etezadi 2017 (3/37 vs 10/36; p=0,07 no teste de tres grupos; 13 eventos)",
+    "RR pareado calculado nesta revisao: 0,29 (IC 95% 0,09 a 0,97); DR -197/1000 (IC -367 a -26)",
+    "C001 Fathi 2018 (n=40)",
+    "R0053 Chang 2026 (bicarbonato vs salina: k e n nao informados no resumo)"
+   ],
+   "justification": "Todo o desfecho primario repousa em 73 participantes e 13 eventos (bicarbonato 3/37; controle com salina 10/36). O tamanho otimo de informacao nao chega perto de ser atingido: para o risco basal observado de 28% e uma reducao relativa plausivel de 25%, com alfa 0,05 e poder 80%, seriam necessarios cerca de 1.180 participantes - ou seja, o corpo disponivel cobre aproximadamente 6% da informacao necessaria. Os autores nao publicaram estimativa pareada nem intervalo de confianca; relataram apenas p=0,07 para o teste conjunto dos tres bracos, isto e, NAO significativo. O RR pareado que calculamos (0,29; IC 95% 0,09 a 0,97) tem limite superior encostado no nulo, abrange desde reducao de quase 90% do risco ate ausencia de efeito, e tem indice de fragilidade de 1: um unico evento a mais no braco bicarbonato ou a menos no controle elimina a significancia. Em termos absolutos o intervalo vai de 367 casos de DGF a menos por 1000 ate 26 a menos por 1000, faixa que contem desde beneficio clinicamente decisivo ate beneficio desprezivel, e que nao exclui ausencia de beneficio - alem de a propria analise de risco de vies (14 exclusoes pos-randomizacao ligadas a acidose grave e ao enxerto) tornar o ponto estimado nao confiavel. Os demais ensaios de bicarbonato (n=40 a 108) tambem sao pequenos demais para contribuir, e a estimativa agrupada de Chang 2026 nao informa nem k nem n. Dois niveis."
+  },
+  {
+   "name": "publication_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "C001 Fathi 2018 (abstract_only)",
+    "C014 Lahsaee 2012 (sem resumo e sem texto integral; so Sandal 2018 Tabela 2)",
+    "R0636 Kanithi 2017 (abstract_plus_secondary_review)",
+    "C006 Modi 2012 (abstract_plus_secondary_review)",
+    "R0110 Toshniwal 2025 (abstract_only)",
+    "R0018 Kumar 2026 (abstract_only, duplicata de R0019)",
+    "R0053 Chang 2026 (abstract_only)",
+    "R0865 Etezadi 2012 e R0664 Etezadi 2017 (mesmo grupo de pesquisa)"
+   ],
+   "justification": "Rebaixamento justificado por suspeita forte, nao por teste estatistico - nenhum funil ou teste de assimetria e possivel para a comparacao bicarbonato versus salina, porque ha um unico estudo com DGF. Primeiro, varios estudos deste conjunto so existem como resumo de congresso ou como linha de tabela de outra revisao e nunca viraram publicacao completa, alguns ha mais de uma decada: Fathi 2018, Lahsaee 2012 (sem sequer resumo), Kanithi 2017, Modi 2012, Toshniwal 2025 e Kumar 2026 - exatamente o padrao de literatura cinzenta em que o nao publicado tende a ser o neutro ou negativo. Segundo, o corpo de bicarbonato e dominado por ensaios pequenos, de centro unico e positivos, concentrados em poucos grupos: dois dos cinco relatos (Etezadi 2012 e Etezadi 2017) vem do mesmo grupo de Teera, com protocolo e cointervencoes praticamente identicos, e os substitutos acido-base sao sempre positivos enquanto o desfecho clinico, quando medido, nao e. Terceiro, pela instrucao desta avaliacao, o entorno da literatura de nefroprotecao perioperatoria - diureticos, diurese forcada e manitol, incluindo o proprio Lahsaee 2012 - e notoriamente povoado por ensaios pequenos positivos, o que reforca a expectativa de assimetria tambem aqui. Soma-se a replicacao de uma estimativa quase identica (RR 0,82) em cinco revisoes sobre o mesmo punhado de ensaios, o que amplifica a visibilidade do mesmo dado sem acrescentar informacao independente."
+  }
+ ],
+ "summary": "PERGUNTA F6 - Correcao da acidose com bicarbonato ou solucoes tamponadas e funcao tardia do enxerto (DGF). CERTEZA FINAL: MUITO BAIXA (HIGH -2 risco de vies, -1 inconsistencia, -1 evidencia indireta, -2 imprecisao, -1 vies de publicacao; piso em Muito baixa).\n\nCORPO DE EVIDENCIA. O arquivo da pergunta reune 28 registros: 15 registros de ensaio randomizado (14 ensaios unicos - Kumar 2026 aparece duas vezes, R0018 como resumo e R0019 como texto integral do mesmo ensaio), 8 revisoes sistematicas com metanalise e 5 estudos observacionais. Como predominam ensaios randomizados, o nivel inicial foi HIGH. Dentro desse conjunto, apenas CINCO relatos testam de fato a correcao da acidose como intervencao randomizada: Etezadi 2012 (R0865, bicarbonato titulado por base excess versus bicarbonato so na acidose grave, n=108 analisados), Etezadi 2017 (R0664, salina hipertonica versus bicarbonato em controle estrito versus salina 0,9%, n=106 analisados de 120 randomizados), Pourfakhr 2020 (R0478, meia-salina com bicarbonato versus salina, n=100), Fathi 2018 (C001, bicarbonato versus salina, n=40, so resumo) e Lahsaee 2012 (C014, braco de diurese forcada com NaHCO3, sem resumo nem texto integral). Os 23 registros restantes comparam solucoes tamponadas com salina 0,9% ou sao observacionais.\n\nN_PARTICIPANTS = 73. Este e o unico numero somavel para o desfecho primario: um unico estudo de todo o conjunto mede DGF sob correcao ativa da acidose - Etezadi 2017 -, e a comparacao pertinente a esta pergunta e bicarbonato (37 analisados) versus controle com salina 0,9% (36 analisados). Contando tambem o braco de salina hipertonica, o ensaio tem 106 analisados; nenhum dos outros quatro relatos de bicarbonato mede DGF, de modo que nao podem entrar na soma. Deliberadamente NAO somamos os cerca de 1.700 participantes dos ensaios de cristaloide balanceado versus salina (Collins 2023 e as metanalises de Chang 2024, Imran 2024, Wan 2025, Carvalho Pereira 2024): esses dados pertencem a pergunta de TIPO DE FLUIDO e, para a pergunta de acido-base, sao indiretos, porque nesses ensaios o tampao varia junto com cloro, sodio, potassio e tonicidade e nenhuma analise separa o componente acido-base. Soma-los aqui inflaria artificialmente a certeza e duplicaria o mesmo corpo em duas perguntas.\n\nACHADO. Em Etezadi 2017, a DGF ocorreu em 3/37 (8,1%) com bicarbonato e 10/36 (27,8%) com salina, mas os proprios autores so publicaram um p=0,07 do teste entre os tres grupos, sem comparacao pareada e sem intervalo de confianca, e os eventos por braco so existem como rotulos de barra de uma figura. O RR pareado calculado nesta avaliacao e 0,29 (IC 95% 0,09 a 0,97), com diferenca absoluta de 197 casos a menos por 1000 (IC 367 a menos ate 26 a menos) - um intervalo que vai de beneficio decisivo a beneficio desprezivel, baseado em 13 eventos, com indice de fragilidade de 1 evento, e cerca de 6% do tamanho otimo de informacao (aproximadamente 1.180 participantes para risco basal de 28% e reducao relativa de 25%). Os efeitos sobre desfechos substitutos sao coerentes e reprodutiveis - pH, bicarbonato serico e base excess melhores, creatinina de dias 1 a 7 menor (Etezadi 2012 P=0,001; Pourfakhr 2020 P=0,019; Fathi 2018; Chang 2026 MD -0,21, IC -0,41 a -0,01 para creatinina do dia 7) -, mas nenhum estudo demonstra que corrigir a acidose traduza-se em menos DGF, e a coorte de Nesseler 2020 relata explicitamente que hipercloremia e acidose hiperclorema pos-operatorias NAO se associaram a DGF. Nao se aplicou elevacao por gradiente dose-resposta: embora Etezadi 2012 documente dose media de 87 +/- 50 mEq de bicarbonato contra zero, esse ensaio nao mede DGF, e nenhum dado liga magnitude de correcao acido-base a magnitude de efeito sobre o desfecho.\n\nLIMITACAO DO PROCESSO DESTA REVISAO (registrada no dominio de risco de vies): parte deste corpo nao pode ser verificada na fonte primaria. Fathi 2018 e Chang 2026 foram extraidos somente do resumo; Lahsaee 2012, Kanithi 2017 e Modi 2012 tem o campo secondary_source preenchido e chegaram a esta revisao como linhas das tabelas de outras revisoes sistematicas (Sandal 2018, Chang 2024, Jahangir 2021/Imran 2024), sem texto integral nem resumo proprio. Nesses casos, desenho, dose, definicao de desfecho e o proprio julgamento de risco de vies sao de segunda mao, e erro de extracao ou vies de relato nao detectado nao podem ser descartados. Isso foi tratado como limitacao do processo, e nao apenas dos estudos, e contribuiu para o rebaixamento de dois niveis em risco de vies.\n\nCONCLUSAO PRATICA. Nao ha base para recomendar nem para desaconselhar a correcao ativa da acidose com bicarbonato visando prevenir DGF: o efeito sobre o equilibrio acido-base e real e reprodutivel, mas o efeito sobre a DGF e desconhecido. O beneficio observado com solucoes tamponadas em relacao a salina 0,9% (Collins 2023, RR 0,74; metanalises RR 0,78-0,82) e um achado solido de TIPO DE FLUIDO, nao evidencia de que a correcao da acidose seja o mecanismo responsavel, e nao deve ser apresentado como resposta a esta pergunta.",
+ "plain_summary_ptbr": "Evidência de certeza muito baixa não permite determinar se a correção ativa da acidose com bicarbonato de sódio ou com soluções tamponadas altera a incidência de função tardia do enxerto no transplante renal."
+}

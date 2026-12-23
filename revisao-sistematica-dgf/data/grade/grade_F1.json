@@ -1,0 +1,69 @@
+{
+ "pico_id": "F1",
+ "starting_level": "HIGH",
+ "final_certainty": "Low",
+ "n_studies": 9,
+ "n_rct": 9,
+ "n_participants": 1472,
+ "effect_direction": "Favorece o cristaloide balanceado: RR 0,80 (IC 95% 0,68-0,94; REML+HKSJ; p=0,014); em termos absolutos, diferenca de risco agrupada -3,4% (IC 95% -7,8% a +1,0%), ou seja, cerca de 50 DGF a menos por 1000 transplantes sobre um risco basal mediano de 25%, com limites que vao de 79 a menos a 14 a menos (RR) mas que incluem nenhum efeito quando a analise e feita na escala absoluta.",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Apenas 1 dos 9 ensaios agrupados tem baixo risco de vies pelo RoB 2 (Collins 2023 / BEST-Fluids), e esse unico ensaio carrega 50,5% do peso; os demais sao 'algumas preocupacoes' e pelo menos um e de alto risco (Medeiros 2023 na planilha de metanalise; Kumar 2026 e classificado como 'Alto' no arquivo de extracao - ha divergencia de rotulo entre os dois arquivos, o que por si so e um sinal de fragilidade do processo). Mais grave que o desenho e a MEDICAO DO DESFECHO: em 4 ensaios a DGF nao e definida nem nomeada e o dado foi reconstruido de proxies - Hadimioglu 2008 (numero de pacientes em dialise em uma coluna da Tabela 4, sem janela, sem denominador), Pfortmueller 2017 (necessidade de hemodialise impressa como linha da tabela de caracteristicas basais, sem janela e sem discussao no texto), Medeiros 2023 (hemodialise em menos de 72 h) e Kim 2013 ('perda de funcao do enxerto com necessidade de dialise' em 7 dias). Kumar 2026 e analise por protocolo (115 randomizados, 111 analisados, sem desfechos dos excluidos). LIMITACAO DO PROCESSO DESTA REVISAO, e nao so dos estudos: dentro deste corpo, O'Malley 2005 foi extraido apenas do resumo (text_basis = abstract_only), no qual a DGF nem aparece, e suas contagens (1/25 vs 2/26) foram tomadas de fonte secundaria, a tabela de Chang 2024 - uma revisao cuja qualidade foi julgada criticamente baixa pelo AMSTAR-2. No conjunto maior da pergunta Q2a, 21 de 50 registros sao abstract_only e 3 tem campo secondary_source explicito (Modi 2012 via Jahangir 2021/Imran 2024; Kanithi 2017 via Chang 2024; Lahsaee 2012 via Sandal 2018), de modo que parte da base nao foi verificada contra o relato primario. As analises de sensibilidade atenuam, mas nao removem, o problema: excluir a fonte secundaria (s1) da RR 0,81 (0,68-0,95) e excluir o estudo de alto risco (s4) da RR 0,82 (0,69-0,97).",
+   "evidence_refs": [
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/evidence/Q2a_fluid_type.compact.json#OMalley2005A (text_basis: abstract_only)",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/evidence/Q2a_fluid_type.compact.json#Pfortmueller2017Acetatebuffered (desfecho em tabela de caracteristicas basais)",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/evidence/Q2a_fluid_type.compact.json#Hadimioglu2008The",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/evidence/Q2a_fluid_type.compact.json#Kumar2026Comparison (RoB 2: Alto; analise por protocolo)",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.studies[0].note ('contagens extraidas da tabela de Chang 2024')",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.sensitivity.s1_sem_fonte_secundaria",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.sensitivity.s4_sem_alto_risco"
+   ]
+  },
+  {
+   "name": "inconsistency",
+   "rating": "not_serious",
+   "downgrade": 0,
+   "justification": "Heterogeneidade estatistica nula: I2 = 0%, tau2 (REML e DL) = 0, Q = 6,88 com 8 graus de liberdade (p = 0,55). O intervalo de predicao (0,68-0,95) fica inteiramente abaixo de 1,0, e o teste de subgrupo por tipo de doador nao mostra diferenca (vivo RR 0,67 vs falecido RR 0,81; Q entre grupos p = 0,73). Os pontos discrepantes (Kim 2013 RR 3,00; Kumar 2026 RR 0,20) sao ensaios minusculos com IC muito largos e peso somado inferior a 0,6%. Nao se rebaixa aqui; a heterogeneidade clinica das definicoes de DGF (48 h a 7 dias ou nao declarada) foi contabilizada em risco de vies para evitar dupla penalizacao, e a restricao a janela de 7 dias (s2) nao muda a estimativa (RR 0,81).",
+   "evidence_refs": [
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.I2, .Q, .Q_p, .random_reml.prediction_interval, .subgroups"
+   ]
+  },
+  {
+   "name": "indirectness",
+   "rating": "not_serious",
+   "downgrade": 0,
+   "justification": "Populacao, intervencao e comparador sao diretos (receptores adultos de transplante renal; cristaloide balanceado perioperatorio versus salina 0,9%). Cerca de 88% do peso vem de ensaios que mediram DGF como dialise em ate 7 dias (Collins 2023 50,5%; do Nascimento Jr 2022 24,1%; Weinberg 2017 13,4%; Kumar 2026 0,2%), de modo que o dado que de fato sustenta a estimativa responde a pergunta formulada. Permanecem duas fontes menores de indireta, ja refletidas nos outros dominios e insuficientes para rebaixar: os bracos 'balanceados' agregam fluidos distintos (Ringer lactato e Plasma-Lyte somados em Hadimioglu 2008 e Medeiros 2023), e parte do corpo e de doador vivo, cenario em que a DGF e evento raro e clinicamente menos relevante (4 ensaios, peso total aproximado de 1,7%, alem de Saini 2021 com zero evento nos dois bracos).",
+   "evidence_refs": [
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.studies (weight_pct, subgroup)",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/evidence/Q2a_fluid_type.compact.json#Collins2023Balanced (dgf_definition: dialise nos primeiros 7 dias, desfecho primario)"
+   ]
+  },
+  {
+   "name": "imprecision",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Embora o tamanho otimo de informacao esteja formalmente atendido para uma reducao relativa de 20% (1472 participantes e 456 eventos contra cerca de 1380 necessarios com risco controle de 35%, alfa 0,05 e poder 80%), o resultado e fragil em tres aspectos. Primeiro, o limite superior do IC 95% pelo metodo primario (REML+HKSJ) e 0,944, ou seja, compativel com beneficio minimo (cerca de 2% absolutos sobre risco basal de 35%), abaixo do que a maioria consideraria importante. Segundo, e o ponto decisivo: a metanalise na escala absoluta cruza o nulo - diferenca de risco -3,4% (IC 95% -7,8% a +1,0%; p = 0,083; com HKSJ -7,8% a +1,0%, p = 0,12), isto e, o intervalo inclui tanto beneficio importante (quase 80 DGF a menos por 1000) quanto ausencia de beneficio e ate pequeno dano. Terceiro, a significancia se perde em duas analises de sensibilidade pre-especificadas: so ensaios com janela de 7 dias (RR 0,81; IC 0,65-1,00; p = 0,053) e so ensaios com 100 ou mais participantes (RR 0,78; IC 0,52-1,15; p = 0,11). Como metade do peso vem de um unico ensaio, o corpo de evidencia aproxima-se de um resultado de ensaio unico, situacao em que o GRADE recomenda cautela.",
+   "evidence_refs": [
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.primary (0,80; 0,685-0,944)",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.risk_difference_dl_all_studies",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.sensitivity.s2_so_janela_7_dias",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.sensitivity.s5_so_grandes"
+   ]
+  },
+  {
+   "name": "publication_bias",
+   "rating": "not_serious",
+   "downgrade": 0,
+   "justification": "Ha motivo concreto de suspeita: com k = 9 (menos de 10) nao e possivel avaliar assimetria de funil de forma confiavel, e no conjunto da pergunta varios ensaios existem apenas como resumo de congresso ou resumo indexado, sem publicacao integral (Potura 2015, Nuraei 2010, Pourfakhr 2019, Fathi 2018, Toshniwal 2025, Yousif 2025, Chang 2026), o que indica disseminacao incompleta. Ainda assim, nao se rebaixa, porque o padrao observado e o oposto do esperado sob supressao de resultados negativos: os ensaios pequenos sao nulos ou ate desfavoraveis ao balanceado (Kim 2013 RR 3,00; Weinberg 2017 RR 1,04; Pfortmueller 2017 RR 1,03) e o beneficio e conduzido por um ensaio grande, multicentrico, registrado e academico (BEST-Fluids). A supressao seletiva de pequenos estudos negativos, portanto, nao explicaria plausivelmente a estimativa agrupada - se algo, a inclusao de todos os resumos nao publicados tenderia a aproximar a estimativa de 1,0. Registre-se a suspeita sem rebaixamento formal.",
+   "evidence_refs": [
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/evidence/Q2a_fluid_type.compact.json (21 de 50 registros com text_basis = abstract_only)",
+    "/home/user/scsavio.github.io/revisao-sistematica-dgf/data/meta_results.json#F1_cristaloide_balanceado_dgf.studies (direcao dos ensaios pequenos)"
+   ]
+  }
+ ],
+ "summary": "Corpo de evidencia predominantemente randomizado (9 ECR agrupados; nivel inicial HIGH), com 1472 participantes (757 no braco balanceado e 715 na salina) e 456 eventos de DGF. n_participants = 1472 soma apenas os ensaios que entraram na estimativa do desfecho primario; Saini 2021 (180 receptores de doador vivo, zero eventos nos dois bracos) foi excluido do agrupamento por duplo zero e nao esta somado, e Sawasdichai 2026 (134) so entra na analise de sensibilidade s3. Estimativa agrupada: RR 0,80 (IC 95% 0,68-0,94; REML+HKSJ; p = 0,014), I2 = 0%, tau2 = 0, intervalo de predicao 0,68-0,95. Rebaixamentos: risco de vies -1 (apenas Collins 2023/BEST-Fluids e de baixo risco e ele responde por 50,5% do peso; nos demais a DGF e proxy reconstruido - dialise sem janela declarada em Hadimioglu 2008, linha da tabela de caracteristicas basais em Pfortmueller 2017, 72 h em Medeiros 2023 -, alem de analise por protocolo em Kumar 2026; e, como limitacao do PROCESSO desta revisao, O'Malley 2005 foi extraido so do resumo e suas contagens vieram de fonte secundaria, a tabela de Chang 2024, revisao de qualidade criticamente baixa pelo AMSTAR-2, com 21 de 50 registros da pergunta em abstract_only e 3 com secondary_source explicito) e imprecisao -1 (limite superior 0,944 compativel com beneficio trivial; diferenca de risco absoluta -3,4%, IC -7,8% a +1,0%, cruzando o nulo; perda de significancia na restricao a janela de 7 dias, RR 0,81, IC 0,65-1,00, e nos ensaios com 100 ou mais participantes, RR 0,78, IC 0,52-1,15). Inconsistencia, evidencia indireta e vies de publicacao nao foram rebaixados, com as ressalvas registradas em cada dominio (em especial a suspeita de disseminacao incompleta, nao avaliavel com k = 9, mas cuja direcao nao explicaria o beneficio). HIGH menos 2 = certeza BAIXA. Leitura pratica: o sinal de beneficio existe e e coerente, mas depende quase inteiramente de um unico ensaio bem conduzido (BEST-Fluids, RR 0,74; 0,66-0,84), e os demais ensaios, somados, sao compativeis com ausencia de efeito.",
+ "plain_summary_ptbr": "Evidência de certeza baixa sugere que o cristaloide balanceado, comparado com a salina 0,9% no perioperatório, pode reduzir a função tardia do enxerto no transplante renal (RR 0,80; IC 95% 0,68-0,94), mas o benefício absoluto permanece incerto."
+}

@@ -1,0 +1,203 @@
+## Apêndice B. Risco de viés por domínio
+
+### RoB 2 (55 relatos)
+
+| Relato | Randomização | Desvios da intervenção | Dados faltantes | Mensuração do desfecho | Relato seletivo | Global |
+|---|---|---|---|---|---|---|
+| Aditya 2026 | Baixo | Alto | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Alto |
+| Girerd 2026 | Baixo | Algumas preocupaç… | Algumas preocupaç… | Baixo | Baixo | Algumas preocupações |
+| Gupta 2026 | Baixo | Algumas preocupaç… | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Kumar 2026 | Baixo | Alto | Baixo | Baixo | Algumas preocupaç… | Alto |
+| Kumar 2026 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Laici 2026 | Algumas preocupaç… | Algumas preocupaç… | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Sawasdichai 2026 | Algumas preocupaç… | Alto | Alto | Algumas preocupaç… | Baixo | Alto |
+| Vu 2026 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Fahmy 2025 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Toshniwal 2025 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Yousif 2025 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Hayes 2024 | Baixo | Algumas preocupaç… | Algumas preocupaç… | Baixo | Baixo | Algumas preocupações |
+| Yang 2024 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Collins MG 2023 | Baixo | Baixo | Baixo | Baixo | Baixo | Baixo |
+| Medeiros 2023 | Algumas preocupaç… | Baixo | Baixo | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Kannan 2022 | Algumas preocupaç… | Alto | Alto | Algumas preocupaç… | Algumas preocupaç… | Alto |
+| Singh 2022 | Algumas preocupaç… | Alto | Alto | Algumas preocupaç… | Algumas preocupaç… | Alto |
+| do Nascimento Junior 2022 | Baixo | Baixo | Baixo | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Goyal 2021 | Algumas preocupaç… | Alto | Baixo | Algumas preocupaç… | Algumas preocupaç… | Alto |
+| Saini 2021 | Algumas preocupaç… | Baixo | Baixo | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| De Cassai 2020 | Algumas preocupaç… | Baixo | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Kaur 2020 | Algumas preocupaç… | Baixo | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Pourfakhr 2020 | Baixo | Algumas preocupaç… | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Reiterer 2020 | Baixo | Baixo | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Pourfakhr 2019 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Corbella 2018 | Baixo | Algumas preocupaç… | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Fathi 2018 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Etezadi F 2017 | Algumas preocupaç… | Alto | Alto | Algumas preocupaç… | Algumas preocupaç… | Alto |
+| Kanithi 2017 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Pfortmueller 2017 | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Weinberg L 2017 | Baixo | Algumas preocupaç… | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Zomorrodi 2017 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Potura 2015 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Abdallah 2014 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Shah 2014 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Kim SY 2013 | Algumas preocupaç… | Baixo | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Etezadi 2012 | Algumas preocupaç… | Algumas preocupaç… | Alto | Baixo | Algumas preocupaç… | Alto |
+| Lahsaee M 2012 | Algumas preocupaç… | Alto | Algumas preocupaç… | Baixo | Algumas preocupaç… | Alto |
+| Modi MP 2012 | Algumas preocupaç… | Baixo | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| We 2012 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Ghorbani A 2011 | Algumas preocupaç… | Alto | Alto | Baixo | Algumas preocupaç… | Alto |
+| Nuraei, Navid 2010 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Othman 2010 | Algumas preocupaç… | Algumas preocupaç… | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Wu 2010 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Kikić 2009 | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Hadimioglu 2008 | Baixo | Baixo | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Khajavi 2008 | Algumas preocupaç… | Baixo | Baixo | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Liang 2007 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| O'Malley 2005 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Razzaghi 2004 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Gianello 1995 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+| Dawidson I 1987 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Baixo | Algumas preocupaç… | Algumas preocupações |
+| Lachance, Steven L. 1985 | Alto | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Alto |
+| Diderich PNM 1978 | Algumas preocupaç… | Alto | Algumas preocupaç… | Baixo | Algumas preocupaç… | Alto |
+| van Valenberg PL 1987 | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupaç… | Algumas preocupações |
+
+Distribuição global: Algumas preocupações — 42; Alto — 12; Baixo — 1.
+
+### ROBINS-I V2 (103 relatos)
+
+| Relato | Confusão | Seleção | Classificação da intervenção | Desvios da intervenção | Dados faltantes | Mensuração do desfecho | Global |
+|---|---|---|---|---|---|---|---|
+| Van Loo 1998 | Grave | Moderado | Sem informação | Sem informação | Moderado | Sem informação | Grave |
+| Carlier 1982 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Al Alawyat 2026 | Grave | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Chen 2026 | Grave | Moderado | Moderado | Sem informação | Sem informação | Sem informação | Grave |
+| DeRosa 2026 | Crítico | Grave | Sem informação | Sem informação | Moderado | Sem informação | Crítico |
+| Donmez 2026 | Grave | Sem informação | Sem informação | Sem informação | Moderado | Sem informação | Grave |
+| Fernandes 2026 | Grave | Baixo | Baixo | Moderado | Moderado | Moderado | Grave |
+| Le 2026 | Grave | Baixo | Baixo | Baixo | Baixo | Moderado | Grave |
+| Manfro 2026 | Grave | Moderado | Moderado | Moderado | Moderado | Moderado | Grave |
+| Sosa Barrios 2026 | Crítico | Baixo | Moderado | Baixo | Grave | Moderado | Crítico |
+| Varga 2026 | Moderado | Baixo | Baixo | Moderado | Moderado | Moderado | Grave |
+| Zhang Y 2026 | Grave | Baixo | Grave | Baixo | Moderado | Moderado | Grave |
+| Beltramino 2025 | Crítico | Crítico | Moderado | Baixo | Baixo | Moderado | Crítico |
+| Botea LM 2025 | Grave | Moderado | Sem informação | Sem informação | Baixo | Grave | Grave |
+| Kurniawaty 2025 | Grave | Sem informação | Sem informação | Sem informação | Baixo | Moderado | Grave |
+| Masri 2025 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Pulver 2025 | Crítico | Moderado | Sem informação | Sem informação | Sem informação | Moderado | Crítico |
+| Zhang 2025 | Grave | Moderado | Moderado | Moderado | Baixo | Moderado | Grave |
+| Ahn 2024 | Grave | Moderado | Moderado | Baixo | Moderado | Grave | Grave |
+| Aleysae 2024 | Grave | Sem informação | Baixo | Sem informação | Sem informação | Sem informação | Grave |
+| Ghozloujeh 2024 | Crítico | Crítico | Baixo | Baixo | Moderado | Moderado | Crítico |
+| Hashemian 2024 | Grave | Moderado | Sem informação | Sem informação | Baixo | Sem informação | Grave |
+| Levine 2024 | Grave | Baixo | Baixo | Baixo | Baixo | Grave | Grave |
+| Malyala 2024 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Grave | Grave |
+| Bajraktari 2023 | Grave | Moderado | Sem informação | Sem informação | Baixo | Grave | Grave |
+| Bura 2023 | Grave | Moderado | Moderado | Grave | Moderado | Moderado | Grave |
+| Fabes 2023 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Lin 2023 | Grave | Moderado | Moderado | Sem informação | Sem informação | Grave | Grave |
+| Szempruch 2023 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Wyatt 2023 | Crítico | Grave | Baixo | Grave | Moderado | Moderado | Crítico |
+| ALKouny 2022 | Grave | Moderado | Baixo | Baixo | Baixo | Moderado | Grave |
+| Dupont 2022 | Grave | Moderado | Moderado | Grave | Baixo | Grave | Grave |
+| Jung 2022 | Grave | Baixo | Baixo | Baixo | Moderado | Moderado | Grave |
+| Nishimura 2022 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Rajmohan 2022 | Crítico | Moderado | Baixo | Baixo | Moderado | Moderado | Crítico |
+| Gwon 2021 | Sem informação | Grave | Grave | Sem informação | Moderado | Sem informação | Grave |
+| Harbell 2021 | Grave | Moderado | Moderado | Sem informação | Sem informação | Sem informação | Grave |
+| Jia 2021 | Crítico | Grave | Moderado | Baixo | Moderado | Moderado | Crítico |
+| Kolodzie 2021 | Grave | Moderado | Moderado | Sem informação | Baixo | Moderado | Grave |
+| Porn-Feldman 2021 | Grave | Crítico | Sem informação | Sem informação | Moderado | Grave | Crítico |
+| Zhang 2021 | Grave | Moderado | Sem informação | Sem informação | Moderado | Sem informação | Grave |
+| Baar 2020 | Crítico | Grave | Baixo | Baixo | Moderado | Moderado | Crítico |
+| Efune 2020 | Grave | Sem informação | Baixo | Sem informação | Sem informação | Sem informação | Grave |
+| Kinoshita 2020 | Crítico | Moderado | Moderado | Sem informação | Baixo | Sem informação | Crítico |
+| Nesseler 2020 | Grave | Grave | Baixo | Sem informação | Moderado | Moderado | Grave |
+| Téblick 2020 | Grave | Baixo | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Arslantas 2019 | Sem informação | Sem informação | Sem informação | Sem informação | Baixo | Sem informação | Grave |
+| Cavaleri 2019 | Grave | Baixo | Moderado | Baixo | Moderado | Grave | Grave |
+| Go 2019 | Grave | Baixo | Baixo | Baixo | Baixo | Moderado | Grave |
+| Kaufmann 2019 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Grave | Grave |
+| Mohammed 2019 | Grave | Baixo | Sem informação | Sem informação | Moderado | Sem informação | Grave |
+| Nieuwenhuijs-Moeke 2019 | Grave | Baixo | Baixo | Baixo | Moderado | Moderado | Grave |
+| Smudla 2019 | Crítico | Crítico | Sem informação | Sem informação | Sem informação | Sem informação | Crítico |
+| Adelmann 2018 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Freitas MHB 2018 | Grave | Moderado | Moderado | Baixo | Moderado | Grave | Grave |
+| Goh 2018 | Grave | Sem informação | Sem informação | Sem informação | Baixo | Sem informação | Grave |
+| González-Castro 2018 | Grave | Sem informação | Sem informação | Sem informação | Baixo | Sem informação | Grave |
+| Adwaney 2017 | Grave | Baixo | Grave | Baixo | Moderado | Moderado | Grave |
+| Michelet 2017 | Grave | Moderado | Sem informação | Sem informação | Baixo | Grave | Grave |
+| Mijovska (citation prints 'Mijovska, Maja Mojsova') 2017 | Grave | Baixo | Moderado | Sem informação | Moderado | Sem informação | Grave |
+| Schutt 2017 | Grave | Moderado | Sem informação | Sem informação | Moderado | Sem informação | Grave |
+| Collange 2016 | Grave | Moderado | Baixo | Sem informação | Sem informação | Grave | Grave |
+| Taylor 2016 | Grave | Moderado | Baixo | Grave | Baixo | Moderado | Grave |
+| Whiteley 2016 | Grave | Baixo | Sem informação | Sem informação | Sem informação | Moderado | Grave |
+| Aulakh 2015 | Grave | Moderado | Moderado | Baixo | Baixo | Moderado | Grave |
+| Kim 2015 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Srivastava 2015 | Grave | Baixo | Moderado | Sem informação | Grave | Sem informação | Grave |
+| Gingell-Littlejohn 2013 | Grave | Grave | Baixo | Sem informação | Sem informação | Sem informação | Grave |
+| Liu 2013 | Sem informação | Moderado | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Campos 2012 | Grave | Moderado | Baixo | Sem informação | Baixo | Grave | Grave |
+| Gueutin 2011 | Crítico | Moderado | Moderado | Grave | Sem informação | Sem informação | Crítico |
+| Hanif 2011 | Grave | Moderado | Sem informação | Baixo | Sem informação | Sem informação | Grave |
+| Hokema 2011 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Bacchi 2010 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Grave | Grave |
+| Brauer 2010 | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Hirata 2009 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Imamović 2009 | Crítico | Crítico | Sem informação | Sem informação | Moderado | Moderado | Crítico |
+| 梁思敏 (Liang Simin; romanised by the extractor) 2008 | Grave | Baixo | Sem informação | Sem informação | Baixo | Moderado | Grave |
+| Snoeijs 2007 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| van Biesen 2006 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Cho 2005 | Grave | Baixo | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Fontana 2005 | Crítico | Sem informação | Sem informação | Sem informação | Moderado | Sem informação | Crítico |
+| Zeng Li 2005 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Bhandari S 2004 | Crítico | Moderado | Sem informação | Sem informação | Moderado | Sem informação | Crítico |
+| Ferris 2003 | Grave | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Van Biesen 2000 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Talbot 1998 | Grave | Sem informação | Sem informação | Sem informação | Baixo | Sem informação | Crítico |
+| Tóth 1998 | Crítico | Moderado | Sem informação | Sem informação | Sem informação | Grave | Crítico |
+| Koning, O H 1997 | Crítico | Moderado | Moderado | Sem informação | Sem informação | Moderado | Crítico |
+| 郑克立 (Zheng Keli; romanisation by extractor) 1997 | Grave | Moderado | Sem informação | Baixo | Moderado | Grave | Grave |
+| Abramowicz 1996 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Dawidson 1992 | Grave | Moderado | Sem informação | Sem informação | Moderado | Moderado | Grave |
+| Jørgensen KA 1992 | Crítico | Moderado | Sem informação | Sem informação | Moderado | Sem informação | Crítico |
+| Shackleton 1988 | Grave | Baixo | Baixo | Baixo | Moderado | Moderado | Grave |
+| Baquero A 1987 | Grave | Baixo | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Thomsen 1987 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Carlier 1986 | Crítico | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Crítico |
+| Rajagopalan 1986 | Grave | Sem informação | Moderado | Sem informação | Sem informação | Sem informação | Grave |
+| Bláha 1985 | Grave | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Tiggeler 1985 | Grave | Moderado | Sem informação | Sem informação | Sem informação | Sem informação | Grave |
+| Barry JM 1980 | Grave | Baixo | Moderado | Sem informação | Moderado | Moderado | Grave |
+| Kreis H 1977 | Grave | Moderado | Baixo | Grave | Moderado | Moderado | Grave |
+| Bewick 1975 | Crítico | Grave | Moderado | Sem informação | Moderado | Grave | Crítico |
+
+Distribuição global: Grave — 81; Crítico — 22.
+
+### QUADAS-2 (2 relatos)
+
+| Relato | Seleção | Teste índice | Padrão de referência | Fluxo e tempo | Global |
+|---|---|---|---|---|---|
+| Udomkarnjananun 2019 | Incerto | Alto | Incerto | Incerto | Alto |
+| McMahon 2018 | Incerto | Alto | Incerto | Incerto | Alto |
+
+Distribuição global: Alto — 2.
+
+### AMSTAR-2 (13 relatos)
+
+| Relato | Protocolo (2) | Busca (4) | Lista de excluídos (7) | Risco de viés (9) | Agrupamento (11) | Viés nos resultados (13) | Viés de publicação (15) | Global |
+|---|---|---|---|---|---|---|---|---|
+| Chang 2026 | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Criticamente baixa |
+| Chang 2025 | Parcial | Não | Não | Sim | Sim | Não | Sim | Criticamente baixa |
+| Wan 2025 | Parcial | Parcial | Não | Sim | Sim | Sim | Não | Criticamente baixa |
+| Carvalho Pereira 2024 | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Criticamente baixa |
+| Chang 2024 | Sim | Não | Não | Sim | Sim | Parcial | Parcial | Criticamente baixa |
+| Imran 2024 | Parcial | Parcial | Não | Sim | Sim | Parcial | Parcial | Baixa |
+| Klonarakis 2024 | Parcial | Parcial | Não | Sim | Sim | Sim | Sim | Baixa |
+| Choo 2023 | Parcial | Sem informação | Sem informação | Sem informação | Sem informação | Sim | Sem informação | Criticamente baixa |
+| Jahangir 2021 | Não | Não | Não | Parcial | Não | Não | Não | Criticamente baixa |
+| van de Laar 2021 | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Criticamente baixa |
+| Sandal 2018 | Não | Parcial | Não | Não | Não | Sim | Não | Criticamente baixa |
+| Wan 2016 | Parcial | Sem informação | Sem informação | Parcial | Sem informação | Sem informação | Sem informação | Criticamente baixa |
+| Trujillo-Zea 2015 | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Sem informação | Criticamente baixa |
+
+Distribuição global: Criticamente baixa — 11; Baixa — 2.
+

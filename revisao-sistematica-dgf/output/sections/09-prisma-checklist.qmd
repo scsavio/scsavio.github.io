@@ -1,0 +1,51 @@
+## Apêndice F. Lista de verificação PRISMA 2020
+
+Cada item do PRISMA 2020 e onde ele é atendido. Um item marcado como **não atendido** indica uma lacuna real desta revisão, e não uma formalidade.
+
+| Item | Descrição | Onde | Situação |
+|---|---|---|---|
+| 1 | Identificar o relato como revisão sistemática. | Título | Atendido |
+| 2 | Resumo estruturado (PRISMA 2020 para resumos). | Resumo | Atendido |
+| 3 | Justificativa: o que já se sabe. | Introdução | Atendido |
+| 4 | Objetivos: pergunta(s) explícita(s). | Introdução | Atendido |
+| 5 | Critérios de inclusão e exclusão e agrupamento para a síntese. | Métodos — Critérios de elegibilidade | Atendido |
+| 6 | Todas as fontes, com a data da última busca. | Métodos — Fontes de informação | Atendido |
+| 7 | Estratégia de busca completa de cada base, com filtros. | Métodos — Busca | Parcial: a estratégia completa de cada base está em `data/search_strategy.md`, no repositório, e não impressa no manuscrito. |
+| 8 | Processo de triagem, número de revisores e se trabalharam de forma independente. | Métodos — Seleção | Atendido |
+| 9 | Processo de coleta de dados, número de revisores e automação. | Métodos — Extração | Atendido |
+| 10a | Desfechos buscados e como foram selecionados os resultados de cada estudo. | Métodos — Extração | Atendido |
+| 10b | Demais variáveis coletadas e suposições feitas. | Métodos — Extração | Atendido |
+| 11 | Métodos de avaliação do risco de viés, ferramentas e número de revisores. | Métodos — Risco de viés | Atendido |
+| 12 | Medida de efeito de cada desfecho. | Métodos — Medidas de efeito | Atendido |
+| 13a | Processo de decisão sobre quais estudos entram em cada síntese. | Métodos — Síntese | Atendido |
+| 13b | Preparo dos dados para apresentação ou síntese. | Métodos — Síntese | Atendido |
+| 13c | Métodos de apresentação tabular ou gráfica. | Resultados; Apêndice E | Atendido |
+| 13d | Métodos de síntese, modelo, heterogeneidade e pacote usado. | Métodos — Síntese | Atendido |
+| 13e | Investigação de heterogeneidade (subgrupos, metarregressão). | Métodos — Síntese | Atendido |
+| 13f | Análises de sensibilidade. | Métodos — Síntese | Atendido |
+| 14 | Avaliação do risco de viés por omissão de resultados. | Métodos — Síntese | Não atendido: não houve avaliação formal de viés de publicação (funnel plot, teste de Egger), por número insuficiente de estudos em cada síntese. |
+| 15 | Avaliação da certeza da evidência (GRADE). | Métodos — Certeza da evidência | Atendido |
+| 16a | Números de registros triados, avaliados e incluídos, com fluxograma. | Resultados — Seleção; Figura 1 | Atendido |
+| 16b | Estudos excluídos na elegibilidade, com o motivo. | Apêndice D | Atendido |
+| 17 | Características de cada estudo incluído. | Resultados — Características; Apêndice A | Atendido |
+| 18 | Risco de viés de cada estudo incluído. | Resultados — Risco de viés; Apêndice B | Atendido |
+| 19 | Resultados de cada estudo para cada desfecho. | Resultados; Apêndices A e E | Atendido |
+| 20a | Resumo das características e do risco de viés de cada síntese. | Resultados — Fluidoterapia e Diureticoterapia | Atendido |
+| 20b | Resultados de cada síntese, com medida de efeito, intervalo e heterogeneidade. | Resultados; Figuras 2–4 | Atendido |
+| 20c | Investigações de heterogeneidade. | Resultados — subgrupos e sensibilidade | Atendido |
+| 20d | Análises de sensibilidade e robustez. | Resultados — sensibilidade | Atendido |
+| 21 | Risco de viés por omissão de resultados em cada síntese. | Discussão — Limitações da evidência | Atendido |
+| 22 | Certeza da evidência de cada desfecho. | Discussão — Certeza da evidência | Atendido |
+| 23a | Interpretação geral no contexto de outras evidências. | Discussão — Resumo dos achados | Atendido |
+| 23b | Limitações da evidência incluída. | Discussão — Limitações da evidência | Atendido |
+| 23c | Limitações do processo da revisão. | Discussão — Limitações desta revisão | Atendido |
+| 23d | Implicações para prática, política e pesquisa. | Discussão — Implicações | Atendido |
+| 24a | Registro e número; ou declaração de ausência de registro. | Métodos — Protocolo | Parcial: a revisão não foi registrada em PROSPERO; o protocolo está no repositório e foi redigido durante a execução. |
+| 24b | Onde o protocolo pode ser acessado; ou declaração de ausência. | Métodos — Protocolo e registro | Atendido |
+| 24c | Alterações em relação ao que foi planejado. | Métodos — Desvios do protocolo | Atendido |
+| 25 | Fontes de financiamento e papel dos financiadores. | Financiamento e conflitos | Atendido |
+| 26 | Conflitos de interesse. | Financiamento e conflitos | Atendido |
+| 27 | Disponibilidade de dados, código e outros materiais. | Disponibilidade dos dados | Atendido |
+
+Modelo: Page MJ, McKenzie JE, Bossuyt PM, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. *BMJ*. 2021;372:n71.
+

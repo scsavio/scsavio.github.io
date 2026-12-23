@@ -1,0 +1,146 @@
+## Apêndice D. Relatos excluídos na elegibilidade e aguardando classificação
+
+**Excluídos (101).** Motivo e relato, pela ordem do motivo.
+
+| Relato | Ano | Motivo |
+|---|---|---|
+| Dutz | 1971 | população |
+| Inoue | 1998 | população |
+| 董力 | 2013 | população |
+| Vetten | 1970 | intervenção fora do escopo |
+| Kramer | 1972 | intervenção fora do escopo |
+| Calne | 1979 | intervenção fora do escopo |
+| Lum | 1982 | intervenção fora do escopo |
+| Calne | 1982 | intervenção fora do escopo |
+| Offner | 1987 | intervenção fora do escopo |
+| Halloran | 1988 | intervenção fora do escopo |
+| Nyberg | 1990 | intervenção fora do escopo |
+| Shackleton | 1991 | intervenção fora do escopo |
+| van Lieburg | 1995 | intervenção fora do escopo |
+| Plum | 1996 | intervenção fora do escopo |
+| Morita | 1998 | intervenção fora do escopo |
+| Salvatierra | 1998 | intervenção fora do escopo |
+| Norio | 2000 | intervenção fora do escopo |
+| Healey | 2000 | intervenção fora do escopo |
+| Della Rocca | 2001 | intervenção fora do escopo |
+| McCauley | 2002 | intervenção fora do escopo |
+| Xiong | 2003 | intervenção fora do escopo |
+| Coupe | 2005 | intervenção fora do escopo |
+| Ghazisaidi | 2005 | intervenção fora do escopo |
+| Lobbedez | 2005 | intervenção fora do escopo |
+| Lisik | 2007 | intervenção fora do escopo |
+| Shah | 2008 | intervenção fora do escopo |
+| Kolonko | 2014 | intervenção fora do escopo |
+| Rivera-González | 2014 | intervenção fora do escopo |
+| Kolonko | 2014 | intervenção fora do escopo |
+| Kim | 2016 | intervenção fora do escopo |
+| Zhou | 2017 | intervenção fora do escopo |
+| Halawa | 2018 | intervenção fora do escopo |
+| Lorenzo | 2019 | intervenção fora do escopo |
+| Calixto-Flores | 2020 | intervenção fora do escopo |
+| Haskin | 2020 | intervenção fora do escopo |
+| Germain | 2021 | intervenção fora do escopo |
+| Wazir | 2022 | intervenção fora do escopo |
+| Kim | 2023 | intervenção fora do escopo |
+| Mladenov | 2023 | intervenção fora do escopo |
+| Cheng | 2025 | intervenção fora do escopo |
+| Thomas | 2025 | intervenção fora do escopo |
+| Chen | 2026 | intervenção fora do escopo |
+| Charters | 1983 | sem grupo de comparação |
+| Lindgren | 1992 | sem grupo de comparação |
+| Ikeda | 1993 | sem grupo de comparação |
+| Issad | 1994 | sem grupo de comparação |
+| Salvatierra | 1997 | sem grupo de comparação |
+| Bugge | 1999 | sem grupo de comparação |
+| Chin | 2014 | sem grupo de comparação |
+| Abbas | 2015 | sem grupo de comparação |
+| Mottola | 2018 | sem grupo de comparação |
+| Hayes | 2019 | sem grupo de comparação |
+| Beldağlı | 2020 | sem grupo de comparação |
+| Collins | 2022 | sem grupo de comparação |
+| Williamson | 2022 | sem grupo de comparação |
+| Emir | 2023 | sem grupo de comparação |
+| Heer | 2018 | sem desfecho de interesse |
+| Kim | 2019 | sem desfecho de interesse |
+| Reiterer | 2021 | sem desfecho de interesse |
+| Kim | 2022 | sem desfecho de interesse |
+| Nimje | 2024 | sem desfecho de interesse |
+| Sanyoto | 2024 | sem desfecho de interesse |
+| Goyal | 2025 | sem desfecho de interesse |
+| Cutler | 2026 | sem desfecho de interesse |
+| Anderson | 1970 | tipo de publicação |
+| Woods | 1972 | tipo de publicação |
+| Trompeter | 1983 | tipo de publicação |
+| Rosenthal | 1990 | tipo de publicação |
+| Cochat | 1991 | tipo de publicação |
+| Beebe | 1991 | tipo de publicação |
+| Xin-hu | 2002 | tipo de publicação |
+| Pape | 2004 | tipo de publicação |
+| Rohan | 2006 | tipo de publicação |
+| Guo | 2007 | tipo de publicação |
+| Mills | 2007 | tipo de publicação |
+| Jain | 2009 | tipo de publicação |
+| Dai | 2011 | tipo de publicação |
+| Ricaurte | 2013 | tipo de publicação |
+| Khajavi | 2015 | tipo de publicação |
+| Pfortmueller | 2015 | tipo de publicação |
+| Sood | 2015 | tipo de publicação |
+| Salih | 2016 | tipo de publicação |
+| Goyal | 2019 | tipo de publicação |
+| Lee | 2019 | tipo de publicação |
+| Gueret | 2020 | tipo de publicação |
+| Tiwari | 2021 | tipo de publicação |
+| Goyal | 2022 | tipo de publicação |
+| Masone | 2023 | tipo de publicação |
+| Sharif | 2023 | tipo de publicação |
+| Baboolal | 2023 | tipo de publicação |
+| Knight | 2025 | tipo de publicação |
+| Sawasdichai | 2025 | tipo de publicação |
+| Tontu | 2025 | tipo de publicação |
+| Ye | 2026 | tipo de publicação |
+| Kumar | 2024 | momento fora do perioperatório |
+| McCabe | 1975 | intervenção no doador |
+| Kaplan | 1986 | intervenção no doador |
+| Kahan | 1987 | intervenção no doador |
+| Mertens zur Borg | 2007 | intervenção no doador |
+| Cavaleri | 2018 | duplicata |
+| — | 2022 | duplicata |
+
+**Aguardando classificação (34).** Nestes relatos não foi possível decidir com o material disponível, quase sempre por ausência de texto integral e de detalhe suficiente no resumo. Eles não entram em nenhuma síntese; se fossem recuperados, poderiam alterar os resultados.
+
+| Relato | Ano | Periódico |
+|---|---|---|
+| OGDEN | 1965 | The American journal of medicine |
+| Diethelm | 1974 | Surgery, gynecology & obstetrics |
+| Luciani | 1979 | Transplantation |
+| Hori | 1987 | Nihon Jinzo Gakkai shi |
+| Dawidson | 1987 | Transplantation proceedings |
+| Belli | 1988 | Transplantation proceedings |
+| Dawidson | 1990 | Transplantation |
+| Willms | 1991 | Transplantation proceedings |
+| Sharma | 1992 | Postgraduate medical journal |
+| Dawidson | 1992 | Clinical transplants |
+| Abendroth | 1993 | Transplantation proceedings |
+| Groenewoud | 1994 | Transplant international : official journal of… |
+| 권오상 | 1998 | The Korean Journal of Internal Medicine |
+| Seikaly | 2001 | Transplantation Proceedings |
+| Yardımcı | 2005 | European Journal of Control |
+| De Gasperi | 2006 | Transplantation proceedings |
+| Hanif | 2010 | Transplantation |
+| Hanif | 2010 | Transplantation |
+| Ali | 2010 | Iraqi postgraduate Medical Journal |
+| Pérez-Gutiérrez | 2013 | Revista de investigacion clinica; organo del Ho… |
+| Mubarak | 2015 | Journal of Evidence Based Medicine and Healthca… |
+| A | 2017 | Journal of Nephrology & Therapeutics |
+| Aceto | 2019 | Experimental and clinical transplantation : off… |
+| Amery | 2019 | Clinical Nutrition ESPEN |
+| Theodore | 2019 | Journal of Evolution of Medical and Dental Scie… |
+| Lukaszewski | 2020 | Transplantation proceedings |
+| TAKAOKA | 2020 | Masui |
+| Dupont | 2020 | Nephrology, dialysis, transplantation : officia… |
+| Nishimura | 2022 | Nihon Toseki Igakkai Zasshi |
+| El-Molla | 2022 | Saudi journal of anaesthesia |
+| Venkataraman | 2024 | Kidney International |
+| DeHoff | 2026 | Transplantation |
+| Sosa Barrios | 2026 | Journal of nephrology |
+| Cutler | 2026 | Research Square |

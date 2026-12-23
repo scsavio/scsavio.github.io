@@ -1,0 +1,38 @@
+# Certeza da evidência (GRADE)
+
+A tabela reúne a certeza da evidência de cada comparação, julgada pelo método GRADE com cinco domínios (risco de viés, inconsistência, evidência indireta, imprecisão e viés de publicação). As comparações com síntese quantitativa trazem a estimativa agrupada; as demais trazem o número de estudos que relatam a função tardia do enxerto (DGF) para aquela comparação.
+
+Nenhuma comparação chegou a certeza alta ou moderada. A consequência prática é direta: **este material não sustenta recomendação de conduta**; sustenta, no máximo, a leitura crítica da literatura e o desenho de estudos futuros.
+
+| Comparação | Estudos (randomizados) | Participantes | Efeito sobre DGF | Certeza | Principais rebaixamentos |
+|---|---|---|---|---|---|
+| Cristaloide balanceado vs. salina 0,9% | 9 na metanálise, de 19 (10 randomizados) | 1.472 na metanálise | RR 0,80 (IC 95% 0,68 a 0,94); I² = 0% | **Baixa** | risco de viés (grave); imprecisão (grave) |
+| Terapia guiada por metas vs. convencional | 4 na metanálise, de 51 (8 randomizados) | 345 na metanálise | RR 0,93 (IC 95% 0,62 a 1,40); I² = 0% | **Muito baixa** | risco de viés (grave); evidência indireta (grave); imprecisão (muito grave); viés de publicação (grave) |
+| Volemia pré-operatória e diálise pré-transplante | 10 (2 randomizados) | 1.127 | sem síntese quantitativa; síntese narrativa | **Muito baixa** | risco de viés (muito grave); inconsistência (grave); evidência indireta (grave); imprecisão (muito grave); viés de publicação (grave) |
+| Estratégia de hidratação pós-operatória | 10 (1 randomizado) | 1.863 | sem síntese quantitativa; síntese narrativa | **Muito baixa** | risco de viés (muito grave); inconsistência (grave); evidência indireta (grave); imprecisão (muito grave); viés de publicação (grave) |
+| Albumina ou coloides vs. cristaloides | 7 (0 randomizados) | 1.785 | sem síntese quantitativa; síntese narrativa | **Muito baixa** | risco de viés (muito grave); inconsistência (grave); evidência indireta (grave); imprecisão (muito grave); viés de publicação (grave) |
+| Bicarbonato ou solução tamponada para acidose | 9 (6 randomizados) | 2.227 | sem síntese quantitativa; síntese narrativa | **Muito baixa** | risco de viés (muito grave); inconsistência (grave); evidência indireta (grave); imprecisão (muito grave); viés de publicação (grave) |
+| Diurético de alça vs. nenhum diurético | 2 na metanálise, de 11 (1 randomizado) | 85 na metanálise | RR 1,02 (IC 95% 0,75 a 1,40); I² = 0% | **Muito baixa** | risco de viés (muito grave); evidência indireta (grave); imprecisão (muito grave); viés de publicação (grave) |
+| Manitol vs. nenhum diurético ou outro | 7 (0 randomizados) | 1.933 | sem síntese quantitativa; síntese narrativa | **Muito baixa** | risco de viés (muito grave); inconsistência (grave); evidência indireta (grave); imprecisão (grave); viés de publicação (grave) |
+| Teste de estresse com furosemida (prognóstico) | 3 (1 randomizado) | 191 | sem síntese quantitativa; síntese narrativa | **Muito baixa** | risco de viés (muito grave); inconsistência (grave); evidência indireta (grave); imprecisão (muito grave); viés de publicação (grave) |
+
+As contagens desta tabela foram recalculadas a partir dos dados de extração, e não copiadas dos julgamentos GRADE: em duas comparações os julgadores somaram participantes de forma inconsistente com os dados extraídos, e prevaleceu o dado. A coluna *Estudos* conta apenas os relatos que informam DGF para aquela comparação, de modo que é menor que o número total de estudos elegíveis para a pergunta.
+
+**Cristaloide balanceado vs. salina 0,9%.** Evidência de certeza baixa sugere que o cristaloide balanceado, comparado com a salina 0,9% no perioperatório, pode reduzir a função tardia do enxerto no transplante renal (RR 0,80; IC 95% 0,68-0,94), mas o benefício absoluto permanece incerto.
+
+**Terapia guiada por metas vs. convencional.** Evidência de certeza muito baixa não permite determinar se a terapia hemodinâmica guiada por metas reduz a função tardia do enxerto em comparação com a conduta convencional.
+
+**Volemia pré-operatória e diálise pré-transplante.** Evidência de certeza muito baixa não permite determinar se o estado volêmico pré-operatório ou a diálise/ultrafiltracao imediatamente antes do transplante renal modificam o risco de função tardia do enxerto.
+
+**Estratégia de hidratação pós-operatória.** Evidência de certeza muito baixa não permite determinar se a estratégia de hidratação pós-operatória (volume administrado, reposição da diurese ou alvos hemodinamicos) altera o risco de função tardia do enxerto no transplante renal.
+
+**Albumina ou coloides vs. cristaloides.** Evidência de certeza muito baixa não permite determinar se albumina ou coloides sintéticos, comparados a cristaloides, alteram a incidência de função tardia do enxerto no transplante renal.
+
+**Bicarbonato ou solução tamponada para acidose.** Evidência de certeza muito baixa não permite determinar se a correção ativa da acidose com bicarbonato de sódio ou com soluções tamponadas altera a incidência de função tardia do enxerto no transplante renal.
+
+**Diurético de alça vs. nenhum diurético.** Evidência de certeza muito baixa não permite determinar se o diurético de alça perioperatório previne a função tardia do enxerto em comparação com a ausência de diurético.
+
+**Manitol vs. nenhum diurético ou outro.** Evidência de certeza muito baixa não permite determinar se o manitol perioperatório reduz a função tardia do enxerto no transplante renal.
+
+**Teste de estresse com furosemida (prognóstico).** Evidência de certeza muito baixa sugere que o teste de estresse com furosemida pode predizer a função tardia do enxerto ou a necessidade de diálise após o transplante renal, mas a acurácia relatada é muito incerta e provavelmente superestimada, de modo que o teste não deve orientar decisões clínicas.
+

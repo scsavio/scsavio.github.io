@@ -1,0 +1,1553 @@
+{
+ "F1_cristaloide_balanceado_dgf": {
+  "title": "Cristaloide balanceado versus soro fisiológico 0,9%",
+  "outcome": "Função tardia do enxerto (DGF) ou necessidade de diálise no pós-operatório",
+  "measure": "RR",
+  "unit": null,
+  "arm1": "Balanceado",
+  "arm2": "Salina 0,9%",
+  "question": "Q2a_fluid_type",
+  "role": "principal",
+  "note": "Desfecho conforme definido em cada estudo; a janela varia (48 h a 7 dias ou não declarada), o que é fonte de heterogeneidade clínica.",
+  "k": 9,
+  "skipped_double_zero": [
+   "Saini 2021"
+  ],
+  "studies": [
+   {
+    "key": "OMalley2005A",
+    "label": "O'Malley 2005",
+    "e1": 1,
+    "n1": 25,
+    "e2": 2,
+    "n2": 26,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "source": "Chang 2024",
+    "note": "O resumo do ensaio não traz DGF; contagens extraídas da tabela de Chang 2024.",
+    "y": -0.6539264674066639,
+    "se": 1.192282878153696,
+    "cc": false,
+    "est": 0.52,
+    "ci_low": 0.050247177207904045,
+    "ci_high": 5.381396827152815,
+    "weight_pct": 0.33974632451382575
+   },
+   {
+    "key": "Hadimioglu2008The",
+    "label": "Hadimioglu 2008",
+    "e1": 3,
+    "n1": 60,
+    "e2": 3,
+    "n2": 30,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "Diálise pos-operatoria (Tabela 4); dois braços balanceados somados (Ringer lactato 2/30 + Plasmalyte 1/30). Sem janela declarada.",
+    "y": -0.6931471805599453,
+    "se": 0.7852812659593164,
+    "cc": false,
+    "est": 0.5,
+    "ci_low": 0.1072815639573174,
+    "ci_high": 2.330316512718476,
+    "weight_pct": 0.783182379669293
+   },
+   {
+    "key": "Kim2013Comparison",
+    "label": "Kim 2013",
+    "e1": 3,
+    "n1": 30,
+    "e2": 1,
+    "n2": 30,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "Perda de função do enxerto com necessidade de diálise nos primeiros 7 dias.",
+    "y": 1.0986122886681098,
+    "se": 1.1254628677422756,
+    "cc": false,
+    "est": 3.0000000000000004,
+    "ci_low": 0.33045164728378257,
+    "ci_high": 27.23545206682251,
+    "weight_pct": 0.38128615852320835
+   },
+   {
+    "key": "Pfortmueller2017Acetatebuffered",
+    "label": "Pfortmueller 2017",
+    "e1": 19,
+    "n1": 74,
+    "e2": 19,
+    "n2": 76,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "Necessidade de hemodiálise pos-operatoria, sem janela declarada. Mesmo ensaio de Potura 2015 (relato adicional).",
+    "y": 0.026668247082161273,
+    "se": 0.2803422009694245,
+    "cc": false,
+    "est": 1.027027027027027,
+    "ci_low": 0.5928567563113263,
+    "ci_high": 1.779155762357671,
+    "weight_pct": 6.14520569459366
+   },
+   {
+    "key": "Weinberg2017Effects",
+    "label": "Weinberg 2017",
+    "e1": 17,
+    "n1": 24,
+    "e2": 17,
+    "n2": 25,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "Hemodiálise em 7 dias. Em 48 h: 12/24 versus 16/25.",
+    "y": 0.0408219945202552,
+    "se": 0.18968498136874926,
+    "cc": false,
+    "est": 1.0416666666666667,
+    "ci_low": 0.7182334891738706,
+    "ci_high": 1.5107474947910289,
+    "weight_pct": 13.42293506299687
+   },
+   {
+    "key": "Medeiros2023A",
+    "label": "Medeiros 2023",
+    "e1": 10,
+    "n1": 34,
+    "e2": 10,
+    "n2": 19,
+    "subgroup": "Doador falecido",
+    "rob": "Alto",
+    "note": "DGF em menos de 72 h; braços balanceados somados (Ringer lactato 5/19 + Plasmalyte 5/15). Cerca de 90% doador falecido.",
+    "y": -0.5819215454497209,
+    "se": 0.3434481858253865,
+    "cc": false,
+    "est": 0.5588235294117647,
+    "ci_low": 0.28505304601413073,
+    "ci_high": 1.0955285038727172,
+    "weight_pct": 4.094406220222099
+   },
+   {
+    "key": "doNascimentoJunior2022Effects",
+    "label": "do Nascimento Jr 2022",
+    "e1": 30,
+    "n1": 50,
+    "e2": 38,
+    "n2": 51,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "DGF em 7 dias; população analisada (50 e 51 de 52 por braço).",
+    "y": -0.21658615076805074,
+    "se": 0.14156722667963317,
+    "cc": false,
+    "est": 0.8052631578947368,
+    "ci_low": 0.6101454454572364,
+    "ci_high": 1.0627773398794502,
+    "weight_pct": 24.098384705014723
+   },
+   {
+    "key": "Collins2023Balanced",
+    "label": "Collins 2023 (BEST-Fluids)",
+    "e1": 121,
+    "n1": 404,
+    "e2": 160,
+    "n2": 403,
+    "subgroup": "Doador falecido",
+    "rob": "Baixo",
+    "note": "DGF em 7 dias, desfecho primário. RR publicado 0,74 (0,66-0,84).",
+    "y": -0.2818615856515531,
+    "se": 0.09776413302945569,
+    "cc": false,
+    "est": 0.7543780940594058,
+    "ci_low": 0.6228314849756545,
+    "ci_high": 0.9137083184209069,
+    "weight_pct": 50.53057905303301
+   },
+   {
+    "key": "Kumar2026Comparison",
+    "label": "Kumar 2026",
+    "e1": 0,
+    "n1": 56,
+    "e2": 2,
+    "n2": 55,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "DGF em 7 dias; denominadores da população analisada.",
+    "y": -1.6272955298341067,
+    "se": 1.537622472175057,
+    "cc": true,
+    "est": 0.19646017699115045,
+    "ci_low": 0.009647701531195244,
+    "ci_high": 4.000600663131468,
+    "weight_pct": 0.2042744014333078
+   }
+  ],
+  "events1": 204,
+  "n1": 757,
+  "events2": 252,
+  "n2": 715,
+  "control_risk_median": 0.25,
+  "control_risk_pooled": 0.35244755244755244,
+  "risk_difference_dl_all_studies": {
+   "est": -0.03362795349442711,
+   "ci_low": -0.07170114277749429,
+   "ci_high": 0.004445235788640069,
+   "p": 0.08342887319381886,
+   "mu": -0.03362795349442711,
+   "se": 0.019425453520260393,
+   "hksj": {
+    "ci_low": -0.07757138231588775,
+    "ci_high": 0.010315475327033537,
+    "p": 0.117476798713539
+   },
+   "prediction_interval": [
+    -0.12315237396090475,
+    0.05589646697205053
+   ],
+   "k": 10
+  },
+  "Q": 6.8814375065458675,
+  "Q_df": 8,
+  "Q_p": 0.549477156879699,
+  "I2": 0.0,
+  "tau2_reml": 0.0,
+  "tau2_dl": 0.0,
+  "random_reml": {
+   "est": 0.8040341399992108,
+   "ci_low": 0.7016488405252855,
+   "ci_high": 0.9213596046140312,
+   "p": 0.0016979894598418976,
+   "mu": -0.2181135480190994,
+   "se": 0.0694955011107,
+   "hksj": {
+    "ci_low": 0.6849766965329919,
+    "ci_high": 0.9437852434343849,
+    "p": 0.013835950950549902
+   },
+   "prediction_interval": [
+    0.6821918911976439,
+    0.9476379104262552
+   ]
+  },
+  "random_dl": {
+   "est": 0.8040341399992108,
+   "ci_low": 0.7016488405252855,
+   "ci_high": 0.9213596046140312,
+   "p": 0.0016979894598418976,
+   "mu": -0.2181135480190994,
+   "se": 0.0694955011107,
+   "hksj": {
+    "ci_low": 0.6849766965329919,
+    "ci_high": 0.9437852434343849,
+    "p": 0.013835950950549902
+   },
+   "prediction_interval": [
+    0.6821918911976439,
+    0.9476379104262552
+   ]
+  },
+  "fixed_iv": {
+   "est": 0.8040341399992108,
+   "ci_low": 0.7016488405252855,
+   "ci_high": 0.9213596046140312,
+   "p": 0.0016979894598418976,
+   "mu": -0.2181135480190994,
+   "se": 0.0694955011107,
+   "hksj": {
+    "ci_low": 0.6849766965329919,
+    "ci_high": 0.9437852434343849,
+    "p": 0.013835950950549902
+   },
+   "prediction_interval": [
+    0.6821918911976439,
+    0.9476379104262552
+   ]
+  },
+  "primary": {
+   "est": 0.8040341399992108,
+   "ci_low": 0.6849766965329919,
+   "ci_high": 0.9437852434343849,
+   "p": 0.013835950950549902,
+   "method": "REML + HKSJ",
+   "prediction_interval": [
+    0.6821918911976439,
+    0.9476379104262552
+   ]
+  },
+  "studies_used": [
+   {
+    "key": "OMalley2005A",
+    "label": "O'Malley 2005"
+   },
+   {
+    "key": "Hadimioglu2008The",
+    "label": "Hadimioglu 2008"
+   },
+   {
+    "key": "Kim2013Comparison",
+    "label": "Kim 2013"
+   },
+   {
+    "key": "Pfortmueller2017Acetatebuffered",
+    "label": "Pfortmueller 2017"
+   },
+   {
+    "key": "Weinberg2017Effects",
+    "label": "Weinberg 2017"
+   },
+   {
+    "key": "Medeiros2023A",
+    "label": "Medeiros 2023"
+   },
+   {
+    "key": "doNascimentoJunior2022Effects",
+    "label": "do Nascimento Jr 2022"
+   },
+   {
+    "key": "Collins2023Balanced",
+    "label": "Collins 2023 (BEST-Fluids)"
+   },
+   {
+    "key": "Kumar2026Comparison",
+    "label": "Kumar 2026"
+   }
+  ],
+  "studies_double_zero": [
+   "Saini2021Normal"
+  ],
+  "subgroups": {
+   "Doador vivo": {
+    "k": 4,
+    "est": 0.6722204262672526,
+    "ci_low": 0.12378452048595873,
+    "ci_high": 3.6505396613156087,
+    "method": "REML + HKSJ",
+    "I2": 0.0
+   },
+   "Doador falecido": {
+    "k": 5,
+    "est": 0.8065404468030961,
+    "ci_low": 0.6611703558869658,
+    "ci_high": 0.9838727440474496,
+    "method": "REML + HKSJ",
+    "I2": 4.105436652537264
+   },
+   "_test": {
+    "Q_between": 0.11538725686919572,
+    "df": 1,
+    "p": 0.7340922539493406
+   }
+  },
+  "sensitivity": {
+   "s1_sem_fonte_secundaria": {
+    "label": "Sem dados de fonte secundária (exclui O'Malley 2005)",
+    "measure": "RR",
+    "k": 8,
+    "Q": 6.747371214473063,
+    "Q_df": 7,
+    "Q_p": 0.45564898829213896,
+    "I2": 0.0,
+    "tau2_reml": 0.0,
+    "tau2_dl": 0.0,
+    "primary": {
+     "est": 0.8052295861716673,
+     "ci_low": 0.6830150008446622,
+     "ci_high": 0.9493125123816405,
+     "p": 0.017037018671709703,
+     "method": "REML + HKSJ",
+     "prediction_interval": [
+      0.6791136318417945,
+      0.9547661187240662
+     ]
+    },
+    "random_reml": {
+     "est": 0.8052295861716673,
+     "ci_low": 0.7025290723337742,
+     "ci_high": 0.9229435648723444,
+     "p": 0.0018591929150686415,
+     "mu": -0.21662784201217217,
+     "se": 0.06961385698388972,
+     "hksj": {
+      "ci_low": 0.6830150008446622,
+      "ci_high": 0.9493125123816405,
+      "p": 0.017037018671709703
+     },
+     "prediction_interval": [
+      0.6791136318417945,
+      0.9547661187240662
+     ]
+    },
+    "random_dl": {
+     "est": 0.8052295861716673,
+     "ci_low": 0.7025290723337742,
+     "ci_high": 0.9229435648723444,
+     "p": 0.0018591929150686415,
+     "mu": -0.21662784201217217,
+     "se": 0.06961385698388972,
+     "hksj": {
+      "ci_low": 0.6830150008446622,
+      "ci_high": 0.9493125123816405,
+      "p": 0.017037018671709703
+     },
+     "prediction_interval": [
+      0.6791136318417945,
+      0.9547661187240662
+     ]
+    },
+    "fixed_iv": {
+     "est": 0.8052295861716673,
+     "ci_low": 0.7025290723337742,
+     "ci_high": 0.9229435648723444,
+     "p": 0.0018591929150686415,
+     "mu": -0.21662784201217217,
+     "se": 0.06961385698388972,
+     "hksj": {
+      "ci_low": 0.6830150008446622,
+      "ci_high": 0.9493125123816405,
+      "p": 0.017037018671709703
+     },
+     "prediction_interval": [
+      0.6791136318417945,
+      0.9547661187240662
+     ]
+    },
+    "events1": 203,
+    "n1": 732,
+    "events2": 250,
+    "n2": 689,
+    "skipped_double_zero": [
+     "Saini 2021"
+    ],
+    "risk_difference_dl_all_studies": {
+     "est": -0.03423888952079636,
+     "ci_low": -0.07613263445964408,
+     "ci_high": 0.0076548554180513526,
+     "p": 0.10919144960679805,
+     "mu": -0.03423888952079636,
+     "se": 0.021374752428769215,
+     "hksj": {
+      "ci_low": -0.08352915701050345,
+      "ci_high": 0.015051377968910734,
+      "p": 0.14785909065242886
+     },
+     "prediction_interval": [
+      -0.13640100829837531,
+      0.06792322925678261
+     ],
+     "k": 9
+    },
+    "control_risk_median": 0.3235111662531017,
+    "control_risk_pooled": 0.36284470246734396,
+    "studies_used": [
+     "Hadimioglu2008The",
+     "Kim2013Comparison",
+     "Pfortmueller2017Acetatebuffered",
+     "Weinberg2017Effects",
+     "Medeiros2023A",
+     "doNascimentoJunior2022Effects",
+     "Collins2023Balanced",
+     "Kumar2026Comparison"
+    ]
+   },
+   "s2_so_janela_7_dias": {
+    "label": "Somente estudos com DGF definida em ate 7 dias",
+    "measure": "RR",
+    "k": 5,
+    "Q": 4.4914560816359,
+    "Q_df": 4,
+    "Q_p": 0.3435617700197997,
+    "I2": 10.942021311202483,
+    "tau2_reml": 0.0,
+    "tau2_dl": 0.004631828333209126,
+    "primary": {
+     "est": 0.8086321690555002,
+     "ci_low": 0.6507813370473442,
+     "ci_high": 1.0047706466171034,
+     "p": 0.05322828754996478,
+     "method": "REML + HKSJ",
+     "prediction_interval": [
+      0.6393359232429385,
+      1.0227580854750997
+     ]
+    },
+    "random_reml": {
+     "est": 0.8086321690555002,
+     "ci_low": 0.6997116070509496,
+     "ci_high": 0.9345078432917725,
+     "p": 0.004007227998104046,
+     "mu": -0.2124111389216253,
+     "se": 0.07381558078448071,
+     "hksj": {
+      "ci_low": 0.6507813370473442,
+      "ci_high": 1.0047706466171034,
+      "p": 0.05322828754996478
+     },
+     "prediction_interval": [
+      0.6393359232429385,
+      1.0227580854750997
+     ]
+    },
+    "random_dl": {
+     "est": 0.8181770432636056,
+     "ci_low": 0.6919593588511141,
+     "ci_high": 0.967417617177732,
+     "p": 0.018902425050657756,
+     "mu": -0.2006765314903294,
+     "se": 0.08548704206014768,
+     "hksj": {
+      "ci_low": 0.6434491776844862,
+      "ci_high": 1.040352054738069,
+      "p": 0.08120320560615824
+     },
+     "prediction_interval": [
+      0.5778612928384196,
+      1.1584331437661393
+     ]
+    },
+    "fixed_iv": {
+     "est": 0.8086321690555002,
+     "ci_low": 0.6997116070509496,
+     "ci_high": 0.9345078432917725,
+     "p": 0.004007227998104046,
+     "mu": -0.2124111389216253,
+     "se": 0.07381558078448071,
+     "hksj": {
+      "ci_low": 0.6507813370473442,
+      "ci_high": 1.0047706466171034,
+      "p": 0.05322828754996478
+     },
+     "prediction_interval": [
+      0.6393359232429385,
+      1.0227580854750997
+     ]
+    },
+    "events1": 171,
+    "n1": 564,
+    "events2": 218,
+    "n2": 564,
+    "skipped_double_zero": [],
+    "risk_difference_dl_all_studies": {
+     "est": -0.04642095929618604,
+     "ci_low": -0.10860749408123868,
+     "ci_high": 0.015765575488866604,
+     "p": 0.14344754426442452,
+     "mu": -0.04642095929618604,
+     "se": 0.03172840688684695,
+     "hksj": {
+      "ci_low": -0.1372025759844361,
+      "ci_high": 0.044360657392064025,
+      "p": 0.22870354420040506
+     },
+     "prediction_interval": [
+      -0.2187702088202986,
+      0.12592829022792654
+     ],
+     "k": 5
+    },
+    "control_risk_median": 0.3970223325062035,
+    "control_risk_pooled": 0.38652482269503546,
+    "studies_used": [
+     "Kim2013Comparison",
+     "Weinberg2017Effects",
+     "doNascimentoJunior2022Effects",
+     "Collins2023Balanced",
+     "Kumar2026Comparison"
+    ]
+   },
+   "s3_com_sawasdichai": {
+    "label": "Acrescenta Sawasdichai 2026 (hidratação pos-operatoria, comparador salina com glicose)",
+    "measure": "RR",
+    "k": 10,
+    "Q": 8.089702783594939,
+    "Q_df": 9,
+    "Q_p": 0.5251322650612538,
+    "I2": 0.0,
+    "tau2_reml": 0.0,
+    "tau2_dl": 0.0,
+    "primary": {
+     "est": 0.7987230570063123,
+     "ci_low": 0.6829333696626871,
+     "ci_high": 0.9341446034605217,
+     "p": 0.01005942741874466,
+     "method": "REML + HKSJ",
+     "prediction_interval": [
+      0.6808633475825432,
+      0.9369846740298604
+     ]
+    },
+    "random_reml": {
+     "est": 0.7987230570063123,
+     "ci_low": 0.6973721362197719,
+     "ci_high": 0.9148035728121787,
+     "p": 0.0011698431340179116,
+     "mu": -0.22474100530680693,
+     "se": 0.06923346301383815,
+     "hksj": {
+      "ci_low": 0.6829333696626871,
+      "ci_high": 0.9341446034605217,
+      "p": 0.01005942741874466
+     },
+     "prediction_interval": [
+      0.6808633475825432,
+      0.9369846740298604
+     ]
+    },
+    "random_dl": {
+     "est": 0.7987230570063123,
+     "ci_low": 0.6973721362197719,
+     "ci_high": 0.9148035728121787,
+     "p": 0.0011698431340179116,
+     "mu": -0.22474100530680693,
+     "se": 0.06923346301383815,
+     "hksj": {
+      "ci_low": 0.6829333696626871,
+      "ci_high": 0.9341446034605217,
+      "p": 0.01005942741874466
+     },
+     "prediction_interval": [
+      0.6808633475825432,
+      0.9369846740298604
+     ]
+    },
+    "fixed_iv": {
+     "est": 0.7987230570063123,
+     "ci_low": 0.6973721362197719,
+     "ci_high": 0.9148035728121787,
+     "p": 0.0011698431340179116,
+     "mu": -0.22474100530680693,
+     "se": 0.06923346301383815,
+     "hksj": {
+      "ci_low": 0.6829333696626871,
+      "ci_high": 0.9341446034605217,
+      "p": 0.01005942741874466
+     },
+     "prediction_interval": [
+      0.6808633475825432,
+      0.9369846740298604
+     ]
+    },
+    "events1": 206,
+    "n1": 824,
+    "events2": 258,
+    "n2": 782,
+    "skipped_double_zero": [
+     "Saini 2021"
+    ],
+    "risk_difference_dl_all_studies": {
+     "est": -0.03616273818151589,
+     "ci_low": -0.07059570183057604,
+     "ci_high": -0.0017297745324557426,
+     "p": 0.03954937840079875,
+     "mu": -0.03616273818151589,
+     "se": 0.017568161415547925,
+     "hksj": {
+      "ci_low": -0.07530704118946441,
+      "ci_high": 0.002981564826432616,
+      "p": 0.06656261223052473
+     },
+     "prediction_interval": [
+      -0.11705780884235858,
+      0.04473233247932681
+     ],
+     "k": 11
+    },
+    "control_risk_median": 0.175,
+    "control_risk_pooled": 0.329923273657289,
+    "studies_used": [
+     "OMalley2005A",
+     "Hadimioglu2008The",
+     "Kim2013Comparison",
+     "Pfortmueller2017Acetatebuffered",
+     "Weinberg2017Effects",
+     "Medeiros2023A",
+     "doNascimentoJunior2022Effects",
+     "Collins2023Balanced",
+     "Kumar2026Comparison",
+     "Sawasdichai2026Randomized"
+    ]
+   },
+   "s4_sem_alto_risco": {
+    "label": "Exclui o estudo de alto risco de viés (Medeiros 2023)",
+    "measure": "RR",
+    "k": 8,
+    "Q": 5.711458439313825,
+    "Q_df": 7,
+    "Q_p": 0.5738154477959247,
+    "I2": 0.0,
+    "tau2_reml": 0.0,
+    "tau2_dl": 0.0,
+    "primary": {
+     "est": 0.8166196481171178,
+     "ci_low": 0.6904693229112261,
+     "ci_high": 0.9658179263912999,
+     "p": 0.024521659966665554,
+     "method": "REML + HKSJ",
+     "prediction_interval": [
+      0.6864491372721029,
+      0.9714742338245294
+     ]
+    },
+    "random_reml": {
+     "est": 0.8166196481171178,
+     "ci_low": 0.7105843311369753,
+     "ci_high": 0.9384778420654156,
+     "p": 0.00430727620634852,
+     "mu": -0.2025818395030466,
+     "se": 0.07096345005294198,
+     "hksj": {
+      "ci_low": 0.6904693229112261,
+      "ci_high": 0.9658179263912999,
+      "p": 0.024521659966665554
+     },
+     "prediction_interval": [
+      0.6864491372721029,
+      0.9714742338245294
+     ]
+    },
+    "random_dl": {
+     "est": 0.8166196481171178,
+     "ci_low": 0.7105843311369753,
+     "ci_high": 0.9384778420654156,
+     "p": 0.00430727620634852,
+     "mu": -0.2025818395030466,
+     "se": 0.07096345005294198,
+     "hksj": {
+      "ci_low": 0.6904693229112261,
+      "ci_high": 0.9658179263912999,
+      "p": 0.024521659966665554
+     },
+     "prediction_interval": [
+      0.6864491372721029,
+      0.9714742338245294
+     ]
+    },
+    "fixed_iv": {
+     "est": 0.8166196481171178,
+     "ci_low": 0.7105843311369753,
+     "ci_high": 0.9384778420654156,
+     "p": 0.00430727620634852,
+     "mu": -0.2025818395030466,
+     "se": 0.07096345005294198,
+     "hksj": {
+      "ci_low": 0.6904693229112261,
+      "ci_high": 0.9658179263912999,
+      "p": 0.024521659966665554
+     },
+     "prediction_interval": [
+      0.6864491372721029,
+      0.9714742338245294
+     ]
+    },
+    "events1": 194,
+    "n1": 723,
+    "events2": 242,
+    "n2": 696,
+    "skipped_double_zero": [
+     "Saini 2021"
+    ],
+    "risk_difference_dl_all_studies": {
+     "est": -0.02916165926547954,
+     "ci_low": -0.06504262874533037,
+     "ci_high": 0.006719310214371284,
+     "p": 0.11117633820926542,
+     "mu": -0.02916165926547954,
+     "se": 0.01830695347612269,
+     "hksj": {
+      "ci_low": -0.07137756968440874,
+      "ci_high": 0.013054251153449659,
+      "p": 0.1498417376172274
+     },
+     "prediction_interval": [
+      -0.11082919713250111,
+      0.05250587860154204
+     ],
+     "k": 9
+    },
+    "control_risk_median": 0.175,
+    "control_risk_pooled": 0.34770114942528735,
+    "studies_used": [
+     "OMalley2005A",
+     "Hadimioglu2008The",
+     "Kim2013Comparison",
+     "Pfortmueller2017Acetatebuffered",
+     "Weinberg2017Effects",
+     "doNascimentoJunior2022Effects",
+     "Collins2023Balanced",
+     "Kumar2026Comparison"
+    ]
+   },
+   "s5_so_grandes": {
+    "label": "Somente ensaios com 100 ou mais participantes",
+    "measure": "RR",
+    "k": 3,
+    "Q": 1.8811770693277792,
+    "Q_df": 2,
+    "Q_p": 0.39039800497494026,
+    "I2": 0.0,
+    "tau2_reml": 0.0,
+    "tau2_dl": 0.0,
+    "primary": {
+     "est": 0.7761879901347107,
+     "ci_low": 0.5221329975872877,
+     "ci_high": 1.1538588804256604,
+     "p": 0.11073286257470505,
+     "method": "REML + HKSJ",
+     "prediction_interval": [
+      0.24070408342738503,
+      2.5029396570711384
+     ]
+    },
+    "random_reml": {
+     "est": 0.7761879901347107,
+     "ci_low": 0.6479359367865924,
+     "ci_high": 0.9298261785220192,
+     "p": 0.00596763840089265,
+     "mu": -0.25336053280976656,
+     "se": 0.0921460389658122,
+     "hksj": {
+      "ci_low": 0.5221329975872877,
+      "ci_high": 1.1538588804256604,
+      "p": 0.11073286257470505
+     },
+     "prediction_interval": [
+      0.24070408342738503,
+      2.5029396570711384
+     ]
+    },
+    "random_dl": {
+     "est": 0.7761879901347107,
+     "ci_low": 0.6479359367865924,
+     "ci_high": 0.9298261785220192,
+     "p": 0.00596763840089265,
+     "mu": -0.25336053280976656,
+     "se": 0.0921460389658122,
+     "hksj": {
+      "ci_low": 0.5221329975872877,
+      "ci_high": 1.1538588804256604,
+      "p": 0.11073286257470505
+     },
+     "prediction_interval": [
+      0.24070408342738503,
+      2.5029396570711384
+     ]
+    },
+    "fixed_iv": {
+     "est": 0.7761879901347107,
+     "ci_low": 0.6479359367865924,
+     "ci_high": 0.9298261785220192,
+     "p": 0.00596763840089265,
+     "mu": -0.25336053280976656,
+     "se": 0.0921460389658122,
+     "hksj": {
+      "ci_low": 0.5221329975872877,
+      "ci_high": 1.1538588804256604,
+      "p": 0.11073286257470505
+     },
+     "prediction_interval": [
+      0.24070408342738503,
+      2.5029396570711384
+     ]
+    },
+    "events1": 140,
+    "n1": 534,
+    "events2": 181,
+    "n2": 534,
+    "skipped_double_zero": [
+     "Saini 2021"
+    ],
+    "risk_difference_dl_all_studies": {
+     "est": -0.03301876701447135,
+     "ci_low": -0.08209213059012568,
+     "ci_high": 0.016054596561182986,
+     "p": 0.18725205112153986,
+     "mu": -0.03301876701447135,
+     "se": 0.025037890472855,
+     "hksj": {
+      "ci_low": -0.1127005090419069,
+      "ci_high": 0.04666297501296419,
+      "p": 0.2788856348039961
+     },
+     "prediction_interval": [
+      -0.2282282774984128,
+      0.1621907434694701
+     ],
+     "k": 4
+    },
+    "control_risk_median": 0.25,
+    "control_risk_pooled": 0.3389513108614232,
+    "studies_used": [
+     "Pfortmueller2017Acetatebuffered",
+     "Collins2023Balanced",
+     "Kumar2026Comparison"
+    ]
+   }
+  }
+ },
+ "F2_terapia_guiada_metas_dgf": {
+  "title": "Terapia hemodinamica guiada por metas versus conduta convencional",
+  "outcome": "Função tardia do enxerto (DGF) ou necessidade de diálise no pós-operatório",
+  "measure": "RR",
+  "unit": null,
+  "arm1": "Guiada por metas",
+  "arm2": "Convencional",
+  "question": "Q2b_volume_hemodynamic_targets",
+  "role": "principal",
+  "note": "Monitorização e metas diferem entre ensaios (Doppler esofágico, contorno de pulso, variação de pressão de pulso), o que limita a interpretação do agrupamento.",
+  "k": 4,
+  "skipped_double_zero": [],
+  "studies": [
+   {
+    "key": "Corbella2018Cardiac",
+    "label": "Corbella 2018",
+    "e1": 11,
+    "n1": 26,
+    "e2": 8,
+    "n2": 24,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "DGF na primeira semana; otimização de volume sistólico por Doppler esofágico.",
+    "y": 0.23841102344499832,
+    "se": 0.36848458011277185,
+    "cc": false,
+    "est": 1.2692307692307694,
+    "ci_low": 0.6164249165998169,
+    "ci_high": 2.613370586069215,
+    "weight_pct": 12.075779773269856
+   },
+   {
+    "key": "Laici2026Impact",
+    "label": "Laici 2026",
+    "e1": 46,
+    "n1": 91,
+    "e2": 50,
+    "n2": 90,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "DGF em 7 dias; contorno de pulso não invasivo. Maior ensaio da comparação.",
+    "y": -0.09443144512563617,
+    "se": 0.14013924623266855,
+    "cc": false,
+    "est": 0.9098901098901098,
+    "ci_low": 0.691353251707277,
+    "ci_high": 1.1975064990746203,
+    "weight_pct": 83.4899627399048
+   },
+   {
+    "key": "Goyal2021A",
+    "label": "Goyal 2021",
+    "e1": 0,
+    "n1": 35,
+    "e2": 1,
+    "n2": 40,
+    "subgroup": "Doador vivo",
+    "rob": "Algumas preocupações",
+    "note": "DGF em 7 dias; variação de pressão de pulso versus pressão venosa central.",
+    "y": -0.9668430110369862,
+    "se": 1.6167270315540183,
+    "cc": true,
+    "est": 0.3802816901408451,
+    "ci_low": 0.01599261872487643,
+    "ci_high": 9.042556841015115,
+    "weight_pct": 0.6273074165915149
+   },
+   {
+    "key": "DeCassai2020Pulse",
+    "label": "De Cassai 2020",
+    "e1": 3,
+    "n1": 19,
+    "e2": 5,
+    "n2": 20,
+    "subgroup": "Doador falecido",
+    "rob": "Algumas preocupações",
+    "note": "Necessidade de diálise pos-operatoria, sem janela declarada; comparador foi regime liberal de 10 mL/kg/h.",
+    "y": -0.4595323293784402,
+    "se": 0.6562787169990849,
+    "cc": false,
+    "est": 0.631578947368421,
+    "ci_low": 0.17449859050689753,
+    "ci_high": 2.285932313838578,
+    "weight_pct": 3.806950070233835
+   }
+  ],
+  "events1": 60,
+  "n1": 171,
+  "events2": 64,
+  "n2": 174,
+  "control_risk_median": 0.29166666666666663,
+  "control_risk_pooled": 0.367816091954023,
+  "risk_difference_dl_all_studies": {
+   "est": -0.027317886348749147,
+   "ci_low": -0.08688320391151035,
+   "ci_high": 0.03224743121401205,
+   "p": 0.36871657553196036,
+   "mu": -0.027317886348749147,
+   "se": 0.030391026586511195,
+   "hksj": {
+    "ci_low": -0.12403569662277064,
+    "ci_high": 0.06939992392527233,
+    "p": 0.43496175505239854
+   },
+   "prediction_interval": [
+    -0.15807991985109002,
+    0.10344414715359171
+   ],
+   "k": 4
+  },
+  "Q": 1.3901403304624953,
+  "Q_df": 3,
+  "Q_p": 0.7078475115950221,
+  "I2": 0.0,
+  "tau2_reml": 0.0,
+  "tau2_dl": 0.0,
+  "random_reml": {
+   "est": 0.9290339162849561,
+   "ci_low": 0.7228295224139002,
+   "ci_high": 1.1940630409303343,
+   "p": 0.5653877677458099,
+   "mu": -0.07361003245478195,
+   "se": 0.12804921218459273,
+   "hksj": {
+    "ci_low": 0.6180908816402064,
+    "ci_high": 1.3964030909457419,
+    "p": 0.6056669487933888
+   },
+   "prediction_interval": [
+    0.5354962859408419,
+    1.6117833872392404
+   ]
+  },
+  "random_dl": {
+   "est": 0.9290339162849561,
+   "ci_low": 0.7228295224139002,
+   "ci_high": 1.1940630409303343,
+   "p": 0.5653877677458099,
+   "mu": -0.07361003245478195,
+   "se": 0.12804921218459273,
+   "hksj": {
+    "ci_low": 0.6180908816402064,
+    "ci_high": 1.3964030909457419,
+    "p": 0.6056669487933888
+   },
+   "prediction_interval": [
+    0.5354962859408419,
+    1.6117833872392404
+   ]
+  },
+  "fixed_iv": {
+   "est": 0.9290339162849561,
+   "ci_low": 0.7228295224139002,
+   "ci_high": 1.1940630409303343,
+   "p": 0.5653877677458099,
+   "mu": -0.07361003245478195,
+   "se": 0.12804921218459273,
+   "hksj": {
+    "ci_low": 0.6180908816402064,
+    "ci_high": 1.3964030909457419,
+    "p": 0.6056669487933888
+   },
+   "prediction_interval": [
+    0.5354962859408419,
+    1.6117833872392404
+   ]
+  },
+  "primary": {
+   "est": 0.9290339162849561,
+   "ci_low": 0.6180908816402064,
+   "ci_high": 1.3964030909457419,
+   "p": 0.6056669487933888,
+   "method": "REML + HKSJ",
+   "prediction_interval": [
+    0.5354962859408419,
+    1.6117833872392404
+   ]
+  },
+  "studies_used": [
+   {
+    "key": "Corbella2018Cardiac",
+    "label": "Corbella 2018"
+   },
+   {
+    "key": "Laici2026Impact",
+    "label": "Laici 2026"
+   },
+   {
+    "key": "Goyal2021A",
+    "label": "Goyal 2021"
+   },
+   {
+    "key": "DeCassai2020Pulse",
+    "label": "De Cassai 2020"
+   }
+  ],
+  "studies_double_zero": [],
+  "subgroups": {
+   "Doador falecido": {
+    "k": 3,
+    "est": 0.9342872462964626,
+    "ci_low": 0.5375901090209186,
+    "ci_high": 1.623714134514073,
+    "method": "REML + HKSJ",
+    "I2": 0.0
+   },
+   "Doador vivo": {
+    "k": 1,
+    "est": 0.3802816901408451,
+    "ci_low": 0.01599261872487643,
+    "ci_high": 9.042556841015115,
+    "method": "estudo único"
+   },
+   "_test": {
+    "Q_between": 0.3071772450554513,
+    "df": 1,
+    "p": 0.5794175281658247
+   }
+  },
+  "sensitivity": {
+   "s1_com_whiteley": {
+    "label": "Acrescenta Whiteley 2016 (denominadores inferidos da revisão de origem)",
+    "measure": "RR",
+    "k": 5,
+    "Q": 4.23470596575191,
+    "Q_df": 4,
+    "Q_p": 0.37517273061969725,
+    "I2": 5.542438309769075,
+    "tau2_reml": 0.0,
+    "tau2_dl": 0.011154071852160207,
+    "primary": {
+     "est": 0.9667442189291127,
+     "ci_low": 0.6747838757706991,
+     "ci_high": 1.38502773760772,
+     "p": 0.8068538287400768,
+     "method": "REML + HKSJ",
+     "prediction_interval": [
+      0.6476820800413815,
+      1.4429832376605933
+     ]
+    },
+    "random_reml": {
+     "est": 0.9667442189291127,
+     "ci_low": 0.7554081820342899,
+     "ci_high": 1.2372044770762578,
+     "p": 0.7881392662535882,
+     "mu": -0.033821328415260705,
+     "se": 0.12585726620483947,
+     "hksj": {
+      "ci_low": 0.6747838757706991,
+      "ci_high": 1.38502773760772,
+      "p": 0.8068538287400768
+     },
+     "prediction_interval": [
+      0.6476820800413815,
+      1.4429832376605933
+     ]
+    },
+    "random_dl": {
+     "est": 0.9875109056060483,
+     "ci_low": 0.7349266616982485,
+     "ci_high": 1.326904900194345,
+     "p": 0.9335481524776994,
+     "mu": -0.012567738616146358,
+     "se": 0.15072564009548278,
+     "hksj": {
+      "ci_low": 0.6488285593448617,
+      "ci_high": 1.5029822202579042,
+      "p": 0.9377821830713158
+     },
+     "prediction_interval": [
+      0.5497571076584035,
+      1.7738338897417458
+     ]
+    },
+    "fixed_iv": {
+     "est": 0.9667442189291127,
+     "ci_low": 0.7554081820342899,
+     "ci_high": 1.2372044770762578,
+     "p": 0.7881392662535882,
+     "mu": -0.033821328415260705,
+     "se": 0.12585726620483947,
+     "hksj": {
+      "ci_low": 0.6747838757706991,
+      "ci_high": 1.38502773760772,
+      "p": 0.8068538287400768
+     },
+     "prediction_interval": [
+      0.6476820800413815,
+      1.4429832376605933
+     ]
+    },
+    "events1": 66,
+    "n1": 181,
+    "events2": 66,
+    "n2": 184,
+    "skipped_double_zero": [],
+    "risk_difference_dl_all_studies": {
+     "est": -0.006395563933957635,
+     "ci_low": -0.09666880559266502,
+     "ci_high": 0.08387767772474974,
+     "p": 0.8895631204922647,
+     "mu": -0.006395563933957635,
+     "se": 0.046058622694483776,
+     "hksj": {
+      "ci_low": -0.14863840825919186,
+      "ci_high": 0.1358472803912766,
+      "p": 0.9066762366965277
+     },
+     "prediction_interval": [
+      -0.2346014027003945,
+      0.22181027483247925
+     ],
+     "k": 5
+    },
+    "control_risk_median": 0.25,
+    "control_risk_pooled": 0.358695652173913,
+    "studies_used": [
+     "Corbella2018Cardiac",
+     "Laici2026Impact",
+     "Goyal2021A",
+     "DeCassai2020Pulse",
+     "Whiteley2016The"
+    ]
+   },
+   "s2_so_deceased": {
+    "label": "Somente receptores de doador falecido",
+    "measure": "RR",
+    "k": 3,
+    "Q": 1.0829630854070442,
+    "Q_df": 2,
+    "Q_p": 0.5818855251940789,
+    "I2": 0.0,
+    "tau2_reml": 0.0,
+    "tau2_dl": 0.0,
+    "primary": {
+     "est": 0.9342872462964626,
+     "ci_low": 0.5375901090209186,
+     "ci_high": 1.623714134514073,
+     "p": 0.6495592300173236,
+     "method": "REML + HKSJ",
+     "prediction_interval": [
+      0.1826619334219017,
+      4.778733271020795
+     ]
+    },
+    "random_reml": {
+     "est": 0.9342872462964626,
+     "ci_low": 0.7263421505291418,
+     "ci_high": 1.2017651157327478,
+     "p": 0.5966982938214931,
+     "mu": -0.06797134382069436,
+     "se": 0.12845274281583183,
+     "hksj": {
+      "ci_low": 0.5375901090209186,
+      "ci_high": 1.623714134514073,
+      "p": 0.6495592300173236
+     },
+     "prediction_interval": [
+      0.1826619334219017,
+      4.778733271020795
+     ]
+    },
+    "random_dl": {
+     "est": 0.9342872462964626,
+     "ci_low": 0.7263421505291418,
+     "ci_high": 1.2017651157327478,
+     "p": 0.5966982938214931,
+     "mu": -0.06797134382069436,
+     "se": 0.12845274281583183,
+     "hksj": {
+      "ci_low": 0.5375901090209186,
+      "ci_high": 1.623714134514073,
+      "p": 0.6495592300173236
+     },
+     "prediction_interval": [
+      0.1826619334219017,
+      4.778733271020795
+     ]
+    },
+    "fixed_iv": {
+     "est": 0.9342872462964626,
+     "ci_low": 0.7263421505291418,
+     "ci_high": 1.2017651157327478,
+     "p": 0.5966982938214931,
+     "mu": -0.06797134382069436,
+     "se": 0.12845274281583183,
+     "hksj": {
+      "ci_low": 0.5375901090209186,
+      "ci_high": 1.623714134514073,
+      "p": 0.6495592300173236
+     },
+     "prediction_interval": [
+      0.1826619334219017,
+      4.778733271020795
+     ]
+    },
+    "events1": 60,
+    "n1": 136,
+    "events2": 63,
+    "n2": 134,
+    "skipped_double_zero": [],
+    "risk_difference_dl_all_studies": {
+     "est": -0.033454341486719975,
+     "ci_low": -0.14721373958935294,
+     "ci_high": 0.080305056615913,
+     "p": 0.5643544239417131,
+     "mu": -0.033454341486719975,
+     "se": 0.05804157576361229,
+     "hksj": {
+      "ci_low": -0.2831870858849866,
+      "ci_high": 0.21627840291154665,
+      "p": 0.6225769013305298
+     },
+     "prediction_interval": [
+      -0.7709424863493728,
+      0.7040338033759328
+     ],
+     "k": 3
+    },
+    "control_risk_median": 0.3333333333333333,
+    "control_risk_pooled": 0.4701492537313433,
+    "studies_used": [
+     "Corbella2018Cardiac",
+     "Laici2026Impact",
+     "DeCassai2020Pulse"
+    ]
+   }
+  }
+ },
+ "D1_diuretico_alca_dgf": {
+  "title": "Diurético de alça perioperatório versus ausência de diurético",
+  "outcome": "Função tardia do enxerto, necrose tubular aguda ou necessidade de diálise",
+  "measure": "RR",
+  "unit": null,
+  "arm1": "Diurético de alça",
+  "arm2": "Sem diurético",
+  "question": "Q3a_loop_diuretic",
+  "role": "principal",
+  "note": "Análise principal restrita aos dois estudos com alocação randomizada ou quase-randomizada. Os demais sao observacionais, com indicação do diurético confundida pela diurese inicial, e entram apenas como sensibilidade.",
+  "k": 2,
+  "skipped_double_zero": [],
+  "studies": [
+   {
+    "key": "Diderich1978Effect",
+    "label": "Diderich 1978",
+    "e1": 6,
+    "n1": 19,
+    "e2": 5,
+    "n2": 16,
+    "rob": "Alto",
+    "source": "Sandal 2018",
+    "note": "Braco randomizado do estudo (furosemida 80 mg); necrose tubular aguda 32% versus 31%. Contagens reconstruídas dos percentuais da revisão de origem; publicado como resumo de congresso.",
+    "y": 0.010471299867295437,
+    "se": 0.5015327384321967,
+    "cc": false,
+    "est": 1.0105263157894737,
+    "ci_low": 0.37812408597361646,
+    "ci_high": 2.7006040418549238,
+    "weight_pct": 10.035597208535286
+   },
+   {
+    "key": "Lachance1985Effect",
+    "label": "Lachance 1985",
+    "e1": 18,
+    "n1": 24,
+    "e2": 19,
+    "n2": 26,
+    "rob": "Alto",
+    "note": "Necessidade de diálise; 75% versus 73%. Contagens reconstruídas dos percentuais e dos tamanhos de grupo.",
+    "y": 0.025975486403260736,
+    "se": 0.1675079979425426,
+    "cc": false,
+    "est": 1.0263157894736843,
+    "ci_low": 0.739086592572052,
+    "ci_high": 1.4251700819756186,
+    "weight_pct": 89.96440279146472
+   }
+  ],
+  "events1": 24,
+  "n1": 43,
+  "events2": 24,
+  "n2": 42,
+  "control_risk_median": 0.5216346153846154,
+  "control_risk_pooled": 0.5714285714285714,
+  "risk_difference_dl_all_studies": {
+   "est": 0.01312883637345977,
+   "ci_low": -0.17783134195946768,
+   "ci_high": 0.2040890147063872,
+   "p": 0.8928088668762277,
+   "mu": 0.01312883637345977,
+   "se": 0.09743045272219131,
+   "hksj": {
+    "ci_low": -1.224842443452892,
+    "ci_high": 1.2511001161998117,
+    "p": 0.9147285821778293
+   },
+   "k": 2
+  },
+  "Q": 0.0008597458652385143,
+  "Q_df": 1,
+  "Q_p": 0.9766082409119533,
+  "I2": 0.0,
+  "tau2_reml": 0.0,
+  "tau2_dl": 0.0,
+  "random_reml": {
+   "est": 1.0247201477147387,
+   "ci_low": 0.7505261952423953,
+   "ci_high": 1.3990869176703205,
+   "p": 0.8778482752635397,
+   "mu": 0.024419548692051297,
+   "se": 0.15888061002414575,
+   "hksj": {
+    "ci_low": 0.13610209029995943,
+    "ci_high": 7.715174534191772,
+    "p": 0.9029128843699814
+   }
+  },
+  "random_dl": {
+   "est": 1.0247201477147387,
+   "ci_low": 0.7505261952423953,
+   "ci_high": 1.3990869176703205,
+   "p": 0.8778482752635397,
+   "mu": 0.024419548692051297,
+   "se": 0.15888061002414575,
+   "hksj": {
+    "ci_low": 0.13610209029995943,
+    "ci_high": 7.715174534191772,
+    "p": 0.9029128843699814
+   }
+  },
+  "fixed_iv": {
+   "est": 1.0247201477147387,
+   "ci_low": 0.7505261952423953,
+   "ci_high": 1.3990869176703205,
+   "p": 0.8778482752635397,
+   "mu": 0.024419548692051297,
+   "se": 0.15888061002414575,
+   "hksj": {
+    "ci_low": 0.13610209029995943,
+    "ci_high": 7.715174534191772,
+    "p": 0.9029128843699814
+   }
+  },
+  "primary": {
+   "est": 1.0247201477147387,
+   "ci_low": 0.7505261952423953,
+   "ci_high": 1.3990869176703205,
+   "p": 0.8778482752635397,
+   "method": "REML + Wald",
+   "prediction_interval": null
+  },
+  "studies_used": [
+   {
+    "key": "Diderich1978Effect",
+    "label": "Diderich 1978"
+   },
+   {
+    "key": "Lachance1985Effect",
+    "label": "Lachance 1985"
+   }
+  ],
+  "studies_double_zero": [],
+  "sensitivity": {
+   "s1_com_observacionais": {
+    "label": "Acrescenta os estudos observacionais",
+    "measure": "RR",
+    "k": 5,
+    "Q": 0.354275290481948,
+    "Q_df": 4,
+    "Q_p": 0.9860463888497321,
+    "I2": 0.0,
+    "tau2_reml": 0.0,
+    "tau2_dl": 0.0,
+    "primary": {
+     "est": 0.9692901469000684,
+     "ci_low": 0.6858592626378047,
+     "ci_high": 1.3698486556325902,
+     "p": 0.8146350397879367,
+     "method": "REML + HKSJ",
+     "prediction_interval": [
+      0.6520312733437366,
+      1.4409176787786684
+     ]
+    },
+    "random_reml": {
+     "est": 0.9692901469000684,
+     "ci_low": 0.7592949161204442,
+     "ci_high": 1.2373629388669884,
+     "p": 0.8023011876833732,
+     "mu": -0.031191282705911608,
+     "se": 0.12458072571106402,
+     "hksj": {
+      "ci_low": 0.6858592626378047,
+      "ci_high": 1.3698486556325902,
+      "p": 0.8146350397879367
+     },
+     "prediction_interval": [
+      0.6520312733437366,
+      1.4409176787786684
+     ]
+    },
+    "random_dl": {
+     "est": 0.9692901469000684,
+     "ci_low": 0.7592949161204442,
+     "ci_high": 1.2373629388669884,
+     "p": 0.8023011876833732,
+     "mu": -0.031191282705911608,
+     "se": 0.12458072571106402,
+     "hksj": {
+      "ci_low": 0.6858592626378047,
+      "ci_high": 1.3698486556325902,
+      "p": 0.8146350397879367
+     },
+     "prediction_interval": [
+      0.6520312733437366,
+      1.4409176787786684
+     ]
+    },
+    "fixed_iv": {
+     "est": 0.9692901469000684,
+     "ci_low": 0.7592949161204442,
+     "ci_high": 1.2373629388669884,
+     "p": 0.8023011876833732,
+     "mu": -0.031191282705911608,
+     "se": 0.12458072571106402,
+     "hksj": {
+      "ci_low": 0.6858592626378047,
+      "ci_high": 1.3698486556325902,
+      "p": 0.8146350397879367
+     },
+     "prediction_interval": [
+      0.6520312733437366,
+      1.4409176787786684
+     ]
+    },
+    "events1": 61,
+    "n1": 189,
+    "events2": 61,
+    "n2": 175,
+    "skipped_double_zero": [],
+    "risk_difference_dl_all_studies": {
+     "est": -0.021991289238499846,
+     "ci_low": -0.11342933984254192,
+     "ci_high": 0.06944676136554223,
+     "p": 0.6373688757103493,
+     "mu": -0.021991289238499846,
+     "se": 0.04665292389313975,
+     "hksj": {
+      "ci_low": -0.1515205714247729,
+      "ci_high": 0.1075379929477732,
+      "p": 0.6619292437909561
+     },
+     "prediction_interval": [
+      -0.17046171451290446,
+      0.12647913603590474
+     ],
+     "k": 5
+    },
+    "control_risk_median": 0.3125,
+    "control_risk_pooled": 0.3485714285714286,
+    "studies_used": [
+     "Diderich1978Effect",
+     "Lachance1985Effect",
+     "Bhandari2004Early",
+     "Hanif2011Outcome",
+     "Barry1980Failure"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "pico_id": "D2",
+ "starting_level": "LOW",
+ "effect_direction": "Inconsistente / indeterminado. Os sinais apontam em direcoes opostas: beneficio em van Valenberg 1987 (ARF 19% vs 54% e 18% vs 44%), em Levine 2024 (DGF 23% com manitol vs 42% sem diuretico) e nas estimativas agrupadas de van de Laar 2021 (RR 0,25 e RR 0,69); ausencia de efeito em Reiterer 2020, Hanif 2011, Dawidson 1992 e no contraste manitol-isolado de Tiggeler 1985 (ATN 53% com manitol vs 43% sem, sob restricao hidrica); e dano aparente em Baar 2020 (manitol pos-operatorio, OR 4,09; IC 95% 2,00-8,38 para DGF), quase certamente por causalidade reversa. Nao ha estimativa agrupada confiavel: o efeito pode ser beneficio importante ou dano importante.",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "justification": "Os estudos que efetivamente sustentam a DGF sao quase todos nao randomizados e com ROBINS-I critico ou grave: Koning 1997 (critico; manitol era apenas um entre varios candidatos em analise de risco e perdeu significancia na regressao logistica por etapas), Baar 2020 (critico; diuretico dado a criterio do intensivista, com confundimento por indicacao/causalidade reversa explicito - o manitol foi dado a quem ja nao urinava), Dawidson 1992, Levine 2024, Taylor 2016, Hanif 2011 e Tiggeler 1985 (graves). Em Levine 2024 o regime foi definido por cirurgiao e fase do calendario, com mais rins de DCD e menos perfusao por maquina no braco sem diuretico. Entre os randomizados, Reiterer 2020 (RoB 2: algumas preocupacoes) nao relata DGF e segue apenas 24 h; van Valenberg 1987 tem algumas preocupacoes e so existe como resumo; Diderich 1978 e Lahsaee 2012 sao de alto risco. A revisao de van de Laar 2021 foi classificada como AMSTAR-2 criticamente baixa e imprime duas estimativas agrupadas discordantes para a mesma DGF (RR 0,25; IC 0,08-0,77; P = 0,02 e RR 0,69; IC 0,51-0,94; P = 0,94), esta ultima com p internamente incoerente com o proprio IC. LIMITACAO DO PROCESSO DESTA REVISAO, e nao so dos estudos: 8 dos 12 registros foram extraidos apenas do resumo (text_basis = abstract_only ou abstract_plus_secondary_review) e tres deles - Diderich 1978, Lahsaee 2012 e Taylor 2016 - tiveram dados obtidos de fonte secundaria (Sandal 2018, Tabela 2), sendo que Lahsaee 2012 nao tem nem resumo proprio (titulo + uma linha de tabela de outra revisao). Isso impede verificar aleatorizacao, sigilo de alocacao, cegamento, definicao de DGF e perdas; a direcao do vies e, na maioria dos casos, explicitamente registrada como imprevisivel, e Baar 2020 tambem tem inconsistencias internas nao resolvidas no tamanho da coorte pareada.",
+   "evidence_refs": [
+    "R1380 Koning 1997 (ROBINS-I critico; manitol perde significancia apos ajuste)",
+    "R0472 Baar 2020 (ROBINS-I critico; OR 4,094 IC 1,999-8,383; confundimento por indicacao)",
+    "R0402 van de Laar 2021 (AMSTAR-2 criticamente baixa; duas estimativas de DGF discordantes; abstract_only)",
+    "C008 Diderich 1978 e C014 Lahsaee 2012 (RoB 2 alto; dados apenas de Sandal 2018 Tabela 2)",
+    "R0679 Taylor 2016 (secondary_source Sandal 2018; DGF nao relatada)",
+    "R0487 Reiterer 2020 (ECR com texto integral, mas DGF nao relatada)",
+    "R1494 van Valenberg 1987 (abstract_only; RoB 2 algumas preocupacoes)"
+   ]
+  },
+  {
+   "name": "inconsistency",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Nao ha metanalise nesta pergunta e a sintese narrativa e francamente contraditoria, sem explicacao por subgrupo pre-especificado. Beneficio grande: van Valenberg 1987 (ARF 19% vs 54%, P < 0,01; 18% vs 44%, P < 0,05) e Levine 2024 (DGF 23% vs 42%; OR 2,10; IC 1,06-4,16 para ausencia de DGF no braco agrupado de qualquer diuretico). Ausencia de efeito: Hanif 2011 (23% vs 26%), Dawidson 1992 (manitol alta vs baixa dose nao significativo em analise de minimos quadrados ponderados, onde so a albumina foi significativa), Reiterer 2020 (15 de 16 biomarcadores sem diferenca) e o contraste manitol-isolado de Tiggeler 1985 (ATN 53% com manitol vs 43% sem, sob restricao hidrica - ou seja, numericamente a favor do comparador). Dano: Baar 2020 (OR 4,09 para DGF). A propria revisao secundaria agrega inconsistencia ao imprimir RR 0,25 e RR 0,69 para o mesmo desfecho. Como a maior parte dos dados vem de resumos, nao e possivel testar heterogeneidade nem atribui-la a populacao, dose ou momento de administracao.",
+   "evidence_refs": [
+    "R1494 van Valenberg 1987 (beneficio)",
+    "R0240 Levine 2024 (beneficio)",
+    "R1510 Tiggeler 1985 (ATN 43% vs 53% vs 4,8%; contraste manitol-isolado desfavoravel)",
+    "R0472 Baar 2020 (dano)",
+    "R0922 Hanif 2011 e R1441 Dawidson 1992 (nulos)",
+    "R0402 van de Laar 2021 (RR 0,25 e RR 0,69 no mesmo resumo)"
+   ]
+  },
+  {
+   "name": "indirectness",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Tres fontes de evidencia indireta se somam. (1) Desfecho: varios estudos nao relatam DGF e sim ATN ou ARF sem definicao (van Valenberg 1987, Tiggeler 1985, Diderich 1978), e o unico ECR com texto integral (Reiterer 2020) para em 24 h e relata apenas creatinina, diurese e 16 biomarcadores sericos, sem DGF nem necessidade de dialise; Taylor 2016 e Lahsaee 2012 tampouco relatam DGF. (2) Intervencao: o manitol raramente e isolado - Baar 2020 e Hanif 2011 agrupam manitol com furosemida ou nem nomeiam o diuretico, Lahsaee 2012 so testa combinacoes com dopamina/aminofilina/bicarbonato, Tiggeler 1985 confunde manitol com o volume de hidratacao (o beneficio de 4,8% aparece so no grupo com hidratacao moderada, ou seja, atribuivel a hidratacao e nao ao manitol) e Levine 2024 traz sua estimativa significativa apenas no braco agrupado 'qualquer diuretico'. O momento tambem varia entre doador, pre-reperfusao e primeiras 24 h de pos-operatorio (Baar 2020), que sao perguntas clinicas distintas. (3) Populacao e era: Diderich 1978, Tiggeler 1985 e van Valenberg 1987 pertencem a era de azatioprina/ciclosporina inicial, com praticas de preservacao e imunossupressao que nao representam o transplante atual; Taylor 2016 e pediatrico. Dose e concentracao raramente sao informadas.",
+   "evidence_refs": [
+    "R0487 Reiterer 2020 (seguimento de 24 h; DGF nao relatada)",
+    "R1494 van Valenberg 1987 e R1510 Tiggeler 1985 (ARF/ATN como substitutos; manitol confundido com hidratacao)",
+    "R0472 Baar 2020 (manitol pos-operatorio, diuretico agrupado)",
+    "R0240 Levine 2024 (efeito significativo apenas no braco agrupado 'qualquer diuretico')",
+    "R0679 Taylor 2016 (populacao pediatrica)"
+   ]
+  },
+  {
+   "name": "imprecision",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Nao foi possivel agrupar os dados nesta pergunta, e os estudos individuais sao pequenos e com poucos eventos: o unico ECR contemporaneo analisou 32 pacientes (16 por braco) e nem relatou DGF; Tiggeler 1985 tem 19-21 por grupo; van Valenberg 1987, 32-34 por grupo. Varios estudos relatam a DGF apenas de forma qualitativa, sem contagens, estimativas, IC ou teste (Koning 1997, Dawidson 1992). As poucas estimativas com IC situam-se em lados opostos e, tomadas em conjunto, o intervalo compativel vai de beneficio importante a dano importante: Levine 2024, OR 2,10 (IC 1,06-4,16) a favor; Baar 2020, OR 4,09 (IC 2,00-8,38) contra; van de Laar 2021, RR 0,25 (IC 0,08-0,77) com limite superior quase em 1,0 e RR 0,69 (IC 0,51-0,94) com P = 0,94 impresso. O IC de 0,08 a 0,77 e amplo demais para distinguir efeito trivial de efeito enorme. O numero total de participantes com DGF avaliavel (cerca de 1.933, em sua quase totalidade de desenho observacional) fica muito aquem do tamanho otimo de informacao para um desfecho com incidencia em torno de 20-30% e um efeito relativo plausivelmente modesto, e nenhum conjunto de eventos randomizados se aproxima desse limiar.",
+   "evidence_refs": [
+    "R0487 Reiterer 2020 (n = 32 analisados; sem DGF)",
+    "R0240 Levine 2024 (OR 2,10; IC 1,06-4,16)",
+    "R0472 Baar 2020 (OR 4,094; IC 1,999-8,383)",
+    "R0402 van de Laar 2021 (RR 0,25; IC 0,08-0,77)",
+    "R1380 Koning 1997 e R1441 Dawidson 1992 (sem taxas, estimativas ou IC)"
+   ]
+  },
+  {
+   "name": "publication_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Suspeita forte e nao avaliavel formalmente. Varios estudos antigos so existem como resumo ou nem isso: Diderich 1978 e Lahsaee 2012 nao tem texto integral nem resumo utilizavel e todos os seus dados vieram de uma linha da Tabela 2 de Sandal 2018; Taylor 2016 depende da mesma fonte secundaria; Koning 1997, Dawidson 1992, Hanif 2011, Tiggeler 1985 e van Valenberg 1987 sao resumos. Nenhum dos estudos antigos tem protocolo ou registro prospectivo, e a literatura de diureticos perioperatorios no transplante renal e dominada por estudos pequenos e positivos, exatamente o padrao que produz vies de publicacao e de relato seletivo. Nao foi possivel construir grafico de funil (sem metanalise nesta pergunta) e a revisao disponivel (van de Laar 2021, AMSTAR-2 criticamente baixa) nao reporta nenhuma avaliacao de vies de publicacao em seu resumo. Chama atencao que o unico ensaio randomizado moderno com texto integral (Reiterer 2020) simplesmente nao relata DGF nem necessidade de dialise, apesar de te-las como desfechos obvios - padrao compativel com relato seletivo.",
+   "evidence_refs": [
+    "C008 Diderich 1978 e C014 Lahsaee 2012 (sem texto integral nem resumo proprio; dados so via Sandal 2018)",
+    "R0402 van de Laar 2021 (sem avaliacao de vies de publicacao reportada; AMSTAR-2 criticamente baixa)",
+    "R0487 Reiterer 2020 (DGF e dialise nao relatadas apesar de desfechos esperados)",
+    "8 de 12 registros com text_basis abstract_only ou abstract_plus_secondary_review"
+   ]
+  }
+ ],
+ "final_certainty": "Very low",
+ "n_studies": 12,
+ "n_rct": 4,
+ "n_participants": 1933,
+ "summary": "Nivel inicial LOW: o corpo de evidencia para DGF e predominantemente nao randomizado. Dos 12 registros, apenas 4 sao randomizados (Reiterer 2020, Diderich 1978, Lahsaee 2012 e van Valenberg 1987 - este ultimo rotulado no banco como \"acuracia prognostica\" mas avaliado por RoB 2 e descrito como comparacao manitol vs glicose, por isso contado como randomizado), e destes somente van Valenberg 1987 contribui com dados de DGF/ARF para a comparacao manitol vs ausencia de manitol: Reiterer 2020 nao relata DGF, e Diderich 1978 e Lahsaee 2012 nao fornecem contraste manitol vs controle para DGF. Os cerca de 1.933 participantes que sustentam o desfecho primario (van Valenberg 1987 n = 131; Tiggeler 1985 n = 61; Levine 2024 n = 162; Baar 2020 n = 445; Koning 1997 n = 547; Dawidson 1992 n = 438; Hanif 2011 n = 149) sao, em mais de 90%, de desenho observacional; exclui-se dessa soma a revisao van de Laar 2021 (8 estudos, 1.143 pacientes) para evitar dupla contagem, ja que seus incluidos provavelmente se sobrepoem aos estudos antigos aqui listados, e excluem-se Reiterer 2020, Taylor 2016, Lahsaee 2012 e Diderich 1978, que nao relatam DGF atribuivel ao manitol. Rebaixamentos: risco de vies -2 (ROBINS-I critico em Koning 1997 e Baar 2020, com confundimento por indicacao e causalidade reversa explicitos; randomizados antigos de alto risco; e, como limitacao do PROCESSO desta revisao, 8 de 12 registros extraidos so do resumo e tres com dados obtidos de fonte secundaria - Sandal 2018, Tabela 2 -, sendo Lahsaee 2012 sem resumo proprio); inconsistencia -1 (direcoes opostas, de RR 0,25 a OR 4,09, inclusive duas estimativas discordantes para a mesma DGF dentro do mesmo resumo de van de Laar 2021); evidencia indireta -1 (ATN/ARF no lugar de DGF, seguimento de 24 h no unico ECR com texto integral, manitol agrupado com furosemida ou confundido com o volume de hidratacao, momentos distintos de administracao, eras de imunossupressao antigas, uma coorte pediatrica); imprecisao -1 (sem metanalise, poucos eventos, intervalo compativel abrangendo beneficio importante e dano importante, tamanho otimo de informacao nao atingido); vies de publicacao -1 (resumos de congresso sem texto integral, predominio de estudos pequenos positivos, ausencia de avaliacao formal e nao relato de DGF no unico ECR moderno). Soma dos rebaixamentos -6 sobre nivel inicial LOW; sem elevacao por gradiente dose-resposta, pois nao ha dado claro (Dawidson 1992 analisou manitol em alta vs baixa dose e nao achou efeito). Certeza final: Muito baixa. Em termos praticos, a evidencia disponivel nao sustenta nem refuta o uso de manitol perioperatorio para prevenir DGF, e o sinal de dano de Baar 2020 refere-se ao manitol dado nas primeiras 24 h de pos-operatorio a pacientes ja oliguricos, nao devendo ser lido como efeito causal.",
+ "plain_summary_ptbr": "Evidência de certeza muito baixa não permite determinar se o manitol perioperatório reduz a função tardia do enxerto no transplante renal."
+}

@@ -1,0 +1,92 @@
+{
+ "pico_id": "F3",
+ "starting_level": "LOW",
+ "n_studies": 11,
+ "n_rct": 2,
+ "n_participants": 1034,
+ "effect_direction": "Indeterminada/conflitante. Nenhuma estimativa de efeito agrupada existe. O unico ensaio randomizado que testa diretamente a pergunta (Kikic 2009, Trial 1: hemodialise de 3 h sem ultrafiltracao imediatamente antes do transplante vs nenhuma dialise) e nulo (DGF 15/56, 27% vs 12/54, 22%; p=0,66). Estudos nao randomizados apontam em direcoes opostas: expansao volemica pre-operatoria pareceu protetora (Rajagopalan 1986: ATN 7,6% com 1.000 mL de salina vs 53% sem, p<0,001; Teblick 2020: DGF 1/26, 4% com protocolo de salina vs 11/46, 24%, p<0,05, mas p=0,07 apos ajuste), enquanto congestao/hiper-hidratacao pre-transplante se associou a pior funcao (Bura 2023: >1 linha B OR bruta 2,514, IC95% 1,079-5,858, que desaparece apos ajuste - OR 1,169, IC95% 0,941-1,452, p=0,159; Gueutin 2011: p=0,031 sem numeros) e a ultrafiltracao imediatamente antes do transplante pareceu deleteria (Van Loo 1998, sem contagens). Fernandes 2026 descreve curva em J nao significativa para o intervalo HD-transplante.",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "evidence_refs": [
+    "Smudla2019 (R0561) - ROBINS-I V2 Critico",
+    "Gueutin2011 (R0913) - ROBINS-I V2 Critico",
+    "VanLoo1998 (R1355) - Grave",
+    "Fernandes2026 (R0101) - Grave",
+    "VanBiesen2000 (R1305) - Grave",
+    "Rajagopalan1986 (R1504) - Grave",
+    "Bura2023 (R0309) - Grave",
+    "Teblick2020 (R0452) - Grave",
+    "vanBiesen2006 (R1110) - Grave",
+    "Kikic2009 (R0974) - RoB 2 Algumas preocupacoes",
+    "Dawidson1987 (R1493) - RoB 2 Algumas preocupacoes"
+   ],
+   "justification": "Dois estudos estao em risco CRITICO pelo ROBINS-I V2 (Smudla 2019 e Gueutin 2011): ambos comparam a exposicao entre grupos definidos PELO DESFECHO, e em Smudla a exposicao (balanco hidrico do 1o dia pos-operatorio) e medida depois do transplante e depende da diurese do enxerto - causalidade reversa estrutural, nao apenas confundimento. Seis estudos estao em risco GRAVE, incluindo dois desenhos antes-depois (Teblick 2020, van Biesen 2006) em que o periodo calendario nao pode ser separado da intervencao, e van Biesen 2006 ainda mudou simultaneamente o dialisador. Van Biesen 2000 compara modalidade de dialise (DP vs HD) sem qualquer comparacao basal. O unico ensaio que responde a pergunta (Kikic 2009) esta em 'algumas preocupacoes' (envelopes nao numerados retirados de uma caixa, sem cegamento, desfecho DGF definido por decisao de dialise de clinicos nao cegos, sem registro de protocolo) e nao foi desenhado para DGF. LIMITACAO DO PROCESSO DESTA REVISAO, nao so dos estudos: 8 dos 11 registros (Van Loo 1998, Dawidson 1987, Smudla 2019, Van Biesen 2000, Rajagopalan 1986, Teblick 2020, Gueutin 2011, van Biesen 2006) tem text_basis = 'abstract_only', sem texto completo; os proprios extratores registram que essas avaliacoes de risco de vies sao 'provisorias' e que, pela orientacao do RoB 2, 'No information' normalmente levaria a risco ALTO - ou seja, o risco verdadeiro provavelmente e maior do que o registrado. Em varios desses registros nao ha sequer numeros (van Biesen 2006 nao traz nenhuma cifra; Van Loo 1998 relata incidencia apenas como 'higher'), definicao de DGF ausente, pais e periodo nao reportados, e em Van Loo 1998 o campo 'design' herdado da triagem diz ECR enquanto o texto diz explicitamente que nenhuma randomizacao foi descrita (avaliado por ROBINS-I). Nenhum registro declarou campo secondary_source preenchido, mas a dependencia quase integral de resumos equivale, na pratica, a extracao de segunda mao e impede verificacao independente."
+  },
+  {
+   "name": "inconsistency",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "Rajagopalan1986 (R1504) - ATN 7,6% vs 53%, p<0,001, favorece expansao",
+    "Teblick2020 (R0452) - DGF 4% vs 24%, p<0,05 bruto / p=0,07 ajustado, favorece expansao",
+    "Bura2023 (R0309) - congestao pre-transplante associada a SGF+DGF, OR bruta 2,514 que se anula apos ajuste",
+    "Gueutin2011 (R0913) - hiper-hidratacao pre-transplante associada a DGF/SGF, p=0,031",
+    "Kikic2009 (R0974) - nulo (p=0,66)",
+    "Fernandes2026 (R0101) - curva em J nao significativa",
+    "VanLoo1998 (R1355) - ultrafiltracao deleteria, sem contagens"
+   ],
+   "justification": "A direcao dos achados e francamente conflitante e nao se resolve: dois estudos nao randomizados sugerem que MAIS volume pre-operatorio protege (Rajagopalan 1986, Teblick 2020), dois sugerem que MENOS congestao protege (Bura 2023, Gueutin 2011), um sugere que a ultrafiltracao antes da cirurgia e deleteria (Van Loo 1998), um ensaio randomizado e nulo (Kikic 2009) e um grande estudo recente descreve uma curva em J nao significativa, em que tanto um intervalo HD-transplante muito curto quanto muito longo seriam piores (Fernandes 2026). A inconsistencia nao pode ser quantificada: nao ha metanalise, nao ha I2, e a maioria dos estudos nao traz estimativa de efeito, apenas valores de p. Tambem nao pode ser explicada por subgrupos, porque cada estudo mede uma exposicao diferente. Nao foi classificada como muito grave apenas para nao contabilizar duas vezes a heterogeneidade de exposicoes, ja penalizada em evidencia indireta."
+  },
+  {
+   "name": "indirectness",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "Smudla2019 (R0561) - exposicao e o balanco hidrico do 1o dia POS-operatorio",
+    "Bura2023 (R0309) - desfecho e o composito SGF+DGF; DGF (n=15) nunca analisada isoladamente",
+    "Gueutin2011 (R0913) - desfecho composito DGF ou SGF; 'melhor hidratacao' nao definida",
+    "Rajagopalan1986 (R1504) - desfecho e 'ATN', sem definicao",
+    "VanLoo1998 (R1355) - desfecho e T1/2Scr e 'insuficiencia renal aguda'",
+    "Dawidson1987 (R1493) - desfecho proxy 'inicio tardio da diurese', nao reportado por braco randomizado",
+    "VanBiesen2000 (R1305) - compara modalidade de dialise (DP vs HD), nao volemia",
+    "vanBiesen2006 (R1110) - politica combinada (dialisador + evitar ultrafiltracao)"
+   ],
+   "justification": "Nao existe uma intervencao unica sob avaliacao. A 'exposicao' varia entre sessao de hemodialise pre-operatoria, ultrafiltracao, intervalo HD-transplante, modalidade de dialise (DP vs HD), linhas B em ultrassom pulmonar, bioimpedancia (ECW/TBW), volume sanguineo/plasmatico e protocolo de carga de salina - comparacoes que nao respondem a mesma pergunta. Dois registros medem fluidos DEPOIS do transplante (balanco do 1o dia pos-operatorio em Smudla 2019; fluidos do dia 7 em Bura 2023), o que e simplesmente outra pergunta. Os desfechos tambem sao indiretos: 'necrose tubular aguda' de 1986, 'insuficiencia renal aguda'/T1/2Scr, 'inicio tardio da diurese' e, em dois estudos, o composito SGF+DGF, em que a DGF nunca foi analisada isoladamente. A definicao de DGF esta ausente na maior parte dos resumos. Alem disso, cinco estudos sao de 1986 a 2011, de uma era distinta de selecao de doador, tecnologia dialitica e imunossupressao, o que reduz a aplicabilidade a pratica atual."
+  },
+  {
+   "name": "imprecision",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "evidence_refs": [
+    "Kikic2009 (R0974) - DGF 27% vs 22%, p=0,66, n=110; autores afirmam que seriam necessarios cerca de 680 pacientes por ensaio para detectar diferenca de 10%",
+    "Bura2023 (R0309) - OR ajustada 1,169 (IC95% 0,941-1,452), p=0,159, atravessa 1,0",
+    "Teblick2020 (R0452) - 1 evento em 26 pacientes; p=0,07 apos ajuste",
+    "Fernandes2026 (R0101) - spline 'nao significativo', sem estimativa, IC ou p",
+    "Gueutin2011 (R0913) - apenas p=0,031, sem valores de grupo",
+    "vanBiesen2006 (R1110) - nenhum numero",
+    "VanLoo1998 (R1355) - incidencia apenas como 'higher'"
+   ],
+   "justification": "Praticamente nao existem estimativas de efeito com intervalo de confianca. O unico IC95% disponivel para um desfecho ligado a DGF e o de Bura 2023, e apos ajuste ele atravessa 1,0 (OR 1,169; IC95% 0,941-1,452) - e ainda assim para o composito SGF+DGF, nao para DGF. O unico ensaio randomizado que responde a pergunta tem 110 pacientes e 27 eventos, e os proprios autores declaram que seriam necessarios cerca de 680 pacientes por ensaio para detectar uma diferenca absoluta de 10% em DGF: a diferenca observada (27% vs 22%, p=0,66) e compativel tanto com beneficio importante quanto com dano importante, muito aquem do tamanho otimo de informacao. Teblick 2020 apoia-se em UM unico evento em 26 pacientes - fragilidade extrema - e o ajuste ja o torna nao significativo. Nos demais estudos nao ha estimativa nem IC para inspecionar, apenas valores de p (ou nem isso). Somando cerca de 1.034 participantes e aproximadamente 200 eventos de DGF dispersos em 11 exposicoes diferentes, nenhuma comparacao isolada ultrapassa 289 pacientes. Rebaixamento de dois niveis."
+  },
+  {
+   "name": "publication_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "vanBiesen2006 (R1110) - 'Contributions to Nephrology', reanalise que relata 'reducao da DGF' sem nenhum numero",
+    "VanLoo1998 (R1355) - incidencia relatada apenas como 'higher', sem contagens",
+    "Rajagopalan1986 (R1504) - ATN 7,6% vs 53% em serie de 100 casos",
+    "Dawidson1987 (R1493) - resumo truncado em 250 palavras, resultados finais ausentes",
+    "Teblick2020 (R0452) - Q3, 1 evento, resultado positivo bruto",
+    "Kikic2009 (R0974) - unico ensaio bem reportado, e nulo"
+   ],
+   "justification": "Suspeita forte. Varios registros antigos existem apenas como resumo ou suplemento de congresso, sem dados suficientes para entrar em qualquer sintese quantitativa, e justamente esses sao os 'positivos': van Biesen 2006 afirma reducao de DGF sem apresentar uma unica cifra; Van Loo 1998 relata incidencia apenas como 'higher'; Dawidson 1987 esta truncado em 250 palavras, com conclusao ausente. Rajagopalan 1986 reporta uma diferenca de magnitude implausivel (7,6% vs 53%) em uma serie de 100 casos de um periodico Q3, padrao classico de estudo pequeno positivo. A literatura perioperatoria de expansao volemica e diureticos no transplante renal e notoriamente povoada por estudos pequenos com resultados favoraveis, enquanto o unico estudo randomizado e completamente reportado do conjunto e nulo. Nao e possivel testar assimetria de funil (sem metanalise e com menos de 10 estudos comparaveis), e nenhum dos estudos tem registro prospectivo de protocolo."
+  }
+ ],
+ "final_certainty": "Very low",
+ "summary": "Corpo de evidencia de 11 estudos, predominantemente NAO randomizados (4 coortes retrospectivas, 2 coortes prospectivas, 2 antes-depois, 1 comparacao nao randomizada de prescricao dialitica), portanto nivel inicial LOW. Apenas 2 estudos sao ensaios randomizados: Kikic 2009 (Transplantation, Q1, texto completo; Trial 1, n=110, hemodialise de 3 h sem ultrafiltracao imediatamente antes do transplante vs nenhuma dialise) e Dawidson 1987 (n=17, albumina vs dextrana-40, que nem sequer reporta o desfecho por braco randomizado). Observacao sobre a base de dados: Van Loo 1998 traz design 'ECR' no campo herdado da triagem, mas o texto afirma explicitamente que nenhuma randomizacao foi descrita e o estudo foi avaliado por ROBINS-I; foi contado como nao randomizado. Rebaixamentos: risco de vies muito grave (-2), inconsistencia grave (-1), evidencia indireta grave (-1), imprecisao muito grave (-2) e vies de publicacao grave (-1), somando -7 a partir de LOW, com piso em Very low. Nao ha metanalise para esta pergunta e nenhuma estimativa agrupada e possivel: as exposicoes sao mutuamente incomparaveis e a maioria dos estudos nao reporta estimativa de efeito nem intervalo de confianca. n_participants = 1.034, soma dos participantes dos estudos que sustentam o desfecho primario DGF ou seu proxy mais proximo, usando apenas o braco relevante de Kikic 2009 (Trial 1, n=110, e nao os 220 analisados nos dois ensaios irmaos) mais Van Loo 1998 (57), Dawidson 1987 (17), Fernandes 2026 (289), Smudla 2019 (122), Van Biesen 2000 (119), Rajagopalan 1986 (100), Bura 2023 (98), Teblick 2020 (72) e Gueutin 2011 (50); van Biesen 2006 nao entra na soma porque o resumo nao informa nenhum tamanho amostral. Limitacao de PROCESSO desta revisao, e nao apenas dos estudos: 8 dos 11 registros foram extraidos somente do resumo (text_basis = abstract_only), sem acesso ao texto completo, e os proprios extratores classificam essas avaliacoes de risco de vies como provisorias, provavelmente subestimadas - nenhum registro declarou dados obtidos de outra revisao sistematica (campo secondary_source vazio em todos), mas a dependencia quase integral de resumos tem efeito equivalente e impede verificacao independente. Conclusao: nao e possivel determinar se o estado volemico pre-operatorio ou a dialise/ultrafiltracao imediatamente antes do transplante alteram o risco de DGF; o unico teste randomizado direto e nulo e subdimensionado, e os sinais nao randomizados em direcoes opostas sao compativeis com confundimento por indicacao, efeito de periodo calendario e causalidade reversa.",
+ "plain_summary_ptbr": "Evidência de certeza muito baixa não permite determinar se o estado volêmico pré-operatório ou a diálise/ultrafiltracao imediatamente antes do transplante renal modificam o risco de função tardia do enxerto."
+}

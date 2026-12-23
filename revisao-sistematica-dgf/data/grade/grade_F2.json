@@ -1,0 +1,77 @@
+{
+ "pico_id": "F2",
+ "starting_level": "HIGH",
+ "n_studies": 4,
+ "n_rct": 4,
+ "n_participants": 345,
+ "final_certainty": "Very low",
+ "effect_direction": "Sem efeito demonstravel (nulo): RR agrupado 0,93 (IC 95% 0,62-1,40; REML + HKSJ; p = 0,61), diferenca de risco -2,7% (IC 95% -12,4% a +6,9%); intervalo de predicao 0,54-1,61. O intervalo de confianca e compativel tanto com reducao relativa importante (~38%) quanto com aumento relativo importante (~40%) da DGF.",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "Q2b_volume_hemodynamic_targets.compact.json#Laici2026Impact",
+    "Q2b_volume_hemodynamic_targets.compact.json#Corbella2018Cardiac",
+    "Q2b_volume_hemodynamic_targets.compact.json#Goyal2021A",
+    "Q2b_volume_hemodynamic_targets.compact.json#DeCassai2020Pulse",
+    "Q2b_volume_hemodynamic_targets.compact.json#Whiteley2016The",
+    "Q2b_volume_hemodynamic_targets.compact.json#Taylor2016Intraoperative",
+    "meta_results.json#F2_terapia_guiada_metas_dgf.sensitivity.s1_com_whiteley"
+   ],
+   "justification": "Nenhum dos quatro ensaios e de baixo risco de vies: tres foram julgados com 'algumas preocupacoes' (Laici 2026, que carrega 83,5% do peso; Corbella 2018; De Cassai 2020) e um com risco alto (Goyal 2021). Os problemas sao concretos, nao genericos: a intervencao e inevitavelmente aberta para a equipe que conduz a anestesia e que tambem decide iniciar dialise, ou seja, o proprio desfecho (necessidade de dialise) e julgado por profissionais nao cegados; Corbella 2018 traz valores inconsistentes entre texto, resumo e tabelas (p = 0,57 na Tabela 3 vs 0,36 no resumo) e possivel contaminacao do braco controle pela exposicao ao protocolo; Goyal 2021 tem inconsistencias aritmeticas nos volumes da Tabela 2 e dois pacientes excluidos sem informar a alocacao; De Cassai 2020 nao usa o termo 'funcao tardia do enxerto' em nenhum momento e o desfecho aproveitado foi 'necessidade de dialise pos-operatoria' sem janela temporal declarada, alem de o comparador ser um regime liberal fixo de 10 mL/kg/h e nao a conduta guiada por PVC. Soma-se uma limitacao do PROCESSO desta revisao, e nao apenas dos estudos: neste corpo de evidencia (Q2b) 60 dos 87 registros foram extraidos somente a partir do resumo (campo text_basis = abstract_only), um estudo teve os dados obtidos de outra revisao sistematica (Taylor 2016, com dados da Tabela 2 de Sandal 2018, campo secondary_source) e o estudo acrescentado na analise de sensibilidade (Whiteley 2016) e abstract_only, com denominadores inferidos da Figura 2 de Klonarakis 2024 e com desenho sequer confirmado como randomizado (ROBINS-I: grave). Para os quatro estudos agrupados houve texto integral, o que impede rebaixar em dois niveis, mas a avaliacao de dominios especificos de RoB 2 em parte do corpo mais amplo permanece nao verificavel, e as discrepancias internas descritas acima mostram que a extracao dependeu de numeros impressos de forma contraditoria."
+  },
+  {
+   "name": "inconsistency",
+   "rating": "not_serious",
+   "downgrade": 0,
+   "evidence_refs": [
+    "meta_results.json#F2_terapia_guiada_metas_dgf.I2",
+    "meta_results.json#F2_terapia_guiada_metas_dgf.Q_p",
+    "meta_results.json#F2_terapia_guiada_metas_dgf.subgroups"
+   ],
+   "justification": "Nao ha inconsistencia estatistica detectavel: I2 = 0%, tau2 = 0, Q = 1,39 com 3 graus de liberdade (p = 0,71), e os quatro pontos estimados sao compativeis entre si (0,38 a 1,27), todos com intervalos que se sobrepoem amplamente e nenhum sugerindo efeito grande em qualquer direcao. O intervalo de predicao (0,54-1,61) esta contido na mesma faixa da estimativa agrupada e o teste de subgrupo doador falecido vs doador vivo e nulo (p = 0,58). Registra-se, porem, que com k = 4 e poucos eventos o I2 tem baixissimo poder para detectar heterogeneidade real, de modo que o valor de 0% nao e tranquilizador por si so. A diversidade clinica genuina entre os ensaios (dispositivos e metas distintos, comparadores distintos) existe e e substancial, mas foi julgada no dominio de evidencia indireta para nao haver rebaixamento duplicado pelo mesmo motivo."
+  },
+  {
+   "name": "indirectness",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "meta_results.json#F2_terapia_guiada_metas_dgf.note",
+    "Q2b_volume_hemodynamic_targets.compact.json#DeCassai2020Pulse",
+    "Q2b_volume_hemodynamic_targets.compact.json#Goyal2021A",
+    "Q2b_volume_hemodynamic_targets.compact.json#Laici2026Impact",
+    "Q2b_volume_hemodynamic_targets.compact.json#Corbella2018Cardiac"
+   ],
+   "justification": "A 'intervencao' agrupada nao e uma intervencao unica, e sim um conjunto de estrategias diferentes: otimizacao do volume sistolico por Doppler esofagico (Corbella 2018), contorno de pulso nao invasivo com metas de PAM >= 70 mmHg, indice cardiaco >= 2,5 L/min/m2 e VVS < 10% (Laici 2026), e variacao de pressao de pulso como gatilho de bolus (Goyal 2021, De Cassai 2020). O comparador tambem varia de forma relevante: conduta guiada por PVC/pressao invasiva em tres ensaios, mas em De Cassai 2020 o comparador foi um regime liberal fixo de 10 mL/kg/h, o que transforma a comparacao em restritivo vs liberal, e nao em guiado por metas vs monitorizacao convencional. O desfecho tambem e apenas parcialmente direto: De Cassai 2020 nao mede DGF e sim 'necessidade de dialise pos-operatoria' sem janela temporal, ao passo que os demais usam dialise em 7 dias. Por fim, a populacao e mista e nao intercambiavel quanto ao risco basal: Goyal 2021 inclui apenas receptores de doador vivo, cenario em que a DGF e rarissima (1 evento em 75 pacientes), enquanto o risco controle nos ensaios de doador falecido chega a 47%, de modo que parte da evidencia vem de um contexto em que o desfecho praticamente nao ocorre e no qual a pergunta clinica tem pouca aplicabilidade."
+  },
+  {
+   "name": "imprecision",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "evidence_refs": [
+    "meta_results.json#F2_terapia_guiada_metas_dgf.primary",
+    "meta_results.json#F2_terapia_guiada_metas_dgf.risk_difference_dl_all_studies",
+    "Q2b_volume_hemodynamic_targets.compact.json#Klonarakis2024The"
+   ],
+   "justification": "Rebaixamento em dois niveis. O tamanho amostral e muito pequeno: 345 participantes (171 guiados por metas, 174 convencionais) e 124 eventos de DGF, contra um tamanho otimo de informacao estimado em aproximadamente 1.300 participantes pela revisao previa que avaliou a mesma comparacao (Klonarakis 2024), ou seja, cerca de um quarto da informacao necessaria. O intervalo de confianca da estimativa principal (RR 0,93; IC 95% 0,62-1,40, metodo REML + HKSJ) cruza 1,0 e inclui simultaneamente beneficio importante (reducao relativa de ate 38%) e dano importante (aumento relativo de ate 40%). Na escala absoluta, com risco controle mediano de 29%, a diferenca de risco e de -2,7% com IC 95% de -12,4% a +6,9% (HKSJ), isto e, de 124 DGF evitadas por 1.000 pacientes a 69 DGF adicionais por 1.000 pacientes, faixa que abrange conduta claramente recomendavel e conduta claramente desaconselhavel. As analises de sensibilidade nao reduzem a imprecisao (com Whiteley 2016: RR 0,97; IC 0,67-1,39; so doador falecido: RR 0,93; IC 0,54-1,62), e um dos quatro ensaios teve de receber correcao de continuidade por braco com zero eventos (Goyal 2021), contribuindo com apenas 0,6% do peso."
+  },
+  {
+   "name": "publication_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "evidence_refs": [
+    "Q2b_volume_hemodynamic_targets.compact.json#Kannan2022The",
+    "Q2b_volume_hemodynamic_targets.compact.json#Vu2026GoalDirected",
+    "Q2b_volume_hemodynamic_targets.compact.json#Singh2022Timing",
+    "Q2b_volume_hemodynamic_targets.compact.json#Gupta2026Pulse",
+    "Q2b_volume_hemodynamic_targets.compact.json#Whiteley2016The",
+    "Q2b_volume_hemodynamic_targets.compact.json#Choo2023A"
+   ],
+   "justification": "Com k = 4 nao e possivel avaliar assimetria de funil nem aplicar teste de Egger, o que ja impede descartar vies de publicacao. Ha, alem disso, evidencia direta de disponibilidade seletiva de resultados justamente para o desfecho desta pergunta: varios ensaios elegiveis de terapia guiada por metas versus conduta convencional declaram que a DGF 'nao diferiu' sem imprimir qualquer numero, de modo que nao puderam ser agrupados (Kannan 2022, 70 pacientes, PPV vs PVC, apenas afirmacao narrativa; Vu 2026, 40 pacientes, apenas a taxa de 10% sem n/N; Singh 2022, 40 pacientes, apenas 'ausencia de funcao tardia do enxerto' na discussao), enquanto Gupta 2026 relatou com detalhe os desfechos fisiologicos favoraveis a intervencao e simplesmente nao avaliou a DGF. O padrao e consistente: os desfechos substitutos positivos (menor volume infundido, menos edema tecidual, diurese mais precoce) aparecem com numeros e valores de p, e o desfecho clinico neutro aparece sem numeros. Soma-se a dependencia da literatura antiga e nao indexada em texto completo: neste corpo de evidencia 60 dos 87 registros existem apenas como resumo, inclusive de congresso, e o estudo usado na analise de sensibilidade (Whiteley 2016) so pode ser quantificado por meio da figura de outra revisao. Por fim, a unica revisao sistematica favoravel desta comparacao (Choo 2023, AMSTAR-2 criticamente baixa) divulga beneficios em desfechos secundarios sem apresentar os dados de DGF, reforcando a suspeita de divulgacao seletiva."
+  }
+ ],
+ "summary": "Pergunta F2 (terapia hemodinamica guiada por metas vs conduta convencional, desfecho DGF). O nivel inicial e HIGH porque os quatro estudos que sustentam o desfecho primario sao todos ensaios clinicos randomizados (Corbella 2018, Laici 2026, Goyal 2021, De Cassai 2020), todos com texto integral disponivel. n_participants = 345 (171 no braco guiado por metas e 174 no convencional; 60 vs 64 eventos de DGF), somando exatamente os quatro ensaios agrupados; Whiteley 2016 (n = 20, coorte prospectiva, abstract_only, denominadores inferidos da Figura 2 de Klonarakis 2024) entra apenas na analise de sensibilidade s1 e nao foi contabilizado. Estimativa agrupada: RR 0,93 (IC 95% 0,62-1,40; REML + HKSJ; p = 0,61), I2 = 0%, tau2 = 0, intervalo de predicao 0,54-1,61, diferenca de risco -2,7% (IC 95% -12,4% a +6,9%). Rebaixamentos: risco de vies -1 (nenhum ensaio de baixo risco, um de risco alto, desfecho julgado por equipe nao cegada, inconsistencias numericas internas em Corbella 2018 e Goyal 2021, e limitacao do processo desta revisao, com 60/87 registros do Q2b extraidos so do resumo, um estudo com dados de fonte secundaria e o estudo da sensibilidade reconstruido a partir de outra revisao); inconsistencia 0 (I2 = 0%, Q p = 0,71, estimativas concordantes, ainda que com poder minimo para detectar heterogeneidade com k = 4); evidencia indireta -1 (dispositivos e metas heterogeneos, comparador liberal fixo em De Cassai 2020, desfecho sem janela temporal no mesmo estudo e um ensaio exclusivamente de doador vivo, onde houve apenas 1 evento); imprecisao -2 (345 participantes contra tamanho otimo de informacao de aproximadamente 1.300, IC cruzando 1,0 e abrangendo de 124 DGF evitadas a 69 DGF adicionais por 1.000 pacientes); vies de publicacao -1 (k insuficiente para avaliar assimetria, somado a disponibilidade seletiva documentada: Kannan 2022, Vu 2026 e Singh 2022 declaram DGF nao significativa sem numeros, Gupta 2026 nao avaliou DGF, e ha predominio de resumos de congresso). Total de -5 a partir de HIGH, com piso em Very low. As analises de sensibilidade (acrescimo de Whiteley 2016: RR 0,97, IC 0,67-1,39; somente doador falecido: RR 0,93, IC 0,54-1,62) e os subgrupos por tipo de doador (p de interacao 0,58) nao alteram a conclusao. A certeza muito baixa coincide com a avaliacao GRADE da revisao previa da mesma comparacao (Klonarakis 2024, que registra 'baixa' no resumo e 'muito baixa' nos resultados). Nao ha dado de gradiente dose-resposta nem de efeito grande que justifique qualquer elevacao.",
+ "plain_summary_ptbr": "Evidência de certeza muito baixa não permite determinar se a terapia hemodinâmica guiada por metas reduz a função tardia do enxerto em comparação com a conduta convencional."
+}

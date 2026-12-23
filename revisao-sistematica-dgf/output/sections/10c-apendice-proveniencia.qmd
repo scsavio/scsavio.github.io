@@ -1,0 +1,28 @@
+## Apêndice C. Proveniência dos dados
+
+Esta revisão usou dados de três procedências diferentes, e a distinção importa para julgar cada resultado.
+
+**Texto integral** — 60 relatos.
+
+**Somente o resumo** — 102 relatos. O artigo completo não pôde ser obtido no ambiente de execução; a extração e o risco de viés vieram do resumo, o que subestima detalhes de método e tende a piorar o julgamento de viés por falta de informação.
+
+**Fonte secundária** — 11 relatos, listados abaixo. Nem o artigo nem o resumo foram localizados; a elegibilidade e os dados vieram da descrição do estudo em uma revisão sistemática incluída. Esses dados não foram conferidos contra o relato original e saem nas análises de sensibilidade.
+
+| Relato | Ano | Revisão de origem | Perguntas |
+|---|---|---|---|
+| Kanithi | 2017 | Chang 2024, tabela de caracteristicas dos estudos incluidos | Q2a, Q2e |
+| Lahsaee M | 2012 | Sandal 2018, Tabela 2 | Q2a, Q2e, Q3a, Q3b, Q3c |
+| Modi MP | 2012 | Jahangir 2021, Tabela 1; Imran 2024, Tabelas 1-3 e avaliaca… | Q2a, Q2e |
+| Diderich PNM | 1978 | Sandal 2018, Tabela 2 | Q3a, Q3b |
+| Taylor | 2016 | Sandal 2018, Tabela 2 | Q3a, Q3b, Q2b |
+| Bhandari S | 2004 | Sandal 2018, Tabela 2 | Q3a |
+| Jørgensen KA | 1992 | Sandal 2018, Tabela 2 | Q3a, Q2c |
+| Baquero A | 1987 | Sandal 2018, Tabela 2 | Q3a |
+| Barry JM | 1980 | Sandal 2018, Tabela 2 | Q3a |
+| Kreis H | 1977 | Sandal 2018, Tabela 2 | Q3a |
+| Bewick | 1975 | Sandal 2018, Tabela 2 | Q2c, Q3a |
+
+**Sem verificação independente da extração** — 1 relato(s).
+
+- Baar 2020: extracao de revisor unico; a verificacao independente foi tentada duas vezes e nao concluiu (interrupcao por limite de uso na primeira tentativa; bloqueio automatico do provedor do modelo na segunda). Dados usados com essa ressalva e testados em analise de sensibilidade quando aplicavel.
+

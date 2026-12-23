@@ -1,0 +1,97 @@
+{
+ "pico_id": "F4",
+ "starting_level": "LOW",
+ "effect_direction": "Sem efeito consistente demonstrado. Os dados sao conflitantes e dominados por causalidade reversa: estrategias de reposicao 1:1 da diurese fazem com que enxertos oliguricos/com DGF recebam, por definicao, menos volume. Dois ECRs (apenas de composicao do fluido de reposicao) e os estudos comparativos maiores sao nulos para DGF (Sawasdichai 3,0% vs 9,0%, p=0,14; Manfro aOR 0,74, IC95% 0,43-1,27; Varga RR 0,67, IC95% 0,12-3,71); um estudo antes-depois sugere beneficio de protocolo de carga salina (Teblick 24% -> 4%, perdendo significancia apos ajuste, p=0,07) e outro sugere o oposto para estrategia restritiva guiada por ultrassom (Sosa Barrios DGF 45,2% vs 15,0%, confundida por excesso de doadores em DCD). O intervalo de confianca agregado plausivel abrange tanto reducao importante quanto aumento importante de DGF.",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "justification": "Risco de vies muito grave em todo o corpo de evidencia. Os unicos 2 ECRs foram classificados como RoB 2 'Alto': Sawasdichai 2026 excluiu 25 de 159 randomizados apos a randomizacao (<2 L de fluido do estudo), justamente os oligo-anuricos de maior risco de DGF, e Ghorbani 2011 analisou somente completadores (70 de 75), com desbalanco de exclusoes entre bracos. Entre os 15 estudos nao randomizados, 6 foram julgados ROBINS-I 'Critico' (Jia 2021, Bewick 1975, Smudla 2019, Wyatt 2023, Porn-Feldman 2021, Sosa Barrios 2026) e os demais 'Grave'. Ha um vies estrutural que atravessa quase todos: como a hidratacao e prescrita em reposicao da diurese (1:1), o enxerto que evolui com DGF recebe menos volume, de modo que a exposicao e parcialmente determinada pelo desfecho (causalidade reversa explicita em Smudla, Wyatt, Gwon e Jia); os desenhos antes-depois (Manfro, Adwaney, Teblick, Sosa Barrios, Jorgensen) sofrem efeito de epoca e co-intervencoes (nova HDU de enfermagem em Adwaney; ALG de Minnesota, dopamina e profilaxia antiviral junto com o protocolo de furosemida em Jorgensen). LIMITACAO DO PROCESSO DESTA REVISAO, e nao apenas dos estudos: 7 dos 17 estudos nao puderam ser avaliados a partir do texto integral - 5 foram extraidos apenas do resumo (text_basis = abstract_only: Gwon 2021, Smudla 2019, Al Alawyat 2026, Porn-Feldman 2021, Teblick 2020), sendo o de Gwon truncado no meio dos Resultados, sem nenhum resultado numerico recuperavel; e 2 tiveram os dados obtidos de outra revisao sistematica (text_basis = abstract_plus_secondary_review, secondary_source = Sandal 2018, Tabela 2: Bewick 1975 e Jorgensen 1992, este ultimo sem sequer resumo proprio, apenas titulo do PubMed). Para esses 7 estudos nao foi possivel verificar definicao de DGF, volumes, alvos, caracteristicas basais nem estimativas ajustadas, e as decisoes de risco de vies dependeram de informacao de segunda mao. Ainda nos estudos com texto integral, contagens de eventos de DGF nao foram impressas em Manfro 2026 (percentuais retrocalculados pelo extrator) nem em Sosa Barrios 2026, que apresenta inconsistencia interna entre DGF (45,2% vs 15,0%) e necessidade de hemodialise pos (25,8% vs 25,0%); o apendice de Sawasdichai 2026, com o algoritmo exato de fluidos, nao estava disponivel.",
+   "evidence_refs": [
+    "R0082 Sawasdichai 2026 (RoB 2 Alto; 25/159 excluidos pos-randomizacao)",
+    "R0910 Ghorbani 2011 (RoB 2 Alto; apenas completadores)",
+    "R0400 Jia 2021 (ROBINS-I Critico)",
+    "R0561 Smudla 2019 (Critico; abstract_only; grupos definidos pelo desfecho)",
+    "R0294 Wyatt 2023 (Critico)",
+    "R0415 Porn-Feldman 2021 (Critico; abstract_only)",
+    "R0069 Sosa Barrios 2026 (Critico; inconsistencia interna)",
+    "R1550 Bewick 1975 (Critico; secondary_source Sandal 2018 Tabela 2)",
+    "C012 Jorgensen 1992 (Critico; sem texto nem resumo; secondary_source Sandal 2018)",
+    "R0411 Gwon 2021 (abstract_only truncado, sem dados numericos)",
+    "R0048 Al Alawyat 2026 (abstract_only)",
+    "R0452 Teblick 2020 (abstract_only)",
+    "R0086 Manfro 2026 (Grave; antes-depois)",
+    "R0653 Adwaney 2017 (Grave; co-intervencao assistencial)"
+   ]
+  },
+  {
+   "name": "inconsistency",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Inconsistencia grave, nao explicada e nao resolvivel: nao ha metanalise, portanto nenhum I2 ou teste de heterogeneidade, e a sintese narrativa mostra direcoes francamente opostas. Protocolo de carga salina perioperatoria associou-se a menos DGF (Teblick 2020: 24% -> 4%, p<0,05, perdendo significancia apos ajuste por tempo de isquemia fria e KDRI, p=0,07) e cristaloide balanceado associou-se a menos TRS precoce (Adwaney 2017: TRS em 48 h, OR ajustada 0,14, IC95% 0,03-0,48), enquanto a estrategia restritiva guiada por ultrassom (VExUS/LUS) associou-se a MAIS DGF (Sosa Barrios 2026: 45,2% vs 15,0%, p=0,008) e maior balanco hidrico no 1o dia associou-se a DGF (Smudla 2019: 3310 vs 2354 mL, p=0,01) - ou seja, mais volume aparece ora como protetor, ora como deleterio. Os estudos comparativos maiores e os dois ECRs sao nulos (Sawasdichai, Manfro, Varga, Wyatt, Al Alawyat, Zhang). Parte da inconsistencia reflete comparacoes nao comensuraveis (quartis de balanco hidrico, duracao da reposicao 1:1, alvos guiados por POCUS/VExUS versus PVC, protocolo de carga, composicao do fluido de reposicao), mas isso nao a torna menos limitante para a decisao: nao ha um conjunto de estudos semelhantes que concorde entre si. Nao se rebaixou -2 para nao duplicar integralmente o que ja e penalizado em evidencia indireta.",
+   "evidence_refs": [
+    "R0452 Teblick 2020 (DGF 24% -> 4%)",
+    "R0069 Sosa Barrios 2026 (DGF 45,2% vs 15,0%, direcao oposta)",
+    "R0561 Smudla 2019 (maior balanco hidrico no POD1 no grupo DGF)",
+    "R0653 Adwaney 2017 (TRS 48 h OR 0,14)",
+    "R0082 Sawasdichai 2026 (nulo)",
+    "R0086 Manfro 2026 (nulo)",
+    "R0014 Varga 2026 (nulo)",
+    "R0294 Wyatt 2023 (nulo; DGF nos que receberam MENOS volume)"
+   ]
+  },
+  {
+   "name": "indirectness",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Evidencia indireta grave em intervencao, desfecho e populacao. (1) Intervencao: os dois unicos ECRs nao testam a estrategia de hidratacao (volume, reposicao de diurese, alvos) e sim a COMPOSICAO do fluido de reposicao dentro de um esquema de reposicao ja fixo (Sawasdichai: Ringer lactato vs SF 0,9% + SG 5%; Ghorbani: meio-salina vs salina + 1/3-2/3). A pergunta F4 propriamente dita - quanto volume, por quanto tempo repor a diurese 1:1, que alvos usar - e sustentada exclusivamente por estudos nao randomizados. (2) Desfecho: varios estudos nao reportam DGF e usam substitutos (eGFR em 7 dias, 1, 3, 6 e 12 meses, delta de creatinina): Jia 2021, Gwon 2021 (que ate EXCLUIU pacientes com DGF da coorte), Porn-Feldman 2021, Zhang 2025, Al Alawyat 2026, Jorgensen 1992; a creatinina e diluida pela sobrecarga hidrica, de modo que o proprio substituto e afetado pela exposicao. Adwaney e Ghorbani usam 'TRS/dialise nos primeiros 5 dias' como medida operacional de DGF, sem definir DGF. (3) Populacao: 4 dos 17 estudos (Wyatt 2023, Zhang 2025, Porn-Feldman 2021, Al Alawyat 2026; cerca de 335 participantes) sao pediatricos e majoritariamente de doador vivo, onde a DGF e rara (2,9% em Wyatt) e os alvos de volume sao expressos em mL/kg - pouco transferiveis a prevencao de DGF no adulto com doador falecido. (4) Exposicao fora da janela: Bura 2023 avalia o estado de hidratacao PRE-transplante (linhas B no ultrassom pulmonar, BIA), nao uma estrategia pos-operatoria, e funde SGF+DGF no mesmo grupo. (5) Co-intervencoes empacotadas: Bewick 1975 e Jorgensen 1992 combinam carga volemica com furosemida, dopamina e imunossupressao da epoca, impedindo atribuir qualquer efeito a hidratacao.",
+   "evidence_refs": [
+    "R0082 Sawasdichai 2026 (compara tipo de fluido, nao estrategia)",
+    "R0910 Ghorbani 2011 (compara tipo de fluido; DGF nao definida)",
+    "R0411 Gwon 2021 (excluiu pacientes com DGF)",
+    "R0400 Jia 2021 (desfecho eGFR)",
+    "R0130 Zhang 2025 (pediatrico; DGF nao reportada)",
+    "R0294 Wyatt 2023 (pediatrico; DGF 2,9%)",
+    "R0048 Al Alawyat 2026 (pediatrico; DGF nao reportada)",
+    "R0415 Porn-Feldman 2021 (pediatrico; delta creatinina)",
+    "R0309 Bura 2023 (exposicao pre-transplante; SGF+DGF fundidos)",
+    "R1550 Bewick 1975 e C012 Jorgensen 1992 (co-intervencoes: furosemida, dopamina, ALG)"
+   ]
+  },
+  {
+   "name": "imprecision",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "justification": "Imprecisao muito grave. Nao ha estimativa agregada e o numero de eventos de DGF e minusculo: Sawasdichai 2026 tem 8 eventos no total (2 vs 6), Varga 2026 tem 5 (3 vs 2), Wyatt 2023 tem 3, Ghorbani 2011 tem 4 dialises (1 vs 3). Todos os intervalos de confianca reportados cruzam 1,0 e incluem simultaneamente beneficio importante e dano importante: Manfro 2026 OR ajustada 0,74 (IC95% 0,43-1,27) - compativel com reducao relativa de 57% e com aumento de 27% da DGF; Varga 2026 RR 0,67 (IC95% 0,12-3,71) - de reducao de 88% a quase quadruplicar o risco; Bura 2023 OR ajustada 1,17 (0,94-1,45); Sosa Barrios 2026 OR 0,39 (0,07-2,09) para edema pulmonar. Os valores de p dos ECRs sao nao significativos (p=0,14 e p=0,297). O unico resultado estatisticamente significativo em favor de uma estrategia (Adwaney 2017, TRS em 48 h, OR 0,14, IC95% 0,03-0,48) e de desfecho diferente da DGF e, no proprio estudo, a medida de DGU aos 5 dias foi nula (24% vs 35%, p=0,36). Considerando risco basal de DGF de cerca de 20-45% nas coortes de doador falecido e uma reducao relativa minimamente importante de 20-25%, o tamanho otimo de informacao exigiria alguns milhares de participantes e varias centenas de eventos; dispoe-se de cerca de 983 participantes com dados de DGF utilizaveis e bem menos de 100 eventos somados, sem nenhum estudo com poder adequado para DGF (nenhum a declara como desfecho primario com calculo amostral).",
+   "evidence_refs": [
+    "R0086 Manfro 2026 (aOR 0,74; IC95% 0,43-1,27)",
+    "R0014 Varga 2026 (RR 0,67; IC95% 0,12-3,71; 5 eventos)",
+    "R0082 Sawasdichai 2026 (2 vs 6 eventos; p=0,14)",
+    "R0910 Ghorbani 2011 (1 vs 3 dialises; p=0,297)",
+    "R0294 Wyatt 2023 (3 eventos)",
+    "R0653 Adwaney 2017 (DGF 5 dias p=0,36; significancia apenas em TRS 48 h)",
+    "R0309 Bura 2023 (aOR 1,17; IC95% 0,94-1,45)"
+   ]
+  },
+  {
+   "name": "publication_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Vies de publicacao fortemente suspeito. Sem metanalise nao ha funnel plot nem teste de Egger, de modo que o julgamento e necessariamente indireto, mas os indicadores classicos estao todos presentes. Primeiro, relato seletivo e incompleto: 5 estudos existem apenas como resumo de congresso (Gwon 2021 - cujo resumo esta truncado e nao traz UM unico resultado numerico -, Smudla 2019, Al Alawyat 2026, Porn-Feldman 2021, Teblick 2020) e 2 estudos antigos nao tem nem texto integral nem resumo proprio, sobrevivendo apenas como linhas da Tabela 2 de outra revisao sistematica (Bewick 1975 e Jorgensen 1992, via Sandal 2018). Nenhum desses 7 tem protocolo ou registro verificavel, e e improvavel que resultados nulos tivessem a mesma chance de serem tabulados em revisoes anteriores. Segundo, o padrao de pequenos estudos positivos: a literatura de carga volemica/diureticos no transplante renal e dominada por series pequenas antes-depois com controles historicos e resultados favoraveis (Teblick n=72 com 12 eventos; Jorgensen n=123; Bewick com tamanhos de grupo nem sequer impressos), exatamente o perfil de small-study effects, enquanto as duas coortes maiores e os dois ECRs sao nulos - gradiente inverso entre tamanho e positividade. Terceiro, relato seletivo de desfecho dentro dos estudos: contagens de DGF nao impressas (Manfro, Sosa Barrios), apendice com o algoritmo de fluidos indisponivel (Sawasdichai), desfecho primario ambiguo (Adwaney) e DGF excluida da analise (Gwon) ou definida e nao analisada (Bura).",
+   "evidence_refs": [
+    "R0411 Gwon 2021, R0561 Smudla 2019, R0048 Al Alawyat 2026, R0415 Porn-Feldman 2021, R0452 Teblick 2020 (apenas resumo de congresso)",
+    "R1550 Bewick 1975 e C012 Jorgensen 1992 (apenas via Sandal 2018, Tabela 2)",
+    "R0452 Teblick 2020 (pequeno antes-depois positivo, n=72, 12 eventos)",
+    "R0086 Manfro 2026 e R0069 Sosa Barrios 2026 (contagens de DGF nao impressas)",
+    "R0309 Bura 2023 (DGF definida e contada, mas nao analisada separadamente)"
+   ]
+  }
+ ],
+ "final_certainty": "Very low",
+ "n_studies": 17,
+ "n_rct": 2,
+ "n_participants": 983,
+ "summary": "PERGUNTA F4 - estrategia de hidratacao pos-operatoria (volume, reposicao de diurese, alvos) e funcao tardia do enxerto (DGF). Corpo de evidencia: 17 estudos, 2.667 participantes no total, dos quais apenas 2 sao ensaios randomizados (Sawasdichai 2026, n=134; Ghorbani 2011, n=70; juntos 204 participantes, 7,6% do total) e 15 sao nao randomizados (7 coortes retrospectivas, 1 coorte prospectiva, 5 estudos antes-depois com controles historicos). Como o corpo de evidencia e predominantemente nao randomizado, o nivel inicial foi LOW.\n\nN_PARTICIPANTS: somei 983 participantes, correspondentes aos 9 estudos que fornecem contagem ou comparacao utilizavel de DGF (ou da medida operacional 'dialise/TRS nos primeiros dias') sob um contraste de hidratacao pos-operatoria: Sawasdichai 2026 (134), Ghorbani 2011 (70, dialise em 5 dias como proxy, DGF nunca definida), Manfro 2026 (257), Smudla 2019 (122, grupos definidos pelo desfecho), Wyatt 2023 (102), Adwaney 2017 (95), Teblick 2020 (72), Sosa Barrios 2026 (71) e Varga 2026 (60). NAO foram somados: Bewick 1975 (n total 200, mas os tamanhos por grupo nao foram impressos nem na publicacao nem na Tabela 2 de Sandal 2018, e o desfecho e 'funcao imediata', nao DGF); Jia 2021 (852), Gwon 2021 (178), Al Alawyat 2026 (113), Bura 2023 (98), Porn-Feldman 2021 (81), Zhang 2025 (39) e Jorgensen 1992 (123), que nao analisam DGF sob contraste de hidratacao (usam eGFR, delta de creatinina ou sobrevida do enxerto, e Gwon chega a excluir da coorte os pacientes com DGF). O numero de EVENTOS de DGF somados nessas comparacoes esta bem abaixo de 100.\n\nREBAIXAMENTOS: risco de vies muito grave (-2), inconsistencia grave (-1), evidencia indireta grave (-1), imprecisao muito grave (-2), vies de publicacao grave (-1); total -7 a partir de LOW. Nao houve elevacao por gradiente dose-resposta: embora Jia 2021 mostre eGFR progressivamente menor por quartil crescente de balanco hidrico, a associacao desapareceu na regressao multipla (p=0,324 a 0,742), o desfecho nao e DGF e a direcao do vies e de causalidade reversa; e Al Alawyat 2026 mostra gradiente apenas para dano (sobrecarga hidrica e edema pulmonar), nao para DGF. Certeza final: MUITO BAIXA (piso da escala).\n\nOBSERVACOES CRITICAS. (1) O achado dominante nao e um efeito, e um artefato de desenho: quando a prescricao e reposicao 1:1 da diurese, o enxerto que evolui com DGF recebe NECESSARIAMENTE menos volume - em Wyatt 2023 os 3 casos de DGF receberam volume abaixo da mediana da coorte, e em Smudla 2019 e Gwon 2021 a exposicao 'balanco hidrico' e, em grande parte, consequencia do desfecho. Qualquer leitura causal dessas associacoes e insegura. (2) Os dois ECRs disponiveis nao respondem a pergunta F4: ambos comparam a COMPOSICAO do fluido de reposicao, nao o volume, a razao de reposicao ou os alvos; a pergunta sobre estrategia so tem evidencia observacional. (3) Ha sinal razoavelmente consistente de DANO por reposicao prolongada e liberal - sobrecarga hidrica de 12-16% vs 4-7%, edema pulmonar com necessidade de ventilacao em 15% vs 0% e maior tempo de internacao com reposicao 1:1 por >=96 h em Al Alawyat 2026, e mais complicacoes cardiopulmonares no quartil superior de balanco hidrico em Jia 2021 (18,7% vs 4,7%) - sem beneficio correspondente sobre a DGF. Esse e o achado de maior utilidade clinica desta pergunta, ainda que de certeza igualmente baixa. (4) LIMITACAO DO PROCESSO DESTA REVISAO: 7 dos 17 estudos (41%) nao puderam ser avaliados em texto integral - 5 apenas pelo resumo (Gwon 2021, truncado e sem qualquer numero; Smudla 2019; Al Alawyat 2026; Porn-Feldman 2021; Teblick 2020) e 2 com dados obtidos de outra revisao sistematica (Bewick 1975 e Jorgensen 1992, extraidos da Tabela 2 de Sandal 2018; Jorgensen sem sequer resumo proprio). Para esses estudos nao foi possivel verificar definicao de DGF, volumes, alvos, caracteristicas basais ou estimativas ajustadas, e os julgamentos de risco de vies dependeram de informacao de segunda mao. (5) Nao ha estudo com DGF como desfecho primario e calculo amostral correspondente; nenhum ensaio randomizado de ESTRATEGIA de hidratacao pos-operatoria (volume/reposicao/alvos) com DGF como desfecho primario foi identificado - esta e a principal lacuna de pesquisa desta pergunta.",
+ "plain_summary_ptbr": "Evidência de certeza muito baixa não permite determinar se a estratégia de hidratação pós-operatória (volume administrado, reposição da diurese ou alvos hemodinamicos) altera o risco de função tardia do enxerto no transplante renal."
+}

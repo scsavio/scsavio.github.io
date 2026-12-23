@@ -1,0 +1,179 @@
+## Apêndice A. Características dos relatos incluídos
+
+Os 173 relatos incluídos, agrupados por desenho. A coluna *Base* indica de onde os dados foram extraídos; *Viés* traz o julgamento global da ferramenta correspondente.
+
+| Relato | Ano | Desenho | n | População | Doador | Base | Viés | Perguntas |
+|---|---|---|---|---|---|---|---|---|
+| Chang | 2026 | revisão sistemática com met… | — | — | — | somente resumo | Criticamente baixa | Q2a, Q2d, Q2e |
+| Chang | 2025 | revisão sistemática com met… | 1197 | adult (not ex… | 3 RCTs deceased donor (Collin… | texto integral | Criticamente baixa | Q2a |
+| Wan | 2025 | revisão sistemática com met… | 1306 | both | 5 studies in deceased donor r… | texto integral | Criticamente baixa | Q2a, Q2e |
+| Carvalho Pereira | 2024 | revisão sistemática com met… | 1668 | — | — | somente resumo | Criticamente baixa | Q2a, Q2e |
+| Chang | 2024 | revisão sistemática com met… | 1717 | adult | Per Table 1, by trial: living… | texto integral | Criticamente baixa | Q2a, Q2e |
+| Imran | 2024 | revisão sistemática com met… | 1634 | both | No pooled percentages. By tri… | texto integral | Baixa | Q2a, Q2e |
+| Klonarakis | 2024 | revisão sistemática com met… | 205 | adult | 2 RCTs in deceased donor reci… | texto integral | Baixa | Q2b |
+| Choo | 2023 | revisão sistemática com met… | 607 | adult | not reported in abstract; a s… | somente resumo | Criticamente baixa | Q2b |
+| Jahangir | 2021 | revisão sistemática com met… | 726 | adult | By included study (Table 1; p… | texto integral | Criticamente baixa | Q2a, Q2e |
+| van de Laar | 2021 | revisão sistemática com met… | 1143 | — | — | somente resumo | Criticamente baixa | Q3b |
+| Sandal | 2018 | revisão sistemática | — | both | Not summarised by the review.… | texto integral | Criticamente baixa | Q3a |
+| Wan | 2016 | revisão sistemática com met… | 477 | adult | 70% of participants underwent… | somente resumo | Criticamente baixa | Q2a, Q2e |
+| Trujillo-Zea | 2015 | revisão sistemática com met… | 237 | adult | — | somente resumo | Criticamente baixa | Q2a, Q2e |
+| Aditya | 2026 | ECR | 82 | adult | Living-related donor kidney t… | texto integral | Alto | Q2b |
+| Girerd | 2026 | ECR | 132 | adult | All deceased expanded criteri… | texto integral | Algumas preocupações | Q3c |
+| Gupta | 2026 | ECR | 50 | adult | Living donor only (inclusion… | texto integral | Algumas preocupações | Q2b |
+| Kumar | 2026 | ECR | 111 | adult | Living donor kidney transplan… | texto integral | Alto | Q2a, Q2e |
+| Kumar | 2026 | ECR | 111 | adult | Living donor: trial restricte… | somente resumo | Algumas preocupações | Q2a, Q2e |
+| Laici | 2026 | ECR | 181 | adult | All deceased donors (living d… | texto integral | Algumas preocupações | Q2b |
+| Sawasdichai | 2026 | ECR | 134 | adult | Deceased donor (DDKT), n (%):… | texto integral | Alto | Q2a, Q2c, Q2e |
+| Vu | 2026 | ECR | 40 | — | Deceased donors, all brain-de… | somente resumo | Algumas preocupações | Q2b |
+| Fahmy | 2025 | ECR | 32 | — | not reported in the abstract | somente resumo | Algumas preocupações | Q2b |
+| Toshniwal | 2025 | ECR | 70 | — | not reported | somente resumo | Algumas preocupações | Q2a, Q2e |
+| Yousif | 2025 | ECR | 38 | adult | — | somente resumo | Algumas preocupações | Q2a |
+| Hayes | 2024 | ECR | 137 | paediatric | n (%), standard care vs Plasm… | texto integral | Algumas preocupações | Q2a, Q2e |
+| Yang | 2024 | ECR | 60 | — | Living donor kidney transplan… | somente resumo | Algumas preocupações | Q2b |
+| Collins MG | 2023 | ECR | 807 | both | 100% deceased donor (living d… | texto integral | Baixo | Q2a, Q2e |
+| Medeiros | 2023 | ECR | 53 | adult | Cadaveric donor, n (%): NS 17… | texto integral | Algumas preocupações | Q2a |
+| Kannan | 2022 | ECR | 70 | — | Eighty percent of the patient… | somente resumo | Alto | Q2b |
+| Singh | 2022 | ECR | 40 | adult | All living donors (live relat… | texto integral | Alto | Q2b |
+| do Nascimento Junior | 2022 | ECR | 101 | adult | Deceased donor in all patient… | texto integral | Algumas preocupações | Q2a |
+| Goyal | 2021 | ECR | 75 | adult | 100% living donor ('all patie… | texto integral | Alto | Q2b |
+| Saini | 2021 | ECR | 180 | adult | Living donor only: 'scheduled… | texto integral | Algumas preocupações | Q2a |
+| De Cassai | 2020 | ECR | 39 | adult | Deceased donors only ('kidney… | texto integral | Algumas preocupações | Q2b |
+| Kaur | 2020 | ECR | 60 | adult | Living donor in all recipient… | texto integral | Algumas preocupações | Q2b |
+| Pourfakhr | 2020 | ECR | 100 | adult | Deceased donor, all recipient… | texto integral | Algumas preocupações | Q2a, Q2e |
+| Reiterer | 2020 | ECR | 32 | adult | All deceased donor renal tran… | texto integral | Algumas preocupações | Q3b |
+| Pourfakhr | 2019 | ECR | 100 | adult | — | somente resumo | Algumas preocupações | Q2a |
+| Corbella | 2018 | ECR | 50 | adult | Deceased donor in all patient… | texto integral | Algumas preocupações | Q2b |
+| Fathi | 2018 | ECR | 40 | — | Living donor: all participant… | somente resumo | Algumas preocupações | Q2a, Q2e |
+| Etezadi F | 2017 | ECR | 106 | adult | Deceased donor in all patient… | texto integral | Alto | Q2a, Q2e |
+| Kanithi | 2017 | ECR | 30 | — | Living donor: title 'Live Ren… | resumo ou título + revisão de origem | Algumas preocupações | Q2a, Q2e |
+| Pfortmueller | 2017 | ECR | 150 | adult | Deceased donor in all patient… | texto integral | Algumas preocupações | Q2a |
+| Weinberg L | 2017 | ECR | 49 | adult | 100% deceased donor (live don… | texto integral | Algumas preocupações | Q2a |
+| Zomorrodi | 2017 | ECR | 50 | — | not reported | somente resumo | Algumas preocupações | Q3a |
+| Potura | 2015 | ECR | 150 | — | Cadaveric (deceased-donor) re… | somente resumo | Algumas preocupações | Q2a |
+| Abdallah | 2014 | ECR | 44 | adult | Living donor (stated only in… | somente resumo | Algumas preocupações | Q2d |
+| Shah | 2014 | ECR | 80 | — | living donor renal transplant… | somente resumo | Algumas preocupações | Q2d |
+| Kim SY | 2013 | ECR | 60 | adult | Living donor only: all 60 pat… | texto integral | Algumas preocupações | Q2a, Q2e |
+| Etezadi | 2012 | ECR | 108 | both | Living donor 100% ('all eligi… | texto integral | Alto | Q2e |
+| Lahsaee M | 2012 | ECR | — | — | — | resumo ou título + revisão de origem | Alto | Q2a, Q2e, Q3a, Q3b, Q3c |
+| Modi MP | 2012 | ECR | 74 | — | Living related donors: the ti… | resumo ou título + revisão de origem | Algumas preocupações | Q2a, Q2e |
+| We | 2012 | ECR | 45 | — | Living donor (all participant… | somente resumo | Algumas preocupações | Q2d, Q2b |
+| Ghorbani A | 2011 | ECR | 70 | — | not reported | texto integral | Alto | Q2a, Q2c |
+| Nuraei, Navid | 2010 | ECR | 108 | — | Living donors only, as stated… | somente resumo | Algumas preocupações | Q2a |
+| Othman | 2010 | ECR | 40 | adult | Living-related donors in all… | texto integral | Algumas preocupações | Q2b |
+| Wu | 2010 | ECR | 80 | — | Living-related donors: all pa… | somente resumo | Algumas preocupações | Q2d |
+| Kikić | 2009 | ECR | 220 | adult | Deceased donor in all (100%);… | texto integral | Algumas preocupações | Q1 |
+| Hadimioglu | 2008 | ECR | 90 | adult | Living-related donors only ('… | texto integral | Algumas preocupações | Q2a |
+| Khajavi | 2008 | ECR | 52 | adult | Living donors: 'The left kidn… | texto integral | Algumas preocupações | Q2a, Q2e |
+| Liang | 2007 | ECR | 52 | — | — | somente resumo | Algumas preocupações | Q3a |
+| O'Malley | 2005 | ECR | 51 | adult | As printed: 'Forty-eight pati… | somente resumo | Algumas preocupações | Q2a |
+| Razzaghi | 2004 | ECR | 100 | — | not reported in abstract | somente resumo | Algumas preocupações | Q3a |
+| Van Loo | 1998 | ECR | 57 | — | — | somente resumo | Grave | Q1 |
+| Gianello | 1995 | ECR | 40 | — | Cadaveric (deceased) donors,… | somente resumo | Algumas preocupações | Q2b |
+| Dawidson I | 1987 | ECR | 17 | — | Living related donors, as rep… | somente resumo | Algumas preocupações | Q1, Q2b, Q2d |
+| Lachance, Steven L. | 1985 | quase-randomizado | 50 | — | Deceased (cadaver) donors, 10… | somente resumo | Alto | Q3a |
+| Carlier | 1982 | ECR | 120 | — | Cadaver (deceased) donor in a… | somente resumo | Grave | Q2b |
+| Diderich PNM | 1978 | ECR | — | — | — | resumo ou título + revisão de origem | Alto | Q3a, Q3b |
+| Al Alawyat | 2026 | coorte retrospectiva | 113 | paediatric | living-related donors (all re… | somente resumo | Grave | Q2c |
+| Chen | 2026 | coorte retrospectiva | 246 | paediatric | Single kidneys from small pae… | somente resumo | Grave | Q2b |
+| DeRosa | 2026 | coorte retrospectiva | 200 | adult | — | somente resumo | Crítico | Q3a |
+| Donmez | 2026 | coorte retrospectiva | 97 | paediatric | — | somente resumo | Grave | Q2b |
+| Fernandes | 2026 | coorte retrospectiva | 289 | adult | 100% deceased donor (inclusio… | texto integral | Grave | Q1 |
+| Le | 2026 | coorte prospectiva | 80 | adult | 100% living donor (receipt of… | texto integral | Grave | Q2b |
+| Manfro | 2026 | antes-depois | 257 | adult | 100% deceased donors; RL grou… | texto integral | Grave | Q2a, Q2c, Q2e |
+| Sosa Barrios | 2026 | antes-depois | 71 | adult | Group 1: DBD 51.6%, DCD 42.0%… | texto integral | Crítico | Q2b, Q2c |
+| Varga | 2026 | coorte retrospectiva | 60 | adult | Both living- and deceased-don… | texto integral | Grave | Q2b, Q2c |
+| Zhang Y | 2026 | coorte retrospectiva | 525 | adult | 100% deceased donors, all don… | texto integral | Grave | Q2d |
+| Beltramino | 2025 | coorte prospectiva | 30 | adult | Cadaveric donors (n=24); Livi… | texto integral | Crítico | Q2b |
+| Botea LM | 2025 | coorte retrospectiva | 47 | paediatric | — | somente resumo | Grave | Q2b |
+| Kurniawaty | 2025 | coorte retrospectiva | 65 | adult | living donor only ('65 adult… | somente resumo | Grave | Q2b |
+| Masri | 2025 | coorte retrospectiva | 179 | — | Deceased and living donors bo… | somente resumo | Grave | Q2b |
+| Pulver | 2025 | coorte retrospectiva | — | — | — | somente resumo | Crítico | Q3a |
+| Zhang | 2025 | coorte retrospectiva | 39 | paediatric | All living donor by design (s… | texto integral | Grave | Q2b, Q2c |
+| Ahn | 2024 | coorte retrospectiva | 202 | adult (not ex… | 100% deceased donor (DBD / DC… | texto integral | Grave | Q2b |
+| Aleysae | 2024 | coorte retrospectiva | 78 | paediatric | — | somente resumo | Grave | Q2a |
+| Ghozloujeh | 2024 | coorte retrospectiva | 330 | adult | Deceased 141 (83.4%) in the f… | texto integral | Crítico | Q3a |
+| Hashemian | 2024 | coorte retrospectiva | 97 | — | — | somente resumo | Grave | Q2a, Q2b, Q2e |
+| Levine | 2024 | coorte prospectiva | 162 | adult | 100% deceased donors (living… | texto integral | Grave | Q3a, Q3b |
+| Malyala | 2024 | coorte retrospectiva | 545 | — | Of N = 545 operations: 278 do… | somente resumo | Grave | Q2b |
+| Bajraktari | 2023 | coorte retrospectiva | — | — | Living-related donors only, a… | somente resumo | Grave | Q2b |
+| Bura | 2023 | coorte prospectiva | 98 | adult | Deceased donors only ('all co… | texto integral | Grave | Q1, Q2b, Q2c |
+| Fabes | 2023 | coorte retrospectiva | 56 | adult | — | somente resumo | Grave | Q2b |
+| Lin | 2023 | coorte retrospectiva | 42 | adult | Proportions not reported in t… | somente resumo | Grave | Q2b |
+| Szempruch | 2023 | coorte retrospectiva | 507 | adult | not reported in abstract (no… | somente resumo | Grave | Q2a |
+| Wyatt | 2023 | coorte retrospectiva | 102 | paediatric | Living donation 56 (54.9); de… | texto integral | Crítico | Q2b, Q2c |
+| ALKouny | 2022 | coorte retrospectiva | 138 | adult | Living 103 (74.6); Deceased 3… | texto integral | Grave | Q2a, Q2b, Q2d |
+| Dupont | 2022 | coorte prospectiva | 55 | adult | "mostly from cadaveric donors… | texto integral | Grave | Q2b |
+| Jung | 2022 | coorte retrospectiva | 282 | adult | 100% living donor (deceased d… | texto integral | Grave | Q2a, Q2e |
+| Nishimura | 2022 | coorte retrospectiva | 88 | — | Living-donor kidney transplan… | somente resumo | Grave | Q2b |
+| Rajmohan | 2022 | coorte retrospectiva | 100 | adult | 'Ninety-one were live while t… | texto integral | Crítico | Q2a, Q2b |
+| Gwon | 2021 | coorte retrospectiva | 178 | — | not reported in abstract | somente resumo | Grave | Q2b, Q2c |
+| Harbell | 2021 | coorte retrospectiva | 1171 | — | Deceased donor only, by inclu… | somente resumo | Grave | Q2b |
+| Jia | 2021 | coorte retrospectiva | 852 | adult | 100% deceased donor (DDKT). D… | texto integral | Crítico | Q2b, Q2c |
+| Kolodzie | 2021 | coorte retrospectiva | 2515 | adult | Adult living and deceased don… | somente resumo | Grave | Q2a |
+| Porn-Feldman | 2021 | coorte retrospectiva | 81 | paediatric | living donor only ('81 living… | somente resumo | Crítico | Q2b, Q2c |
+| Zhang | 2021 | coorte retrospectiva | 97 | — | not reported (abstract says o… | somente resumo | Grave | Q2b |
+| Baar | 2020 | coorte retrospectiva | 445 | adult (not ex… | Living donor, n (%): 145 (62%… | texto integral | Crítico | Q3a, Q3b |
+| Efune | 2020 | coorte prospectiva | 180 | — | — | somente resumo | Grave | Q2b |
+| Kinoshita | 2020 | coorte retrospectiva | 106 | — | Living donor only ('106 livin… | somente resumo | Crítico | Q2b |
+| Nesseler | 2020 | coorte retrospectiva | 359 | adult | Deceased donor: cohort restri… | somente resumo | Grave | Q2a, Q2b, Q2e |
+| Téblick | 2020 | antes-depois | 72 | — | 100% DCD: 'patients who under… | somente resumo | Grave | Q1, Q2b, Q2c |
+| Arslantas | 2019 | coorte prospectiva | 60 | — | Not reported as a population… | somente resumo | Grave | Q2a |
+| Cavaleri | 2019 | antes-depois | 66 | adult | Donor type not tabulated. Met… | texto integral | Grave | Q2b |
+| Go | 2019 | coorte retrospectiva | 200 | adult | 100% living donor (elective l… | texto integral | Grave | Q2a |
+| Kaufmann | 2019 | coorte retrospectiva | 380 | — | Deceased donor kidney transpl… | somente resumo | Grave | Q2b, Q2d |
+| Mohammed | 2019 | coorte prospectiva | 120 | — | Living donor for all patients… | somente resumo | Grave | Q2d |
+| Nieuwenhuijs-Moeke | 2019 | coorte retrospectiva | 275 | adult | All living donors (living don… | texto integral | Grave | Q2b |
+| Smudla | 2019 | coorte retrospectiva | 122 | adult | deceased donor (all 122: 'adu… | somente resumo | Crítico | Q1, Q2b, Q2c |
+| Adelmann | 2018 | coorte retrospectiva | 290 | — | living donor only ('recipient… | somente resumo | Grave | Q2b |
+| Freitas MHB | 2018 | coorte retrospectiva | 310 | adult | Text: '89% received kidneys f… | texto integral | Grave | Q2b |
+| Goh | 2018 | coorte retrospectiva | 73 | paediatric | Living donor and deceased don… | somente resumo | Grave | Q2b |
+| González-Castro | 2018 | coorte retrospectiva | — | — | not reported in abstract | somente resumo | Grave | Q2a |
+| Adwaney | 2017 | antes-depois | 95 | adult | n (%) 0.9% saline vs Plasma-L… | texto integral | Grave | Q2a, Q2c |
+| Michelet | 2017 | coorte retrospectiva | 102 | paediatric | — | somente resumo | Grave | Q2b, Q2d |
+| Mijovska (citation prints 'Mijovska, Maja Mojsova') | 2017 | coorte prospectiva | 60 | — | Living-related donor in all p… | somente resumo | Grave | Q2b |
+| Schutt | 2017 | coorte retrospectiva | 111 | — | Living donor only: 'A total o… | somente resumo | Grave | Q2b |
+| Collange | 2016 | coorte prospectiva | 40 | — | Deceased donors only ('All co… | somente resumo | Grave | Q2b |
+| Taylor | 2016 | coorte retrospectiva | 156 | paediatric | 38% from living donors (numbe… | resumo ou título + revisão de origem | Grave | Q3a, Q3b, Q2b |
+| Whiteley | 2016 | coorte prospectiva | 20 | — | Deceased donor only, by desig… | somente resumo | Grave | Q2b |
+| Aulakh | 2015 | coorte retrospectiva | 98 | both | 100% living donors: 64 geneti… | texto integral | Grave | Q2b |
+| Kim | 2015 | coorte retrospectiva | 103 | — | living, 52; deceased, 51 (cou… | somente resumo | Grave | Q2a, Q2e |
+| Srivastava | 2015 | antes-depois | 214 | — | Living donor: 'end-stage rena… | somente resumo | Grave | Q2b |
+| Gingell-Littlejohn | 2013 | coorte prospectiva | 149 | — | not reported in abstract | somente resumo | Grave | Q2b |
+| Liu | 2013 | coorte prospectiva | 71 | adult | 'cadaver kidney transplantati… | somente resumo | Grave | Q2d |
+| Campos | 2012 | coorte retrospectiva | 1966 | — | not reported | somente resumo | Grave | Q2b, Q2d |
+| Gueutin | 2011 | coorte prospectiva | 50 | — | — | somente resumo | Crítico | Q1 |
+| Hanif | 2011 | antes-depois | 149 | — | Not reported. The abstract sa… | somente resumo | Grave | Q3a, Q3b |
+| Hokema | 2011 | coorte retrospectiva | 113 | — | not reported; only statement… | somente resumo | Grave | Q2d |
+| Bacchi | 2010 | coorte retrospectiva | 155 | — | cadaveric donor transplantati… | somente resumo | Grave | Q2b |
+| Brauer | 2010 | coorte retrospectiva | — | — | "cadaveric renal allografts"… | somente resumo | Grave | Q3a |
+| Hirata | 2009 | coorte retrospectiva | 92 | adult | 42 patients received live-don… | somente resumo | Grave | Q2b |
+| Imamović | 2009 | coorte prospectiva | 74 | — | — | somente resumo | Crítico | Q2b |
+| 梁思敏 (Liang Simin; romanised by the extractor) | 2008 | coorte prospectiva | 52 | adult (not ex… | — | somente resumo | Grave | Q3a |
+| Snoeijs | 2007 | coorte retrospectiva | 177 | — | Non-heart-beating donor (NHBD… | somente resumo | Grave | Q2b |
+| van Biesen | 2006 | antes-depois | — | — | Cadaveric (deceased) donor ki… | somente resumo | Grave | Q1 |
+| Cho | 2005 | coorte prospectiva | 79 | — | — | somente resumo | Grave | Q2b |
+| Fontana | 2005 | coorte retrospectiva | 174 | paediatric | cadaveric donors (all 174 rec… | somente resumo | Crítico | Q2b |
+| Zeng Li | 2005 | coorte retrospectiva | — | — | Cadaveric (deceased-donor) ki… | somente resumo | Grave | Q2b |
+| Bhandari S | 2004 | coorte retrospectiva | Group A (LD) 57; Group B (no LD) 42 (secondary: Sandal 2018 Table 2, 'n' column; total not printed; not stated whether these are enrolled or analysed numbers) | not reported | not reported | resumo ou título + revisão de origem | Crítico | Q3a |
+| Ferris | 2003 | coorte retrospectiva | 77 | — | Recipients of cadaveric and l… | somente resumo | Grave | Q2b |
+| Van Biesen | 2000 | coorte retrospectiva | 119 | — | Cadaveric (deceased) donor in… | somente resumo | Grave | Q1, Q2b |
+| Talbot | 1998 | coorte retrospectiva | 59 | paediatric | — | somente resumo | Crítico | Q2b |
+| Tóth | 1998 | coorte prospectiva | 121 | — | cadaver (deceased) donor - al… | somente resumo | Crítico | Q2b |
+| Koning, O H | 1997 | coorte prospectiva | 547 | — | All deceased (cadaveric) mult… | somente resumo | Crítico | Q3b |
+| 郑克立 (Zheng Keli; romanisation by extractor) | 1997 | coorte prospectiva | 30 | — | 'cadaveric renal transplantat… | somente resumo | Grave | Q2b |
+| Abramowicz | 1996 | antes-depois | 345 | not reported | not reported | somente resumo | Grave | Q2b |
+| Dawidson | 1992 | coorte prospectiva | 438 | — | Cadaveric (deceased) donor in… | somente resumo | Grave | Q2d, Q2b, Q3a, Q3b |
+| Jørgensen KA | 1992 | antes-depois | Era 1: 91; Era 2: 32 (secondary: Sandal 2018 Table 2, 'n' column; total not printed; not stated whether these are enrolled or analysed numbers) | not reported | not reported | resumo ou título + revisão de origem | Crítico | Q3a, Q2c |
+| Shackleton | 1988 | coorte retrospectiva | 22 grafts per group for poor initial function ('None of the 22 grafts in group I'; '9 of their 22' in group II); not stated for the other outcomes | — | All cadaver (deceased) donors… | somente resumo | Grave | Q2a, Q2b |
+| Baquero A | 1987 | coorte prospectiva | — | — | not reported | resumo ou título + revisão de origem | Grave | Q3a |
+| Thomsen | 1987 | antes-depois | 61 | — | — | somente resumo | Grave | Q2b |
+| Carlier | 1986 | antes-depois | 1362 | — | — | somente resumo | Crítico | Q2b |
+| Rajagopalan | 1986 | coorte retrospectiva | 100 | — | cadaveric (all: '100 consecut… | somente resumo | Grave | Q1, Q2b |
+| Bláha | 1985 | antes-depois | — | — | Not explicitly reported for t… | somente resumo | Grave | Q2b, Q2d |
+| Tiggeler | 1985 | coorte prospectiva | 61 | — | Cadaveric (deceased-donor) ki… | somente resumo | Grave | Q2b, Q3b |
+| Barry JM | 1980 | coorte prospectiva | — | — | Cadaver (deceased-donor) kidn… | resumo ou título + revisão de origem | Grave | Q3a |
+| Kreis H | 1977 | coorte retrospectiva | 225 | — | Cadaver (deceased-donor) kidn… | resumo ou título + revisão de origem | Grave | Q3a |
+| Bewick | 1975 | coorte retrospectiva | 200 | not reported | Deceased (cadaver) donors onl… | resumo ou título + revisão de origem | Crítico | Q2c, Q3a |
+| Udomkarnjananun | 2019 | acurácia prognóstica | 59 | — | Deceased donor kidney transpl… | somente resumo | Alto | Q3c |
+| McMahon | 2018 | acurácia prognóstica | — | — | Deceased donor kidney transpl… | somente resumo | Alto | Q3c |
+| van Valenberg PL | 1987 | acurácia prognóstica | 131 | — | Cadaveric (deceased-donor) re… | somente resumo | Algumas preocupações | Q3b |

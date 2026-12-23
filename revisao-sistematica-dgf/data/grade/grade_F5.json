@@ -1,0 +1,84 @@
+{
+ "pico_id": "F5",
+ "starting_level": "LOW",
+ "final_certainty": "Very low",
+ "n_studies": 16,
+ "n_rct": 5,
+ "n_participants": 1594,
+ "effect_direction": "Inconsistente / indeterminada. Para DGF, os unicos dados vem de estudos nao randomizados e apontam em direcoes opostas: Kaufmann 2019 sugere dano (coloides OR 3,9 [1,4-11,3]; albumina OR 3,0 [1,2-7,5]), Dawidson 1992 sugere beneficio (DGF 12% com dose alta de albumina vs 34% com dose baixa, sem teste estatistico), enquanto Zhang 2026 (OR 1,11 [0,76-1,62]; pareado 1,17 [0,75-1,82]; validacao externa 0,94 [0,57-1,54]), Hokema 2011 (31,5% vs 32,5%; P=1,00) e ALKouny 2022 (OR 1,28 [0,32-5,08]) nao mostram diferenca. Nenhum ECR desta pergunta relatou DGF. Nao ha metanalise desta comparacao (Chang 2026 declara o objetivo de comparar coloides, mas nao publica nenhum resultado de coloide no resumo).",
+ "domains": [
+  {
+   "name": "risk_of_bias",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "justification": "Para o desfecho primario (DGF) nao existe nenhum dado randomizado: os cinco ECRs da pergunta (Shah 2014, n=80; Abdallah 2014, n=44; Dawidson I 1987, n=17; Wu 2010, n=80; We 2012, n=45) sequer relatam DGF, necessidade de dialise ou nao-funcao primaria - apenas creatinina, diurese e marcadores tubulares - e todos foram classificados como RoB 2 'Algumas preocupacoes'. Todo o corpo de evidencia para DGF vem de estudos observacionais com ROBINS-I V2 'Grave' (Zhang 2026, Kaufmann 2019, ALKouny 2022, Hokema 2011, Dawidson 1992, Campos 2012, Michelet 2017, Liu 2013, Mohammed 2019, Blaha 1985), nos quais a confusao por indicacao e praticamente inevitavel: albumina e coloides sao administrados preferencialmente ao receptor hemodinamicamente instavel, de enxerto marginal ou de isquemia fria prolongada, o que inverte artificialmente a direcao do efeito (exatamente o padrao de Kaufmann 2019, onde coloide, albumina, cristaloide >3000 mL e PAM <80 mmHg aparecem todos como 'fatores de risco' no mesmo modelo). Soma-se a isso uma limitacao do PROCESSO desta revisao, e nao apenas dos estudos: 14 dos 16 registros (87,5%) foram extraidos somente a partir do resumo (text_basis = abstract_only), restando apenas Zhang 2026 e ALKouny 2022 com texto completo; em varios desses resumos nao ha contagem de eventos, media, estimativa de efeito nem valor de p (Mohammed 2019, Liu 2013, Dawidson I 1987, Wu 2010), de modo que o risco de vies nao pode ser julgado dominio a dominio e o campo rob_direction registra explicitamente que a direcao do vies 'nao pode ser prevista a partir do resumo'. Nesta pergunta especifica nenhum estudo tem o campo secondary_source preenchido (nenhum dado foi tomado de emprestimo de outra revisao sistematica), mas a unica revisao sistematica disponivel (Chang 2026) foi avaliada como AMSTAR-2 'Criticamente baixa' e tambem lida apenas pelo resumo, de forma que ela nao pode servir de ancora metodologica para a comparacao com coloides.",
+   "evidence_refs": [
+    "Shah 2014 (R; abstract_only; nao relata DGF)",
+    "Abdallah 2014 (R; abstract_only; nao relata DGF)",
+    "Dawidson I 1987 (R; abstract_only; n=17)",
+    "Wu 2010 (R; abstract_only; HES vs gelatina)",
+    "We 2012 (R; abstract_only; HES em 3 doses)",
+    "Zhang Y 2026 (coorte retrospectiva; fulltext; ROBINS-I Grave)",
+    "Kaufmann 2019 (coorte retrospectiva; abstract_only; ROBINS-I Grave)",
+    "ALKouny 2022 (coorte retrospectiva; fulltext; ROBINS-I Grave)",
+    "Hokema 2011 (coorte retrospectiva; abstract_only)",
+    "Dawidson 1992 (coorte prospectiva; abstract_only)",
+    "Chang 2026 (RS/MA; AMSTAR-2 Criticamente baixa; abstract_only)"
+   ]
+  },
+  {
+   "name": "inconsistency",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Nao ha metanalise desta comparacao, portanto nao existem I2, tau2 nem teste de heterogeneidade; o julgamento e qualitativo e os estudos discordam em direcao, e nao apenas em magnitude. Kaufmann 2019 estima dano substancial (coloide OR 3,9; albumina OR 3,0), Dawidson 1992 estima beneficio substancial (DGF 12% vs 34% entre dose alta e baixa de albumina), e Zhang 2026, Hokema 2011 e ALKouny 2022 nao encontram qualquer diferenca - intervalos que nao se sobrepoem de modo compativel com um unico efeito verdadeiro. A heterogeneidade clinica tambem e extrema: coloides diferentes e nao intercambiaveis (albumina 20%, albumina 5%, HES 130/0,4, gelatina succinilada 4%, dextran-40), doses nao padronizadas, comparadores distintos (salina 0,9%, Ringer lactato, 'nao-coloide', ou outro coloide), epocas que vao de 1985 a 2026 e definicoes de DGF ausentes em praticamente todos os registros (dgf_definition nulo em 15 dos 16 estudos). Com essa dispersao de intervencoes, comparadores e definicoes de desfecho, nenhuma explicacao por subgrupos e possivel.",
+   "evidence_refs": [
+    "Kaufmann 2019 (OR 3,9 [1,4-11,3] coloide; OR 3,0 [1,2-7,5] albumina)",
+    "Dawidson 1992 (DGF 12% vs 34%, sem p)",
+    "Zhang Y 2026 (OR 1,11 [0,76-1,62]; PSM 1,17 [0,75-1,82])",
+    "Hokema 2011 (DGF 31,5% CRYS vs 32,5% HES; P=1,00)",
+    "ALKouny 2022 (albumina 5% OR 1,28 [0,32-5,08]; p=0,72)"
+   ]
+  },
+  {
+   "name": "indirectness",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Tres fontes de evidencia indireta se acumulam. (1) Desfecho: nos unicos estudos randomizados de albumina versus cristaloide (Shah 2014, Abdallah 2014) o desfecho primario desta pergunta nao foi medido, e a inferencia teria de passar por substitutos (creatinina de D1-D7, diurese, ganho de peso, BUN, beta2-microglobulina, alfa1-microglobulina), que sao marcadores indiretos de DGF; Liu 2013 nomeia a taxa de DGF como parametro primario mas nao publica nenhum resultado. (2) Comparacao: boa parte do corpo nao e coloide versus cristaloide, mas coloide versus coloide (Wu 2010 HES vs gelatina; Dawidson I 1987 albumina vs dextran-40; Mohammed 2019 HES vs albumina; Liu 2013 HES vs gelatina) ou dose versus dose do mesmo coloide (We 2012; Dawidson 1992), o que nao responde a pergunta formulada; Campos 2012 e Blaha 1985 tratam de PVC/volume e de hidratacao, nao do tipo de fluido. (3) Populacao e aplicabilidade: os ECRs sao quase todos de doador vivo (Shah, Abdallah, Wu, We, Dawidson I 1987), cenario de risco basal de DGF muito baixo, enquanto o desfecho importa sobretudo no doador falecido; Michelet 2017 e exclusivamente pediatrico e nao mede DGF; e boa parte do sinal vem de amidos hidroxietilicos (HES 130/0,4), cujo uso perioperatorio foi restringido por agencias reguladoras, de modo que o corpo de evidencia nao corresponde a pratica atual.",
+   "evidence_refs": [
+    "Shah 2014 e Abdallah 2014 (ECR albumina vs salina; sem DGF, apenas creatinina e diurese)",
+    "Wu 2010, Liu 2013, Mohammed 2019, Dawidson I 1987 (coloide vs coloide)",
+    "We 2012 e Dawidson 1992 (dose vs dose)",
+    "Michelet 2017 (pediatrico; desfecho = clearance de creatinina em D1)",
+    "Campos 2012 e Blaha 1985 (PVC/volume, nao tipo de fluido)"
+   ]
+  },
+  {
+   "name": "imprecision",
+   "rating": "very_serious",
+   "downgrade": -2,
+   "justification": "Nao existe estimativa agrupada e nenhum estudo isolado chega perto do tamanho otimo de informacao. A melhor estimativa ajustada disponivel, de Zhang 2026 apos pareamento por escore de propensao, e OR 1,17 (IC 95% 0,75-1,82): o intervalo cruza 1,0 e inclui tanto reducao relativa de cerca de 25% quanto aumento relativo de cerca de 80% do risco de DGF - beneficio importante e dano importante no mesmo intervalo, exatamente o criterio de rebaixamento. ALKouny 2022 e ainda mais fragil (albumina 5%: OR 1,28; IC 0,32-5,08, com apenas 12 eventos de DGF em 138 pacientes, e OR ajustado 5,28 com IC 0,76-36,88 para salina vs PlasmaLyte, isto e, praticamente nao informativo). Kaufmann 2019, o unico estudo 'positivo' com IC, baseia-se em 58 eventos em 380 pacientes com pelo menos oito preditores no modelo (OR 3,9; IC 1,4-11,3 - amplitude de quase uma ordem de grandeza, tipica de sobreajuste). Dawidson 1992 nao apresenta nenhum teste estatistico nem IC, e Hokema 2011 traz apenas P=1,00 em 113 pacientes, compativel com qualquer efeito moderado. Somando os estudos que efetivamente sustentam DGF chega-se a cerca de 1.594 participantes e algumas centenas de eventos dispersos por comparacoes nao combinaveis, muito abaixo do necessario para excluir diferencas clinicamente relevantes.",
+   "evidence_refs": [
+    "Zhang Y 2026 (PSM OR 1,17 [0,75-1,82]; validacao externa 0,95 [0,50-1,79])",
+    "ALKouny 2022 (OR 1,28 [0,32-5,08]; 12 eventos/138)",
+    "Kaufmann 2019 (OR 3,9 [1,4-11,3]; 58 eventos/380)",
+    "Hokema 2011 (P=1,00; n=113, sem IC)",
+    "Dawidson 1992 (12% vs 34%, sem IC nem p)"
+   ]
+  },
+  {
+   "name": "publication_bias",
+   "rating": "serious",
+   "downgrade": -1,
+   "justification": "Vies de publicacao e de relato fortemente suspeito e nao avaliavel formalmente (sem metanalise, nao ha funnel plot nem teste de Egger possivel). Varios estudos antigos existem apenas como resumo de congresso ou registro sem texto completo recuperavel (Blaha 1985, Dawidson I 1987, Dawidson 1992, Wu 2010, We 2012, Liu 2013, Hokema 2011, Mohammed 2019, Kaufmann 2019), e em 14 dos 16 registros a extracao foi feita so pelo resumo - cenario em que estudos pequenos e 'positivos' sao preferencialmente publicados e indexados, padrao bem documentado na literatura perioperatoria de expansores de volume e de diureticos no transplante renal. Ha ainda vies de relato de desfecho explicito e verificavel: Liu 2013 declara a taxa de DGF como parametro primario e nao publica nenhum valor; Shah 2014 e Abdallah 2014, ambos neutros, simplesmente omitem DGF, dialise e nao-funcao primaria; Mohammed 2019 afirma ausencia de diferenca na necessidade de dialise sem apresentar um unico numero; e Chang 2026 anuncia no objetivo a comparacao com coloides alternativos e nao reporta nenhum resultado de coloide. Essa assimetria entre o que foi medido e o que foi publicado tende a inflar a aparencia de beneficio dos coloides.",
+   "evidence_refs": [
+    "Liu 2013 (DGF como parametro primario, sem resultado publicado)",
+    "Mohammed 2019 (dialise na 1a semana 'sem diferenca', sem numeros)",
+    "Shah 2014 e Abdallah 2014 (DGF/dialise/PNF omitidos)",
+    "Chang 2026 (comparacao com coloides anunciada e nao reportada)",
+    "Blaha 1985, Dawidson I 1987, Dawidson 1992, We 2012 (apenas resumo)"
+   ]
+  }
+ ],
+ "summary": "Pergunta F5 - albumina ou coloides sinteticos versus cristaloides sobre funcao tardia do enxerto (DGF). O corpo de evidencia reune 16 registros: 5 ensaios randomizados (Shah 2014 n=80; Wu 2010 n=80; We 2012 n=45; Abdallah 2014 n=44; Dawidson I 1987 n=17), 1 revisao sistematica com metanalise (Chang 2026, AMSTAR-2 criticamente baixa) e 10 estudos nao randomizados. O nivel inicial foi fixado em LOW porque, para o desfecho primario, o corpo e exclusivamente nao randomizado: nenhum dos cinco ECRs relata DGF, necessidade de dialise ou nao-funcao primaria - eles param em creatinina, diurese e marcadores tubulares -, e nao existe metanalise desta comparacao (Chang 2026 anuncia a comparacao com coloides mas nao publica nenhum resultado de coloide no resumo). Rebaixamentos: risco de vies -2 (confusao por indicacao inevitavel, todos os observacionais com ROBINS-I 'Grave', e 14 de 16 registros extraidos apenas do resumo - limitacao do proprio processo desta revisao, nao so dos estudos; nesta pergunta nenhum estudo teve dados tomados de outra revisao sistematica, isto e, secondary_source nulo em todos, mas a unica RS disponivel e de qualidade criticamente baixa e tambem lida so pelo resumo); inconsistencia -1 (direcoes opostas: dano em Kaufmann 2019, beneficio em Dawidson 1992, nulidade em Zhang 2026, Hokema 2011 e ALKouny 2022, sem I2 por falta de sintese quantitativa); evidencia indireta -1 (desfechos substitutos nos ECRs, varias comparacoes coloide-versus-coloide ou dose-versus-dose, predominio de doador vivo e de HES hoje restrito); imprecisao -2 (melhor estimativa ajustada OR 1,17 com IC 0,75-1,82, cruzando 1,0 e abrangendo beneficio e dano importantes; ALKouny com IC de 0,32 a 5,08 e 12 eventos; muito abaixo do tamanho otimo de informacao); vies de publicacao -1 (preponderancia de resumos de congresso antigos, estudos pequenos positivos e omissao seletiva de DGF em estudos neutros). LOW menos 7 pontos resulta, com piso, em certeza MUITO BAIXA. n_participants = 1.594, somando apenas os estudos que efetivamente sustentam o desfecho DGF (Zhang Y 2026 coorte primaria 525; Dawidson 1992 438; Kaufmann 2019 380; ALKouny 2022 138; Hokema 2011 113); os 313 pacientes da coorte de validacao externa de Zhang 2026 e os estudos sem qualquer dado de DGF (Mohammed 2019, Liu 2013, Michelet 2017, Campos 2012, Blaha 1985, os cinco ECRs e Chang 2026) nao foram somados. Implicacao pratica: nao ha base para recomendar albumina ou coloides sinteticos como estrategia de prevencao de DGF; ao contrario, o unico sinal com intervalo de confianca significativo aponta para dano e e muito provavelmente confusao por indicacao, e o perfil regulatorio dos amidos hidroxietilicos desaconselha seu uso. Qualquer afirmacao de beneficio ou de dano aqui seria enganosa.",
+ "plain_summary_ptbr": "Evidência de certeza muito baixa não permite determinar se albumina ou coloides sintéticos, comparados a cristaloides, alteram a incidência de função tardia do enxerto no transplante renal."
+}

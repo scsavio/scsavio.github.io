@@ -1,0 +1,55 @@
+## Apêndice E. Dados que entraram nas metanálises
+
+Cada contagem abaixo traz a origem exata. A coluna *Observação* registra reconstruções de contagem a partir de percentuais, somas de braços e dados de fonte secundária.
+
+### Cristaloide balanceado versus soro fisiológico 0,9%
+
+Desfecho: Função tardia do enxerto (DGF) ou necessidade de diálise no pós-operatório. Desfecho conforme definido em cada estudo; a janela varia (48 h a 7 dias ou não declarada), o que é fonte de heterogeneidade clínica.
+
+| Estudo | Balanceado | Salina 0,9% | Viés | Observação |
+|---|---|---|---|---|
+| O'Malley 2005 | 1/25 | 2/26 | Algumas preocupações | Fonte secundária: Chang 2024. O resumo do ensaio não traz DGF; contagens extraídas da tabela de Chang 2024. |
+| Hadimioglu 2008 | 3/60 | 3/30 | Algumas preocupações | Diálise pos-operatoria (Tabela 4); dois braços balanceados somados (Ringer lactato 2/30 + Plasmalyte 1/30). Sem janela declarada. |
+| Kim 2013 | 3/30 | 1/30 | Algumas preocupações | Perda de função do enxerto com necessidade de diálise nos primeiros 7 dias. |
+| Pfortmueller 2017 | 19/74 | 19/76 | Algumas preocupações | Necessidade de hemodiálise pos-operatoria, sem janela declarada. Mesmo ensaio de Potura 2015 (relato adicional). |
+| Weinberg 2017 | 17/24 | 17/25 | Algumas preocupações | Hemodiálise em 7 dias. Em 48 h: 12/24 versus 16/25. |
+| Medeiros 2023 | 10/34 | 10/19 | Alto | DGF em menos de 72 h; braços balanceados somados (Ringer lactato 5/19 + Plasmalyte 5/15). Cerca de 90% doador falecido. |
+| do Nascimento Jr 2022 | 30/50 | 38/51 | Algumas preocupações | DGF em 7 dias; população analisada (50 e 51 de 52 por braço). |
+| Collins 2023 (BEST-Fluids) | 121/404 | 160/403 | Baixo | DGF em 7 dias, desfecho primário. RR publicado 0,74 (0,66-0,84). |
+| Kumar 2026 | 0/56 | 2/55 | Algumas preocupações | DGF em 7 dias; denominadores da população analisada. |
+| Saini 2021 | 0/120 | 0/60 | Algumas preocupações | Nenhum receptor necessitou de hemodiálise até a alta; braços balanceados somados (Ringer lactato 0/60 + Plasmalyte 0/60). Sem eventos nos dois braços. |
+
+Estimativa agrupada: RR 0.80 (IC 95% 0.68 a 0.94), REML + HKSJ, I² = 0%, τ² = 0.000.
+- Sensibilidade — Sem dados de fonte secundária (exclui O'Malley 2005): k = 8, RR 0.81 (IC 95% 0.68 a 0.95).
+- Sensibilidade — Somente estudos com DGF definida em ate 7 dias: k = 5, RR 0.81 (IC 95% 0.65 a 1.00).
+- Sensibilidade — Acrescenta Sawasdichai 2026 (hidratação pos-operatoria, comparador salina com glicose): k = 10, RR 0.80 (IC 95% 0.68 a 0.93).
+- Sensibilidade — Exclui o estudo de alto risco de viés (Medeiros 2023): k = 8, RR 0.82 (IC 95% 0.69 a 0.97).
+- Sensibilidade — Somente ensaios com 100 ou mais participantes: k = 3, RR 0.78 (IC 95% 0.52 a 1.15).
+
+### Terapia hemodinamica guiada por metas versus conduta convencional
+
+Desfecho: Função tardia do enxerto (DGF) ou necessidade de diálise no pós-operatório. Monitorização e metas diferem entre ensaios (Doppler esofágico, contorno de pulso, variação de pressão de pulso), o que limita a interpretação do agrupamento.
+
+| Estudo | Guiada por metas | Convencional | Viés | Observação |
+|---|---|---|---|---|
+| Corbella 2018 | 11/26 | 8/24 | Algumas preocupações | DGF na primeira semana; otimização de volume sistólico por Doppler esofágico. |
+| Laici 2026 | 46/91 | 50/90 | Algumas preocupações | DGF em 7 dias; contorno de pulso não invasivo. Maior ensaio da comparação. |
+| Goyal 2021 | 0/35 | 1/40 | Algumas preocupações | DGF em 7 dias; variação de pressão de pulso versus pressão venosa central. |
+| De Cassai 2020 | 3/19 | 5/20 | Algumas preocupações | Necessidade de diálise pos-operatoria, sem janela declarada; comparador foi regime liberal de 10 mL/kg/h. |
+
+Estimativa agrupada: RR 0.93 (IC 95% 0.62 a 1.40), REML + HKSJ, I² = 0%, τ² = 0.000.
+- Sensibilidade — Acrescenta Whiteley 2016 (denominadores inferidos da revisão de origem): k = 5, RR 0.97 (IC 95% 0.67 a 1.39).
+- Sensibilidade — Somente receptores de doador falecido: k = 3, RR 0.93 (IC 95% 0.54 a 1.62).
+
+### Diurético de alça perioperatório versus ausência de diurético
+
+Desfecho: Função tardia do enxerto, necrose tubular aguda ou necessidade de diálise. Análise principal restrita aos dois estudos com alocação randomizada ou quase-randomizada. Os demais sao observacionais, com indicação do diurético confundida pela diurese inicial, e entram apenas como sensibilidade.
+
+| Estudo | Diurético de alça | Sem diurético | Viés | Observação |
+|---|---|---|---|---|
+| Diderich 1978 | 6/19 | 5/16 | Alto | Fonte secundária: Sandal 2018. Braco randomizado do estudo (furosemida 80 mg); necrose tubular aguda 32% versus 31%. Contagens reconstruídas dos percentuais da revisão de origem;… |
+| Lachance 1985 | 18/24 | 19/26 | Alto | Necessidade de diálise; 75% versus 73%. Contagens reconstruídas dos percentuais e dos tamanhos de grupo. |
+
+Estimativa agrupada: RR 1.02 (IC 95% 0.75 a 1.40), REML + Wald, I² = 0%, τ² = 0.000.
+- Sensibilidade — Acrescenta os estudos observacionais: k = 5, RR 0.97 (IC 95% 0.69 a 1.37).
+

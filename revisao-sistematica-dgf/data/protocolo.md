@@ -47,6 +47,7 @@ PubMed, Europe PMC e OpenAlex (busca em 23/12/2026); corpus de referência forne
 
 - Extração estruturada por estudo (desenho, população, tipo de doador, intervenção com doses/volumes/alvos, comparador, definição de DGF, resultados por braço, estimativas de efeito) com citação literal de apoio para cada número; segunda passagem independente de verificação contra a fonte.
 - Risco de viés: RoB 2 para ensaios randomizados; ROBINS-I V2 para estudos não randomizados; QUADAS-2 para acurácia prognóstica; AMSTAR-2 (domínios críticos) para revisões sistemáticas.
+- Fatores de confusão pré-especificados para o ROBINS-I V2 (lista única para a revisão): (1) tipo de doador (vivo, falecido em morte encefálica, falecido em parada circulatória; critério expandido/KDPI); (2) idade do doador e qualidade do órgão; (3) tempo de isquemia fria e uso de máquina de perfusão; (4) tempo de isquemia quente/anastomose; (5) tempo e modalidade de diálise do receptor, transplante preemptivo e diurese residual; (6) idade, IMC, diabetes e doença cardiovascular do receptor; (7) risco imunológico e esquema de imunossupressão (indução, início de inibidor de calcineurina); (8) confusão por indicação — fluido, vasopressor ou diurético administrado em resposta a hipotensão ou oligúria; (9) período calendário em estudos antes-depois.
 - DOI de cada estudo incluído validado na handle API do doi.org e conferido no CrossRef.
 
 ## Síntese
